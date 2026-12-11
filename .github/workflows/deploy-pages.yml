@@ -29,42 +29,10 @@ jobs:
       - name: Run automated pytest verification
         run: |
           pip install -r requirements.txt
-          pytest -v
+          python -m pytest -v
 
       - name: Build static GitHub Pages bundle
-        run: |
-          python - <<'EOF'
-          import json, os, shutil
-          from pathlib import Path
-
-          dist = Path("dist")
-          if dist.exists():
-              shutil.rmtree(dist)
-          dist.mkdir(parents=True)
-
-          raw = json.loads(Path("data/bmtc_network.json").read_text(encoding="utf-8"))
-          stats = {
-              "total_stops": len(raw["stops"]),
-              "total_connections": len(raw["connections"]),
-              "total_routes": len(raw["routes"]),
-          }
-          disclaimer = raw["dataset_info"]["disclaimer"]
-
-          html = Path("templates/index.html").read_text(encoding="utf-8")
-          html = html.replace("{{ url_for('static', filename='css/style.css') }}", "./static/css/style.css")
-          html = html.replace("{{ url_for('static', filename='js/static_adapter.js') }}", "./static/js/static_adapter.js")
-          html = html.replace("{{ url_for('static', filename='js/main.js') }}", "./static/js/main.js")
-          html = html.replace("{{ stats.total_stops }}", str(stats["total_stops"]))
-          html = html.replace("{{ stats.total_connections }}", str(stats["total_connections"]))
-          html = html.replace("{{ stats.total_routes }}", str(stats["total_routes"]))
-          html = html.replace("{{ dataset_info.disclaimer }}", disclaimer)
-
-          (dist / "index.html").write_text(html, encoding="utf-8")
-          shutil.copytree("static", dist / "static")
-          (dist / "data").mkdir(parents=True)
-          shutil.copy2("data/bmtc_network.json", dist / "data" / "bmtc_network.json")
-          print("Built static dist/ for GitHub Pages")
-          EOF
+        run: python scripts/build_pages.py
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
