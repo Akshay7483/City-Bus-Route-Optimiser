@@ -1,0 +1,7396 @@
+{
+  "dataset_info": {
+    "name": "Bengaluru BMTC Core Trunk Network (GTFS)",
+    "is_sample": false,
+    "is_subset": true,
+    "source": "Vonter/bmtc-gtfs (derived from Namma BMTC 2.0 / BMTC open transit data)",
+    "source_url": "https://github.com/Vonter/bmtc-gtfs",
+    "agency_url": "https://mybmtc.karnataka.gov.in/english",
+    "feed_version": "20261204",
+    "distance_source": "GTFS stop_times.txt shape_dist_traveled (cumulative shape metres converted to km)",
+    "disclaimer": "Extracted from the unofficial Vonter/bmtc-gtfs feed (version 20261204, sourced from Namma BMTC 2.0). Represents a 25-route core Bengaluru trunk subset (390 stops, 471 connections) out of 5,005 routes / 10,171 stops for interactive visualisation. Consecutive distances come from GTFS shape_dist_traveled; multi-platform terminals sharing an identical stop name are consolidated."
+  },
+  "routes": [
+    {
+      "route_id": "BMTC:8b7471f4ae0b",
+      "route_short_name": "129",
+      "route_long_name": "Kempegowda Bus Station(Majestic/KBS) ⇔ Shivajinagara Bus Station",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:d284039744e8",
+      "route_short_name": "141-E SBS-KRM",
+      "route_long_name": "Koramangala Bus Stand ⇔ Shivajinagara Bus Station",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:51b37e9cdea7",
+      "route_short_name": "15E-KMT-BSK",
+      "route_long_name": "Banashankari Bus Station ⇔ KR Market",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:717b2f3d8816",
+      "route_short_name": "170",
+      "route_long_name": "Jayanagara Bus Stand ⇔ Koramangala 1st Block",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:9e6a55b6b456",
+      "route_short_name": "18",
+      "route_long_name": "9th Block Jayanagara (40th Cross) ⇔ Kempegowda Bus Station(Majestic/KBS)",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:2379e829b0a5",
+      "route_short_name": "201 D6-BSK",
+      "route_long_name": "Banashankari Bus Station ⇔ Depot-06 Gate Indiranagara",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:c93736e5085a",
+      "route_short_name": "201-G CSB-D06G",
+      "route_long_name": "Central Silk Board ⇔ Depot-06 Gate Indiranagara",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:d0c015ea88dd",
+      "route_short_name": "238-US KBS-VJN-DPJN",
+      "route_long_name": "Deepanjalinagara ⇔ Kempegowda Bus Station(Majestic/KBS)",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:fc9507b82dbf",
+      "route_short_name": "279-E",
+      "route_long_name": "Hebbala ⇔ Kempegowda Bus Station(Majestic/KBS)",
+      "route_desc": "Ordinary"
+    },
+    {
+      "route_id": "BMTC:764192992cde",
+      "route_short_name": "314 KBS-KFC-D06G",
+      "route_long_name": "Depot-06 Gate Indiranagara ⇔ Kempegowda Bus Station(Majestic/KBS)",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:cad3080a1f3c",
+      "route_short_name": "342-F KBS-CPWDQ",
+      "route_long_name": "CPWD Quarters HSR Layout ⇔ Kempegowda Bus Station(Majestic/KBS)",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:fc074d501302",
+      "route_short_name": "36",
+      "route_long_name": "Kempegowda Bus Station(Majestic/KBS) ⇔ Srinagara Bus Station",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:1afa8af7b15f",
+      "route_short_name": "410-F",
+      "route_long_name": "Jayanagara Bus Stand ⇔ Yeshwanthapura Bus Station",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:9c875f496394",
+      "route_short_name": "500-D YTTMC-GGP-CSB",
+      "route_long_name": "Central Silk Board ⇔ Yeshwanthapura Bus Station",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:76cc672bf8bc",
+      "route_short_name": "600-F",
+      "route_long_name": "Attibele ⇔ Banashankari Bus Station",
+      "route_desc": "Mobile ticketing; Ordinary; Ordinary Express"
+    },
+    {
+      "route_id": "BMTC:9c26ac467285",
+      "route_short_name": "600-FD",
+      "route_long_name": "Attibele ⇔ Vijayanagara Bus Station",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:40867d72d921",
+      "route_short_name": "89-B",
+      "route_long_name": "Geleyara Balaga Extension Rajajinagara ⇔ Kempegowda Bus Station(Majestic/KBS)",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:93d04c221212",
+      "route_short_name": "96 YTTMC-KBS",
+      "route_long_name": "Kempegowda Bus Station(Majestic/KBS) ⇔ Yeshwanthapura Bus Station",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:df0e73c044ea",
+      "route_short_name": "G-3A",
+      "route_long_name": "Electronic City Wipro Main Gate ⇔ Shivajinagara Bus Station",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:611c717706c4",
+      "route_short_name": "G-4 SBS-BNP",
+      "route_long_name": "Bannerughatta National Park ⇔ Shivajinagara Bus Station",
+      "route_desc": "Ordinary"
+    },
+    {
+      "route_id": "BMTC:ad6da210cf0d",
+      "route_short_name": "KBS-1I D06G-LIDO-KDG",
+      "route_long_name": "Depot-06 Gate Indiranagara ⇔ Kadugodi Bus Stand",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:1dfbb5fc567a",
+      "route_short_name": "KBS-3E",
+      "route_long_name": "Electronic City Wipro Main Gate ⇔ Kempegowda Bus Station(Majestic/KBS)",
+      "route_desc": "Mobile ticketing; Ordinary"
+    },
+    {
+      "route_id": "BMTC:2f6283bb6e81",
+      "route_short_name": "V-335E",
+      "route_long_name": "Kadugodi Bus Stand ⇔ Kempegowda Bus Station(Majestic/KBS)",
+      "route_desc": "Mobile ticketing; Vajra; Vayu Vajra"
+    },
+    {
+      "route_id": "BMTC:a93c3a0eaf1e",
+      "route_short_name": "V-365",
+      "route_long_name": "Bannerughatta National Park ⇔ Kempegowda Bus Station(Majestic/KBS)",
+      "route_desc": "Vajra"
+    },
+    {
+      "route_id": "BMTC:5ec999e42040",
+      "route_short_name": "V-500D",
+      "route_long_name": "Central Silk Board ⇔ Hebbala",
+      "route_desc": "Mobile ticketing; Vajra"
+    }
+  ],
+  "stops": [
+    {
+      "id": "T1QGJVJR",
+      "gtfs_stop_id": "t1qGJVjR",
+      "name": "10th Cross Magadi Road",
+      "lat": 12.97574,
+      "lng": 77.55706,
+      "zone": "West"
+    },
+    {
+      "id": "INIZYH1G",
+      "gtfs_stop_id": "iNiZYh1g",
+      "name": "14th Main HSR Layout",
+      "lat": 12.91619,
+      "lng": 77.63521,
+      "zone": "South-East"
+    },
+    {
+      "id": "DDAGNPE1",
+      "gtfs_stop_id": "DdAgNPe1",
+      "name": "18th Main Jayanagara",
+      "lat": 12.92343,
+      "lng": 77.58964,
+      "zone": "South"
+    },
+    {
+      "id": "U4J8IHEK",
+      "gtfs_stop_id": "U4J8iHEk",
+      "name": "1st Block Rajajinagara",
+      "lat": 13.00515,
+      "lng": 77.54887,
+      "zone": "North"
+    },
+    {
+      "id": "A1LD6D8A",
+      "gtfs_stop_id": "A1LD6d8A",
+      "name": "1st Cross Magadi Road",
+      "lat": 12.97569,
+      "lng": 77.5628,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "MWDXNSWM",
+      "gtfs_stop_id": "MwDxNSWM",
+      "name": "4th T Block Jayanagara",
+      "lat": 12.9229,
+      "lng": 77.59341,
+      "zone": "South"
+    },
+    {
+      "id": "JXQILGAE",
+      "gtfs_stop_id": "jXQILgAe",
+      "name": "5th Cross Magadi Road",
+      "lat": 12.97578,
+      "lng": 77.56071,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "JFNOIHGJ",
+      "gtfs_stop_id": "JfNOIhgj",
+      "name": "80 feet Road Kalyananagara",
+      "lat": 13.02564,
+      "lng": 77.6406,
+      "zone": "North-East"
+    },
+    {
+      "id": "GC566Y4J",
+      "gtfs_stop_id": "Gc566y4J",
+      "name": "9th Block Jayanagara (40th Cross)",
+      "lat": 12.91969,
+      "lng": 77.59247,
+      "zone": "South"
+    },
+    {
+      "id": "RKUBBA6R",
+      "gtfs_stop_id": "RKubbA6r",
+      "name": "AECS Layout Kundalahalli",
+      "lat": 12.96511,
+      "lng": 77.71827,
+      "zone": "East"
+    },
+    {
+      "id": "DRQVQSHY",
+      "gtfs_stop_id": "drQVqShY",
+      "name": "AMC College",
+      "lat": 12.82938,
+      "lng": 77.58759,
+      "zone": "South"
+    },
+    {
+      "id": "UVSAQMUW",
+      "gtfs_stop_id": "UVSAqmUw",
+      "name": "ASC Centre",
+      "lat": 12.96239,
+      "lng": 77.61892,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "9J7RND4W",
+      "gtfs_stop_id": "9j7RND4W",
+      "name": "Adugodi",
+      "lat": 12.94397,
+      "lng": 77.60748,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "ZG66FSBG",
+      "gtfs_stop_id": "zg66fSBG",
+      "name": "Adugodi Police Station",
+      "lat": 12.93897,
+      "lng": 77.60976,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "EPRALZDE",
+      "gtfs_stop_id": "Epralzde",
+      "name": "Agara Junction",
+      "lat": 12.92464,
+      "lng": 77.64937,
+      "zone": "South-East"
+    },
+    {
+      "id": "VW3WTEXR",
+      "gtfs_stop_id": "vW3wtEXR",
+      "name": "Alisda",
+      "lat": 13.03392,
+      "lng": 77.54098,
+      "zone": "North"
+    },
+    {
+      "id": "IFU8TFYD",
+      "gtfs_stop_id": "IFU8tFyD",
+      "name": "Ananda Ashrama (BGT Rd)",
+      "lat": 12.9275,
+      "lng": 77.60062,
+      "zone": "South"
+    },
+    {
+      "id": "DLX7OEWE",
+      "gtfs_stop_id": "dLX7oeWe",
+      "name": "Ananda Ashrama Bannerughatta",
+      "lat": 12.81799,
+      "lng": 77.58412,
+      "zone": "South"
+    },
+    {
+      "id": "UHGZCSLL",
+      "gtfs_stop_id": "UHGZCsLl",
+      "name": "Anepalya",
+      "lat": 12.95289,
+      "lng": 77.60532,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "HPXLJ7O8",
+      "gtfs_stop_id": "HPxLJ7O8",
+      "name": "Apex Bank Girinagara",
+      "lat": 12.94177,
+      "lng": 77.55602,
+      "zone": "West"
+    },
+    {
+      "id": "DM2JOPBB",
+      "gtfs_stop_id": "Dm2Jopbb",
+      "name": "Apollo Hospital (Bannerughatta Road)",
+      "lat": 12.89662,
+      "lng": 77.6,
+      "zone": "South"
+    },
+    {
+      "id": "BMXRQRJR",
+      "gtfs_stop_id": "BmXrqrJR",
+      "name": "Arakere Gate",
+      "lat": 12.89024,
+      "lng": 77.59811,
+      "zone": "South"
+    },
+    {
+      "id": "6JZ0ZYCB",
+      "gtfs_stop_id": "6JZ0zYCb",
+      "name": "Ashoka Pillar",
+      "lat": 12.94367,
+      "lng": 77.58496,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "KF3K8O2V",
+      "gtfs_stop_id": "kf3K8o2v",
+      "name": "Ashwathnagara",
+      "lat": 13.02688,
+      "lng": 77.57981,
+      "zone": "North"
+    },
+    {
+      "id": "IB231GMP",
+      "gtfs_stop_id": "IB231GMp",
+      "name": "Attibele",
+      "lat": 12.77844,
+      "lng": 77.77129,
+      "zone": "South-East"
+    },
+    {
+      "id": "IFC0V2CA",
+      "gtfs_stop_id": "IfC0V2cA",
+      "name": "Attiguppe",
+      "lat": 12.95789,
+      "lng": 77.53385,
+      "zone": "West"
+    },
+    {
+      "id": "R26XWUIC",
+      "gtfs_stop_id": "r26XWUic",
+      "name": "Attiguppe Metro Station",
+      "lat": 12.96245,
+      "lng": 77.53377,
+      "zone": "West"
+    },
+    {
+      "id": "X2UBQOBA",
+      "gtfs_stop_id": "X2uBQobA",
+      "name": "Austin Town",
+      "lat": 12.96152,
+      "lng": 77.61459,
+      "zone": "Central"
+    },
+    {
+      "id": "XBJM4QG5",
+      "gtfs_stop_id": "xBJM4QG5",
+      "name": "B Channasandra Bridge",
+      "lat": 13.01128,
+      "lng": 77.66242,
+      "zone": "North-East"
+    },
+    {
+      "id": "XANCULH0",
+      "gtfs_stop_id": "xaNCUlh0",
+      "name": "B Narayanapura Ring Road",
+      "lat": 12.99583,
+      "lng": 77.68417,
+      "zone": "North-East"
+    },
+    {
+      "id": "OKEEC5NH",
+      "gtfs_stop_id": "OkeeC5nH",
+      "name": "BCC Layout Cross",
+      "lat": 12.95425,
+      "lng": 77.53557,
+      "zone": "West"
+    },
+    {
+      "id": "POLWMBIE",
+      "gtfs_stop_id": "POLwmBIe",
+      "name": "BEL Circle",
+      "lat": 13.04376,
+      "lng": 77.55806,
+      "zone": "North"
+    },
+    {
+      "id": "50LRXS36",
+      "gtfs_stop_id": "50lRxs36",
+      "name": "BEML Layout Gate",
+      "lat": 12.96083,
+      "lng": 77.71641,
+      "zone": "East"
+    },
+    {
+      "id": "4LWEHPCY",
+      "gtfs_stop_id": "4LwEhpcy",
+      "name": "BHEL E-City",
+      "lat": 12.84492,
+      "lng": 77.66026,
+      "zone": "South-East"
+    },
+    {
+      "id": "STDCP19R",
+      "gtfs_stop_id": "sTDcP19r",
+      "name": "BHEL Mysore Road",
+      "lat": 12.94872,
+      "lng": 77.53583,
+      "zone": "West"
+    },
+    {
+      "id": "JSVTZPFX",
+      "gtfs_stop_id": "jSvtZpFX",
+      "name": "BPL Bannerughatta Road",
+      "lat": 12.88702,
+      "lng": 77.59697,
+      "zone": "South"
+    },
+    {
+      "id": "DJHR2UUO",
+      "gtfs_stop_id": "dJhR2uUo",
+      "name": "BPL ITPL Road",
+      "lat": 12.98525,
+      "lng": 77.74828,
+      "zone": "East"
+    },
+    {
+      "id": "SHR1OZJI",
+      "gtfs_stop_id": "sHr1OzJi",
+      "name": "BRV Talkies Cubbon Road",
+      "lat": 12.97941,
+      "lng": 77.60223,
+      "zone": "Central"
+    },
+    {
+      "id": "N49CUKUO",
+      "gtfs_stop_id": "n49cUkUO",
+      "name": "BTL College (Narayana Hrudalaya)",
+      "lat": 12.8117,
+      "lng": 77.69472,
+      "zone": "South-East"
+    },
+    {
+      "id": "OAKBLS9F",
+      "gtfs_stop_id": "OAkbLs9F",
+      "name": "BTM Layout 16th Main",
+      "lat": 12.91669,
+      "lng": 77.60912,
+      "zone": "South"
+    },
+    {
+      "id": "FVTN14P1",
+      "gtfs_stop_id": "fvTN14p1",
+      "name": "BTM Layout Water Tank",
+      "lat": 12.91673,
+      "lng": 77.60713,
+      "zone": "South"
+    },
+    {
+      "id": "BHIO3UIO",
+      "gtfs_stop_id": "bHiO3uiO",
+      "name": "Babusabpalya",
+      "lat": 13.02274,
+      "lng": 77.64721,
+      "zone": "North-East"
+    },
+    {
+      "id": "L5OBP0F6",
+      "gtfs_stop_id": "L5OBP0f6",
+      "name": "Banashankari Bus Station",
+      "lat": 12.91736,
+      "lng": 77.5727,
+      "zone": "South"
+    },
+    {
+      "id": "9ILYQWHO",
+      "gtfs_stop_id": "9ilyqWhO",
+      "name": "Banashankari Hunasemara",
+      "lat": 12.92097,
+      "lng": 77.57407,
+      "zone": "South"
+    },
+    {
+      "id": "K0ZFGKLE",
+      "gtfs_stop_id": "K0ZFGKLe",
+      "name": "Bannerughatta Circle",
+      "lat": 12.81365,
+      "lng": 77.58088,
+      "zone": "South"
+    },
+    {
+      "id": "AMJNJGOV",
+      "gtfs_stop_id": "AmJnjGOV",
+      "name": "Bannerughatta National Park",
+      "lat": 12.80079,
+      "lng": 77.57787,
+      "zone": "South"
+    },
+    {
+      "id": "6ROBUPYN",
+      "gtfs_stop_id": "6rOBUPYn",
+      "name": "Basavanagudi Police Station",
+      "lat": 12.94168,
+      "lng": 77.57396,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "LUBCJJYT",
+      "gtfs_stop_id": "LUBcJJyt",
+      "name": "Basavanapura Gate",
+      "lat": 12.84634,
+      "lng": 77.58822,
+      "zone": "South"
+    },
+    {
+      "id": "FNZGQO6K",
+      "gtfs_stop_id": "FnzgQO6K",
+      "name": "Basaveshwara College",
+      "lat": 12.99448,
+      "lng": 77.5527,
+      "zone": "North"
+    },
+    {
+      "id": "3XASKGX2",
+      "gtfs_stop_id": "3xAskgX2",
+      "name": "Bashyam Circle Rajajinagara",
+      "lat": 12.98458,
+      "lng": 77.55414,
+      "zone": "West"
+    },
+    {
+      "id": "L1DDRVQT",
+      "gtfs_stop_id": "l1DdrVQT",
+      "name": "Bellanduru City Light Appartment",
+      "lat": 12.92412,
+      "lng": 77.67278,
+      "zone": "South-East"
+    },
+    {
+      "id": "LJCARVSG",
+      "gtfs_stop_id": "LJCArVSg",
+      "name": "Bellanduru Petrol Bunk",
+      "lat": 12.92309,
+      "lng": 77.6705,
+      "zone": "South-East"
+    },
+    {
+      "id": "EXK2DHW5",
+      "gtfs_stop_id": "EXK2dhW5",
+      "name": "Bengaluru Dairy Circle",
+      "lat": 12.93535,
+      "lng": 77.60143,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "RFWCBYWA",
+      "gtfs_stop_id": "rFwCBywA",
+      "name": "Bengaluru High School",
+      "lat": 12.95325,
+      "lng": 77.56762,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "CARPDDC2",
+      "gtfs_stop_id": "cArpdDC2",
+      "name": "Beratena Agrahara Metro Station",
+      "lat": 12.86363,
+      "lng": 77.65799,
+      "zone": "South-East"
+    },
+    {
+      "id": "8U7LTVQ4",
+      "gtfs_stop_id": "8U7LtvQ4",
+      "name": "Bhadrappa Layout",
+      "lat": 13.04762,
+      "lng": 77.57598,
+      "zone": "North"
+    },
+    {
+      "id": "QRABPHDD",
+      "gtfs_stop_id": "QrABPhDD",
+      "name": "Bhoopasandra",
+      "lat": 13.04247,
+      "lng": 77.5808,
+      "zone": "North"
+    },
+    {
+      "id": "S4FY8IME",
+      "gtfs_stop_id": "S4fY8ImE",
+      "name": "Bhoopasandra Ayyappa Bakery",
+      "lat": 13.04265,
+      "lng": 77.57705,
+      "zone": "North"
+    },
+    {
+      "id": "93WPRY6R",
+      "gtfs_stop_id": "93WPrY6R",
+      "name": "Big Bazzar ITPL",
+      "lat": 12.98823,
+      "lng": 77.73197,
+      "zone": "East"
+    },
+    {
+      "id": "AF4DRXFA",
+      "gtfs_stop_id": "AF4DrXFa",
+      "name": "Bilekahalli",
+      "lat": 12.90079,
+      "lng": 77.60112,
+      "zone": "South"
+    },
+    {
+      "id": "X68MCMW6",
+      "gtfs_stop_id": "X68McMW6",
+      "name": "Binnamangala",
+      "lat": 12.98331,
+      "lng": 77.63834,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "NJDC1NGW",
+      "gtfs_stop_id": "NjDC1NGW",
+      "name": "Biocon Hebbagodi Metro Station",
+      "lat": 12.82899,
+      "lng": 77.68148,
+      "zone": "South-East"
+    },
+    {
+      "id": "NEOERMDF",
+      "gtfs_stop_id": "nEOerMDF",
+      "name": "Bommanahalli Hosur Road",
+      "lat": 12.90477,
+      "lng": 77.62999,
+      "zone": "South-East"
+    },
+    {
+      "id": "CXV2JOGC",
+      "gtfs_stop_id": "CXv2jOgc",
+      "name": "Bommasandra",
+      "lat": 12.81932,
+      "lng": 77.68858,
+      "zone": "South-East"
+    },
+    {
+      "id": "Z9AGLRZ7",
+      "gtfs_stop_id": "z9aGlRz7",
+      "name": "CMRIT College",
+      "lat": 12.96764,
+      "lng": 77.71389,
+      "zone": "East"
+    },
+    {
+      "id": "9HBBGHHZ",
+      "gtfs_stop_id": "9HbBghHz",
+      "name": "CPWD Quarters HSR Layout",
+      "lat": 12.914,
+      "lng": 77.65181,
+      "zone": "South-East"
+    },
+    {
+      "id": "UN1AA5LC",
+      "gtfs_stop_id": "uN1AA5Lc",
+      "name": "Carmel Convent Jayanagara",
+      "lat": 12.92711,
+      "lng": 77.59722,
+      "zone": "South"
+    },
+    {
+      "id": "SPCKXJU0",
+      "gtfs_stop_id": "SpCkXju0",
+      "name": "Central",
+      "lat": 12.9898,
+      "lng": 77.57204,
+      "zone": "Central"
+    },
+    {
+      "id": "QIH5MR2N",
+      "gtfs_stop_id": "qih5mR2N",
+      "name": "Central Silk Board",
+      "lat": 12.91691,
+      "lng": 77.62136,
+      "zone": "South-East"
+    },
+    {
+      "id": "JMKNLHFE",
+      "gtfs_stop_id": "jmkNLHFe",
+      "name": "Chamarajapete",
+      "lat": 12.95627,
+      "lng": 77.56744,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "QKBIEX1D",
+      "gtfs_stop_id": "QKbIeX1d",
+      "name": "Chandapura",
+      "lat": 12.80229,
+      "lng": 77.70441,
+      "zone": "South-East"
+    },
+    {
+      "id": "TUGC1G9Z",
+      "gtfs_stop_id": "tUgc1G9Z",
+      "name": "Chandrappanagara",
+      "lat": 12.9413,
+      "lng": 77.60255,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "NH2KDTXY",
+      "gtfs_stop_id": "nH2kdTxy",
+      "name": "Commando Hospital",
+      "lat": 12.96364,
+      "lng": 77.62641,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "SCZZHAP8",
+      "gtfs_stop_id": "SczZHAp8",
+      "name": "Corporation",
+      "lat": 12.96839,
+      "lng": 77.58675,
+      "zone": "Central"
+    },
+    {
+      "id": "PNJ4NX8A",
+      "gtfs_stop_id": "pNJ4NX8A",
+      "name": "Crown Plaza",
+      "lat": 12.85082,
+      "lng": 77.66023,
+      "zone": "South-East"
+    },
+    {
+      "id": "U34CCYPR",
+      "gtfs_stop_id": "U34cCYpR",
+      "name": "Deepanjalinagara",
+      "lat": 12.9514,
+      "lng": 77.53724,
+      "zone": "West"
+    },
+    {
+      "id": "9T3MA2LZ",
+      "gtfs_stop_id": "9t3ma2Lz",
+      "name": "Dell Dommaluru",
+      "lat": 12.95275,
+      "lng": 77.64044,
+      "zone": "East"
+    },
+    {
+      "id": "FLYXT6BB",
+      "gtfs_stop_id": "FlYXt6BB",
+      "name": "Depot-06 Gate Indiranagara",
+      "lat": 12.98255,
+      "lng": 77.63434,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "I7EO2SOO",
+      "gtfs_stop_id": "I7EO2SOo",
+      "name": "Depot-25 HSR Layout",
+      "lat": 12.91953,
+      "lng": 77.64293,
+      "zone": "South-East"
+    },
+    {
+      "id": "01X746OU",
+      "gtfs_stop_id": "01x746ou",
+      "name": "Depot-31 Gate",
+      "lat": 12.99311,
+      "lng": 77.5213,
+      "zone": "North"
+    },
+    {
+      "id": "KWTCEZL4",
+      "gtfs_stop_id": "KWTcezL4",
+      "name": "Devarabisanahalli Ring Road",
+      "lat": 12.93145,
+      "lng": 77.68686,
+      "zone": "East"
+    },
+    {
+      "id": "BDUU6UIG",
+      "gtfs_stop_id": "BduU6uig",
+      "name": "Devegowda Petrol Bunk",
+      "lat": 12.92194,
+      "lng": 77.55914,
+      "zone": "South"
+    },
+    {
+      "id": "6H6J7SPT",
+      "gtfs_stop_id": "6H6J7sPt",
+      "name": "Devinagara Cross",
+      "lat": 13.047,
+      "lng": 77.56904,
+      "zone": "North"
+    },
+    {
+      "id": "FMYXMKB7",
+      "gtfs_stop_id": "fmyxmKb7",
+      "name": "Dhoopanahalli",
+      "lat": 12.96354,
+      "lng": 77.64156,
+      "zone": "East"
+    },
+    {
+      "id": "3WWEGCG3",
+      "gtfs_stop_id": "3wwEgcG3",
+      "name": "Diacon Hospital",
+      "lat": 13.00379,
+      "lng": 77.55003,
+      "zone": "North"
+    },
+    {
+      "id": "9DPHDY4D",
+      "gtfs_stop_id": "9dPHDY4D",
+      "name": "Dodda Nekkundi Bridge",
+      "lat": 12.97496,
+      "lng": 77.6976,
+      "zone": "East"
+    },
+    {
+      "id": "Q0HCNFK4",
+      "gtfs_stop_id": "Q0HcnfK4",
+      "name": "Domlur",
+      "lat": 12.96111,
+      "lng": 77.63809,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "ZHCOJHBU",
+      "gtfs_stop_id": "ZHcojhbU",
+      "name": "Domlur Flyover",
+      "lat": 12.9577,
+      "lng": 77.64133,
+      "zone": "East"
+    },
+    {
+      "id": "FKFFDDAS",
+      "gtfs_stop_id": "fKFFDDAs",
+      "name": "E-CITY - 3M JUNCTION",
+      "lat": 12.84332,
+      "lng": 77.66029,
+      "zone": "South-East"
+    },
+    {
+      "id": "MEBNURZ8",
+      "gtfs_stop_id": "mEbNUrZ8",
+      "name": "E-CITY - SBI JUNCTION",
+      "lat": 12.84549,
+      "lng": 77.6653,
+      "zone": "South-East"
+    },
+    {
+      "id": "Y9W7SXPV",
+      "gtfs_stop_id": "Y9w7SxPV",
+      "name": "ECO Space (Intel)",
+      "lat": 12.92776,
+      "lng": 77.68049,
+      "zone": "South-East"
+    },
+    {
+      "id": "MNGXV3DR",
+      "gtfs_stop_id": "MngXV3dr",
+      "name": "EMC2",
+      "lat": 12.98256,
+      "lng": 77.69301,
+      "zone": "East"
+    },
+    {
+      "id": "DCBIHKOG",
+      "gtfs_stop_id": "dCbiHKOG",
+      "name": "ESI Hospital Rajajinagara",
+      "lat": 12.99041,
+      "lng": 77.55256,
+      "zone": "North"
+    },
+    {
+      "id": "QJPQI1XL",
+      "gtfs_stop_id": "QJPqi1xl",
+      "name": "East End Jayanagara",
+      "lat": 12.9169,
+      "lng": 77.59802,
+      "zone": "South"
+    },
+    {
+      "id": "LBK3XPI4",
+      "gtfs_stop_id": "LBK3xPI4",
+      "name": "Ejipura",
+      "lat": 12.94684,
+      "lng": 77.62876,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "43MZAT2W",
+      "gtfs_stop_id": "43mzat2w",
+      "name": "Ejipura School",
+      "lat": 12.94257,
+      "lng": 77.63085,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "F8AD3SAA",
+      "gtfs_stop_id": "F8Ad3SAa",
+      "name": "Electronic City",
+      "lat": 12.84756,
+      "lng": 77.6707,
+      "zone": "South-East"
+    },
+    {
+      "id": "UPOLFCFT",
+      "gtfs_stop_id": "uPOlfcFT",
+      "name": "Electronic City Wipro Main Gate",
+      "lat": 12.83594,
+      "lng": 77.65742,
+      "zone": "South-East"
+    },
+    {
+      "id": "VV2YDTWD",
+      "gtfs_stop_id": "VV2yDTwD",
+      "name": "Elgin Floor Mill",
+      "lat": 12.95814,
+      "lng": 77.60612,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "8E4DIYWM",
+      "gtfs_stop_id": "8e4diYwM",
+      "name": "Fairland Shop",
+      "lat": 12.95033,
+      "lng": 77.62543,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "5WIWIUAR",
+      "gtfs_stop_id": "5WiwiuaR",
+      "name": "Forum Mall Koramangala",
+      "lat": 12.9346,
+      "lng": 77.61228,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "DZEVCWCD",
+      "gtfs_stop_id": "dzEvCwCd",
+      "name": "GR Tech Park ITPL",
+      "lat": 12.98681,
+      "lng": 77.74338,
+      "zone": "East"
+    },
+    {
+      "id": "5D0HM3KA",
+      "gtfs_stop_id": "5D0hm3Ka",
+      "name": "Ganesh Bhavan",
+      "lat": 12.94411,
+      "lng": 77.56426,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "5Y32N0TO",
+      "gtfs_stop_id": "5Y32N0to",
+      "name": "Gangenahalli",
+      "lat": 13.02309,
+      "lng": 77.5841,
+      "zone": "North"
+    },
+    {
+      "id": "3Q8KYOWA",
+      "gtfs_stop_id": "3q8kYOWA",
+      "name": "Garuda Mall",
+      "lat": 12.96973,
+      "lng": 77.61052,
+      "zone": "Central"
+    },
+    {
+      "id": "JXXRDJBS",
+      "gtfs_stop_id": "jXxrDjBs",
+      "name": "Garvebhavipalya",
+      "lat": 12.89609,
+      "lng": 77.63534,
+      "zone": "South-East"
+    },
+    {
+      "id": "WFVSOBE8",
+      "gtfs_stop_id": "WfvSObe8",
+      "name": "Geddalahalli",
+      "lat": 13.03088,
+      "lng": 77.57747,
+      "zone": "North"
+    },
+    {
+      "id": "YXT53R8A",
+      "gtfs_stop_id": "yXt53R8A",
+      "name": "Geddalahalli Sanjaynagara",
+      "lat": 13.03085,
+      "lng": 77.57753,
+      "zone": "North"
+    },
+    {
+      "id": "OAKAWK3H",
+      "gtfs_stop_id": "OakaWk3h",
+      "name": "Geleyara Balaga Extension Rajajinagara",
+      "lat": 13.00595,
+      "lng": 77.54112,
+      "zone": "North"
+    },
+    {
+      "id": "HTXXEQMJ",
+      "gtfs_stop_id": "HtXXeQmJ",
+      "name": "Goraguntepalya",
+      "lat": 13.02835,
+      "lng": 77.54123,
+      "zone": "North"
+    },
+    {
+      "id": "G6NFWAN4",
+      "gtfs_stop_id": "G6nFWAN4",
+      "name": "Gottigere",
+      "lat": 12.85652,
+      "lng": 77.5889,
+      "zone": "South"
+    },
+    {
+      "id": "FWP9EEM8",
+      "gtfs_stop_id": "FwP9Eem8",
+      "name": "Govardhan Talkies",
+      "lat": 13.01853,
+      "lng": 77.55339,
+      "zone": "North"
+    },
+    {
+      "id": "ELLN72K3",
+      "gtfs_stop_id": "ELLN72k3",
+      "name": "Govt Soap Factory",
+      "lat": 13.01309,
+      "lng": 77.55438,
+      "zone": "North"
+    },
+    {
+      "id": "EEQM7OT2",
+      "gtfs_stop_id": "EEQM7ot2",
+      "name": "Graphite India",
+      "lat": 12.97821,
+      "lng": 77.71135,
+      "zone": "East"
+    },
+    {
+      "id": "9BAZLLVH",
+      "gtfs_stop_id": "9bAzLlVH",
+      "name": "Guddahatti Gate",
+      "lat": 12.78847,
+      "lng": 77.73576,
+      "zone": "South-East"
+    },
+    {
+      "id": "JMEFSZIT",
+      "gtfs_stop_id": "jMEFsZIt",
+      "name": "Guestline Hotel",
+      "lat": 12.78658,
+      "lng": 77.74192,
+      "zone": "South-East"
+    },
+    {
+      "id": "4OGLNTEA",
+      "gtfs_stop_id": "4OGlNtEA",
+      "name": "Gurappanapalya (Jayadeva Hospital)",
+      "lat": 12.91988,
+      "lng": 77.6002,
+      "zone": "South"
+    },
+    {
+      "id": "JWSMZBDJ",
+      "gtfs_stop_id": "jwSmZBdJ",
+      "name": "HAL Admin Gate",
+      "lat": 12.95813,
+      "lng": 77.66949,
+      "zone": "East"
+    },
+    {
+      "id": "OQK1WUEB",
+      "gtfs_stop_id": "oQk1wueB",
+      "name": "HAL Kalyana Mantap a",
+      "lat": 12.9546,
+      "lng": 77.68215,
+      "zone": "East"
+    },
+    {
+      "id": "AMIBMFNV",
+      "gtfs_stop_id": "aMiBmfnV",
+      "name": "HAL Main Gate",
+      "lat": 12.95821,
+      "lng": 77.66821,
+      "zone": "East"
+    },
+    {
+      "id": "TXIGKZYE",
+      "gtfs_stop_id": "TxigKzYE",
+      "name": "HBR Layout",
+      "lat": 13.03517,
+      "lng": 77.62857,
+      "zone": "North"
+    },
+    {
+      "id": "W1NMQ8MH",
+      "gtfs_stop_id": "W1nMQ8mH",
+      "name": "HSBC",
+      "lat": 12.89202,
+      "lng": 77.59882,
+      "zone": "South"
+    },
+    {
+      "id": "BINFPBQB",
+      "gtfs_stop_id": "BINFpbqB",
+      "name": "HSR Lay Out Police Station",
+      "lat": 12.92014,
+      "lng": 77.65158,
+      "zone": "South-East"
+    },
+    {
+      "id": "17SOB51C",
+      "gtfs_stop_id": "17SoB51c",
+      "name": "HSR Layout 19th Main 13th Cross",
+      "lat": 12.91582,
+      "lng": 77.65175,
+      "zone": "South-East"
+    },
+    {
+      "id": "647MSXUZ",
+      "gtfs_stop_id": "647MsxuZ",
+      "name": "HSR Layout Petrol Bunk",
+      "lat": 12.91964,
+      "lng": 77.65161,
+      "zone": "South-East"
+    },
+    {
+      "id": "LRQQWTOA",
+      "gtfs_stop_id": "LRqQwtoA",
+      "name": "HSR layout 14th Main",
+      "lat": 12.91637,
+      "lng": 77.63472,
+      "zone": "South-East"
+    },
+    {
+      "id": "8BDUHB78",
+      "gtfs_stop_id": "8bDUHB78",
+      "name": "Halasuru",
+      "lat": 12.97949,
+      "lng": 77.62949,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "Z1QSXNIU",
+      "gtfs_stop_id": "z1QsxNIU",
+      "name": "Halasuru Police Station",
+      "lat": 12.97516,
+      "lng": 77.62544,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "N5TCWQYK",
+      "gtfs_stop_id": "N5tCWQyk",
+      "name": "Hale Chandapura",
+      "lat": 12.80167,
+      "lng": 77.71143,
+      "zone": "South-East"
+    },
+    {
+      "id": "U1G5EYNH",
+      "gtfs_stop_id": "U1G5Eynh",
+      "name": "Hanumanthanagara Ward Office",
+      "lat": 12.94339,
+      "lng": 77.56602,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "7KSRORHJ",
+      "gtfs_stop_id": "7ksrOrHj",
+      "name": "Hebbagodi",
+      "lat": 12.8257,
+      "lng": 77.683,
+      "zone": "South-East"
+    },
+    {
+      "id": "XWQXIHV7",
+      "gtfs_stop_id": "xwqxIhV7",
+      "name": "Hebbala",
+      "lat": 13.04127,
+      "lng": 77.58942,
+      "zone": "North"
+    },
+    {
+      "id": "MJERC9K1",
+      "gtfs_stop_id": "mJerC9K1",
+      "name": "Helicopter Division",
+      "lat": 12.95582,
+      "lng": 77.67735,
+      "zone": "East"
+    },
+    {
+      "id": "FVYM4DXZ",
+      "gtfs_stop_id": "FvYM4dxz",
+      "name": "Hennagara Gate",
+      "lat": 12.80586,
+      "lng": 77.69939,
+      "zone": "South-East"
+    },
+    {
+      "id": "8WR57BZE",
+      "gtfs_stop_id": "8WR57Bze",
+      "name": "Hennuru Junction",
+      "lat": 13.02964,
+      "lng": 77.63134,
+      "zone": "North-East"
+    },
+    {
+      "id": "IQRMLXLM",
+      "gtfs_stop_id": "IQrmLXlm",
+      "name": "Himagiri",
+      "lat": 12.86231,
+      "lng": 77.59059,
+      "zone": "South"
+    },
+    {
+      "id": "IIENGQYU",
+      "gtfs_stop_id": "IieNGQyu",
+      "name": "Hongasandra Metro Station",
+      "lat": 12.9016,
+      "lng": 77.63199,
+      "zone": "South-East"
+    },
+    {
+      "id": "4HLUGBMI",
+      "gtfs_stop_id": "4hluGBmI",
+      "name": "Hope Farm",
+      "lat": 12.9843,
+      "lng": 77.75148,
+      "zone": "East"
+    },
+    {
+      "id": "USWHDYSJ",
+      "gtfs_stop_id": "uSWHDYsj",
+      "name": "Horamavu Signal",
+      "lat": 13.01966,
+      "lng": 77.65437,
+      "zone": "North-East"
+    },
+    {
+      "id": "LADO2CCC",
+      "gtfs_stop_id": "Lado2CCc",
+      "name": "Hosa Road Metro Station",
+      "lat": 12.87027,
+      "lng": 77.65281,
+      "zone": "South-East"
+    },
+    {
+      "id": "XMTJPEFT",
+      "gtfs_stop_id": "XMTjpEFT",
+      "name": "Hosakerehalli Junction",
+      "lat": 12.93044,
+      "lng": 77.54342,
+      "zone": "West"
+    },
+    {
+      "id": "SR9YFNEQ",
+      "gtfs_stop_id": "Sr9YFNEQ",
+      "name": "Hosakerehalli Petrol Bunk",
+      "lat": 12.933,
+      "lng": 77.54018,
+      "zone": "West"
+    },
+    {
+      "id": "KJJMW4KD",
+      "gtfs_stop_id": "kJjMW4Kd",
+      "name": "Hosmat Hospital",
+      "lat": 12.96893,
+      "lng": 77.61529,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "OBFAIA5B",
+      "gtfs_stop_id": "obFAIa5B",
+      "name": "Hosur Road Junction",
+      "lat": 12.93203,
+      "lng": 77.61318,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "7SEEUARV",
+      "gtfs_stop_id": "7SeEuArv",
+      "name": "Hulimavu Gate",
+      "lat": 12.8822,
+      "lng": 77.59623,
+      "zone": "South"
+    },
+    {
+      "id": "HJXILKKA",
+      "gtfs_stop_id": "hJXilkKA",
+      "name": "Huskur Gate (Hosur Road)",
+      "lat": 12.83603,
+      "lng": 77.67916,
+      "zone": "South-East"
+    },
+    {
+      "id": "ELZMEFRF",
+      "gtfs_stop_id": "elzmeFRf",
+      "name": "I Gate",
+      "lat": 12.97734,
+      "lng": 77.71863,
+      "zone": "East"
+    },
+    {
+      "id": "MEI4LBGW",
+      "gtfs_stop_id": "meI4lbGW",
+      "name": "ITPL",
+      "lat": 12.98766,
+      "lng": 77.73704,
+      "zone": "East"
+    },
+    {
+      "id": "9DJJVXJ6",
+      "gtfs_stop_id": "9djJvxJ6",
+      "name": "Ibbalur",
+      "lat": 12.92129,
+      "lng": 77.66217,
+      "zone": "South-East"
+    },
+    {
+      "id": "RYKV34ZA",
+      "gtfs_stop_id": "RykV34ZA",
+      "name": "Indian Express",
+      "lat": 12.98408,
+      "lng": 77.59827,
+      "zone": "Central"
+    },
+    {
+      "id": "OI1N9NJJ",
+      "gtfs_stop_id": "oi1n9Njj",
+      "name": "Indiranagara 100ft Road",
+      "lat": 12.96658,
+      "lng": 77.64141,
+      "zone": "East"
+    },
+    {
+      "id": "FB9KTWYO",
+      "gtfs_stop_id": "FB9ktwYo",
+      "name": "Indiranagara 12th Main",
+      "lat": 12.97026,
+      "lng": 77.64122,
+      "zone": "East"
+    },
+    {
+      "id": "EANLP5JN",
+      "gtfs_stop_id": "eanLp5JN",
+      "name": "Indiranagara 6th Main",
+      "lat": 12.974,
+      "lng": 77.64103,
+      "zone": "East"
+    },
+    {
+      "id": "RFTUFJZJ",
+      "gtfs_stop_id": "rFTuFJZj",
+      "name": "Indiranagara Double Road",
+      "lat": 12.97843,
+      "lng": 77.63654,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "5O3OL9N0",
+      "gtfs_stop_id": "5o3OL9n0",
+      "name": "Indiranagara Metro Station",
+      "lat": 12.97849,
+      "lng": 77.63848,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "R0PURKGN",
+      "gtfs_stop_id": "r0pURKGn",
+      "name": "Indiranagara Police Station/KFC",
+      "lat": 12.97857,
+      "lng": 77.6408,
+      "zone": "East"
+    },
+    {
+      "id": "UUCLKEWR",
+      "gtfs_stop_id": "uuCLKeWr",
+      "name": "Infosys Parking Lot",
+      "lat": 12.84993,
+      "lng": 77.66299,
+      "zone": "South-East"
+    },
+    {
+      "id": "PK1GBGQQ",
+      "gtfs_stop_id": "Pk1Gbgqq",
+      "name": "JP Nagara 3rd Phase (GD Mara)",
+      "lat": 12.90809,
+      "lng": 77.60045,
+      "zone": "South"
+    },
+    {
+      "id": "USS5MAC5",
+      "gtfs_stop_id": "USS5mac5",
+      "name": "Jai Bheem Circle (Poornima Theatre)",
+      "lat": 12.96081,
+      "lng": 77.58814,
+      "zone": "Central"
+    },
+    {
+      "id": "PYBHBNUZ",
+      "gtfs_stop_id": "PyBhbNuz",
+      "name": "Jakkasandra",
+      "lat": 12.92454,
+      "lng": 77.63826,
+      "zone": "South-East"
+    },
+    {
+      "id": "PWTCBDYU",
+      "gtfs_stop_id": "pwtcbdYu",
+      "name": "Jalabhavan Metro Station",
+      "lat": 12.92316,
+      "lng": 77.60036,
+      "zone": "South"
+    },
+    {
+      "id": "YHIKLJ5F",
+      "gtfs_stop_id": "YhIKlj5f",
+      "name": "Jalahalli Bakery",
+      "lat": 13.04264,
+      "lng": 77.54978,
+      "zone": "North"
+    },
+    {
+      "id": "EQYENVU3",
+      "gtfs_stop_id": "eqYeNvU3",
+      "name": "Jalahalli Village",
+      "lat": 13.04179,
+      "lng": 77.54725,
+      "zone": "North"
+    },
+    {
+      "id": "LB7CATLX",
+      "gtfs_stop_id": "lB7Catlx",
+      "name": "Janatha Bazar Banashankari",
+      "lat": 12.92837,
+      "lng": 77.54577,
+      "zone": "South"
+    },
+    {
+      "id": "LF5LFEIR",
+      "gtfs_stop_id": "lF5LFEir",
+      "name": "Jayanagara 18th Main",
+      "lat": 12.92328,
+      "lng": 77.58898,
+      "zone": "South"
+    },
+    {
+      "id": "UPAWEGGK",
+      "gtfs_stop_id": "UpaWEGgK",
+      "name": "Jayanagara 38th Cross",
+      "lat": 12.92101,
+      "lng": 77.58376,
+      "zone": "South"
+    },
+    {
+      "id": "MSY4IHTA",
+      "gtfs_stop_id": "MSY4IHTA",
+      "name": "Jayanagara 3rd Block",
+      "lat": 12.9318,
+      "lng": 77.58393,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "ZSSPT8N2",
+      "gtfs_stop_id": "ZsSPT8N2",
+      "name": "Jayanagara 40th Cross",
+      "lat": 12.91989,
+      "lng": 77.58068,
+      "zone": "South"
+    },
+    {
+      "id": "E4RTB7CT",
+      "gtfs_stop_id": "E4rTb7cT",
+      "name": "Jayanagara 5th Block",
+      "lat": 12.91719,
+      "lng": 77.58297,
+      "zone": "South"
+    },
+    {
+      "id": "RIPACSTV",
+      "gtfs_stop_id": "rIpACstv",
+      "name": "Jayanagara Bus Stand",
+      "lat": 12.92864,
+      "lng": 77.58475,
+      "zone": "South"
+    },
+    {
+      "id": "Q3CXPCZK",
+      "gtfs_stop_id": "q3CxpCzK",
+      "name": "Jayanagara Church",
+      "lat": 12.92828,
+      "lng": 77.58741,
+      "zone": "South"
+    },
+    {
+      "id": "XJ1FIDKH",
+      "gtfs_stop_id": "xj1FiDKH",
+      "name": "Jayanagara Telephone Exchange",
+      "lat": 12.92381,
+      "lng": 77.58382,
+      "zone": "South"
+    },
+    {
+      "id": "H8TUT7LD",
+      "gtfs_stop_id": "h8tUt7Ld",
+      "name": "Johnson Market",
+      "lat": 12.96351,
+      "lng": 77.60681,
+      "zone": "Central"
+    },
+    {
+      "id": "2QYFWT3Y",
+      "gtfs_stop_id": "2QYFWt3Y",
+      "name": "Jyothi Nivas College",
+      "lat": 12.93542,
+      "lng": 77.61453,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "S8HWXKED",
+      "gtfs_stop_id": "s8HwxkEd",
+      "name": "KH Road",
+      "lat": 12.95815,
+      "lng": 77.59299,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "TIHLD0ZB",
+      "gtfs_stop_id": "tihLd0zb",
+      "name": "KPCC Office",
+      "lat": 12.98287,
+      "lng": 77.57642,
+      "zone": "Central"
+    },
+    {
+      "id": "UKPOOHXT",
+      "gtfs_stop_id": "UKpOoHxt",
+      "name": "KR Circle",
+      "lat": 12.97386,
+      "lng": 77.58661,
+      "zone": "Central"
+    },
+    {
+      "id": "STP6SKFY",
+      "gtfs_stop_id": "Stp6sKfY",
+      "name": "KR Market",
+      "lat": 12.96368,
+      "lng": 77.57742,
+      "zone": "Central"
+    },
+    {
+      "id": "2OADGCEA",
+      "gtfs_stop_id": "2OAdgcEa",
+      "name": "KR Pura Railway Station",
+      "lat": 13.00022,
+      "lng": 77.67597,
+      "zone": "North-East"
+    },
+    {
+      "id": "HTQMNKOV",
+      "gtfs_stop_id": "HtqMNkOV",
+      "name": "KTPO",
+      "lat": 12.97702,
+      "lng": 77.72225,
+      "zone": "East"
+    },
+    {
+      "id": "OULXXASQ",
+      "gtfs_stop_id": "OULxxAsq",
+      "name": "Kadirenahalli Cross",
+      "lat": 12.91364,
+      "lng": 77.56727,
+      "zone": "South"
+    },
+    {
+      "id": "5Z6DYEI6",
+      "gtfs_stop_id": "5z6DYeI6",
+      "name": "Kadirenahalli Park",
+      "lat": 12.91762,
+      "lng": 77.56447,
+      "zone": "South"
+    },
+    {
+      "id": "DQ0KLKQ8",
+      "gtfs_stop_id": "Dq0KLkq8",
+      "name": "Kadubisanahalli",
+      "lat": 12.94259,
+      "lng": 77.69717,
+      "zone": "East"
+    },
+    {
+      "id": "3XRBYTG9",
+      "gtfs_stop_id": "3XRbytG9",
+      "name": "Kadugodi Bus Stand",
+      "lat": 12.99448,
+      "lng": 77.75769,
+      "zone": "North-East"
+    },
+    {
+      "id": "Z7LFGBIA",
+      "gtfs_stop_id": "z7LFGbiA",
+      "name": "Kalamandira Marathahalli Bridge",
+      "lat": 12.95993,
+      "lng": 77.70143,
+      "zone": "East"
+    },
+    {
+      "id": "5EAAFVEE",
+      "gtfs_stop_id": "5EaafVee",
+      "name": "Kalena Agrahara",
+      "lat": 12.86619,
+      "lng": 77.5919,
+      "zone": "South"
+    },
+    {
+      "id": "CF9NJY5J",
+      "gtfs_stop_id": "cf9nJy5j",
+      "name": "Kalkere Bannerughatta Road",
+      "lat": 12.83262,
+      "lng": 77.58906,
+      "zone": "South"
+    },
+    {
+      "id": "KDMLMBM9",
+      "gtfs_stop_id": "KDMLmBM9",
+      "name": "Kalyana Mantapa Koramangala",
+      "lat": 12.93724,
+      "lng": 77.61849,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "DHCTTYUW",
+      "gtfs_stop_id": "DHcTTyUW",
+      "name": "Kalyananagara",
+      "lat": 13.02652,
+      "lng": 77.63699,
+      "zone": "North-East"
+    },
+    {
+      "id": "VWKL4JT3",
+      "gtfs_stop_id": "VWkl4jT3",
+      "name": "Kamakya Theatre",
+      "lat": 12.92405,
+      "lng": 77.55264,
+      "zone": "South"
+    },
+    {
+      "id": "4YX0PBGQ",
+      "gtfs_stop_id": "4YX0PbGq",
+      "name": "Kanteerava Studio",
+      "lat": 13.02263,
+      "lng": 77.5327,
+      "zone": "North"
+    },
+    {
+      "id": "GCHA9XD7",
+      "gtfs_stop_id": "GCHa9xd7",
+      "name": "Karthik Nagara",
+      "lat": 12.96821,
+      "lng": 77.7017,
+      "zone": "East"
+    },
+    {
+      "id": "B76VPF5M",
+      "gtfs_stop_id": "b76VpF5M",
+      "name": "Kasthurinagara",
+      "lat": 13.004,
+      "lng": 77.66328,
+      "zone": "North-East"
+    },
+    {
+      "id": "MCFKL6AW",
+      "gtfs_stop_id": "McFKl6aW",
+      "name": "Kathriguppe",
+      "lat": 12.92535,
+      "lng": 77.54989,
+      "zone": "South"
+    },
+    {
+      "id": "GQD88UBB",
+      "gtfs_stop_id": "GqD88uBb",
+      "name": "Kempapura Hebbala (ORR)",
+      "lat": 13.04379,
+      "lng": 77.6005,
+      "zone": "North"
+    },
+    {
+      "id": "ILOUMUH4",
+      "gtfs_stop_id": "ILOumUh4",
+      "name": "Kempegowda Arch",
+      "lat": 13.00171,
+      "lng": 77.52538,
+      "zone": "North"
+    },
+    {
+      "id": "ZL5YEBLN",
+      "gtfs_stop_id": "ZL5yEBlN",
+      "name": "Kempegowda Bus Station(Majestic/KBS)",
+      "lat": 12.97751,
+      "lng": 77.57141,
+      "zone": "Central"
+    },
+    {
+      "id": "SGVOHOJF",
+      "gtfs_stop_id": "SGvOhOJF",
+      "name": "Kendriya Sadana Koramangala",
+      "lat": 12.92596,
+      "lng": 77.62026,
+      "zone": "South-East"
+    },
+    {
+      "id": "QLI7TO2D",
+      "gtfs_stop_id": "qLi7to2d",
+      "name": "Kodihalli HAL Road",
+      "lat": 12.96,
+      "lng": 77.64758,
+      "zone": "East"
+    },
+    {
+      "id": "2F8ZX1CR",
+      "gtfs_stop_id": "2F8ZX1Cr",
+      "name": "Kohinoor Ground",
+      "lat": 12.94732,
+      "lng": 77.56628,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "2CCH2HEE",
+      "gtfs_stop_id": "2CcH2heE",
+      "name": "Koli Farm Gate Bannerughatta Road",
+      "lat": 12.84145,
+      "lng": 77.58859,
+      "zone": "South"
+    },
+    {
+      "id": "ZZOQEW8E",
+      "gtfs_stop_id": "ZzOQEW8E",
+      "name": "Konappana Agarhara",
+      "lat": 12.85612,
+      "lng": 77.664,
+      "zone": "South-East"
+    },
+    {
+      "id": "AS12C3AN",
+      "gtfs_stop_id": "As12c3aN",
+      "name": "Konena Agrahara",
+      "lat": 12.95914,
+      "lng": 77.65962,
+      "zone": "East"
+    },
+    {
+      "id": "YTDBVT70",
+      "gtfs_stop_id": "ytDbvt70",
+      "name": "Koramangala 1st Block",
+      "lat": 12.9249,
+      "lng": 77.63458,
+      "zone": "South-East"
+    },
+    {
+      "id": "HQZ3M3MM",
+      "gtfs_stop_id": "hQZ3M3MM",
+      "name": "Koramangala BDA Complex",
+      "lat": 12.93076,
+      "lng": 77.62212,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "DHGVKWA7",
+      "gtfs_stop_id": "DhGvKWA7",
+      "name": "Koramangala Bus Stand",
+      "lat": 12.94087,
+      "lng": 77.62502,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "AZ7SP5PH",
+      "gtfs_stop_id": "az7sP5pH",
+      "name": "Koramangala Canara Bank",
+      "lat": 12.93487,
+      "lng": 77.62399,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "PN0ZKFVM",
+      "gtfs_stop_id": "pn0zkfvm",
+      "name": "Koramangala Police Station",
+      "lat": 12.94168,
+      "lng": 77.6218,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "ECHNMF1U",
+      "gtfs_stop_id": "eCHNMF1U",
+      "name": "Krupanidhi College",
+      "lat": 12.92388,
+      "lng": 77.62852,
+      "zone": "South-East"
+    },
+    {
+      "id": "IS09YJGJ",
+      "gtfs_stop_id": "IS09yJgJ",
+      "name": "Kudlu Gate",
+      "lat": 12.88977,
+      "lng": 77.63918,
+      "zone": "South-East"
+    },
+    {
+      "id": "1LL7NQMR",
+      "gtfs_stop_id": "1ll7NqMr",
+      "name": "Kudure Mukha Colony",
+      "lat": 12.92553,
+      "lng": 77.62563,
+      "zone": "South-East"
+    },
+    {
+      "id": "ML7LTNAI",
+      "gtfs_stop_id": "Ml7LTNAI",
+      "name": "Kundalahalli",
+      "lat": 12.95832,
+      "lng": 77.71566,
+      "zone": "East"
+    },
+    {
+      "id": "MIMMRYZT",
+      "gtfs_stop_id": "MImMryZt",
+      "name": "Kundalahalli Colony",
+      "lat": 12.97022,
+      "lng": 77.71248,
+      "zone": "East"
+    },
+    {
+      "id": "OHJVZZRC",
+      "gtfs_stop_id": "ohJvZzrC",
+      "name": "Kundalahalli Gate",
+      "lat": 12.95674,
+      "lng": 77.71499,
+      "zone": "East"
+    },
+    {
+      "id": "QR5V6USF",
+      "gtfs_stop_id": "QR5V6USf",
+      "name": "Kundalahalli Metro Station",
+      "lat": 12.97753,
+      "lng": 77.71632,
+      "zone": "East"
+    },
+    {
+      "id": "1LRAGK0W",
+      "gtfs_stop_id": "1LrAGk0w",
+      "name": "Kuvempu Circle",
+      "lat": 13.04465,
+      "lng": 77.56263,
+      "zone": "North"
+    },
+    {
+      "id": "U8E4K9PY",
+      "gtfs_stop_id": "U8e4K9PY",
+      "name": "Kuvempunagara ( BTM Layout)",
+      "lat": 12.91643,
+      "lng": 77.6159,
+      "zone": "South-East"
+    },
+    {
+      "id": "JWAO3S8S",
+      "gtfs_stop_id": "jWaO3S8S",
+      "name": "Kuvempunagara Bus Stand (BTM Layout)",
+      "lat": 12.91597,
+      "lng": 77.61623,
+      "zone": "South-East"
+    },
+    {
+      "id": "KTAEBUEM",
+      "gtfs_stop_id": "KTaEbUEM",
+      "name": "Laggere Bridge",
+      "lat": 13.00843,
+      "lng": 77.52664,
+      "zone": "North"
+    },
+    {
+      "id": "MXQHPLRT",
+      "gtfs_stop_id": "MxqHPLRT",
+      "name": "Lakkasandra",
+      "lat": 12.94383,
+      "lng": 77.59713,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "A7OG99J1",
+      "gtfs_stop_id": "a7Og99j1",
+      "name": "Lakshmipura Halasur",
+      "lat": 12.97827,
+      "lng": 77.63218,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "BAZ1BCQZ",
+      "gtfs_stop_id": "bAz1BcqZ",
+      "name": "Lalbagh Main Gate",
+      "lat": 12.95249,
+      "lng": 77.58335,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "S4OSZPV5",
+      "gtfs_stop_id": "s4oSzpv5",
+      "name": "Lalbagh West Gate (Lalbagh Metro Station)",
+      "lat": 12.94739,
+      "lng": 77.57993,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "YLKZCCFJ",
+      "gtfs_stop_id": "yLKzCCfj",
+      "name": "Lido Talkies",
+      "lat": 12.97277,
+      "lng": 77.62074,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "DNAK3G73",
+      "gtfs_stop_id": "DNAK3G73",
+      "name": "Life Style",
+      "lat": 12.96692,
+      "lng": 77.61018,
+      "zone": "Central"
+    },
+    {
+      "id": "DCYJOGIN",
+      "gtfs_stop_id": "dcYjogIN",
+      "name": "Loyola School Bannerughatta Road",
+      "lat": 12.87103,
+      "lng": 77.59364,
+      "zone": "South"
+    },
+    {
+      "id": "KFU2AU5A",
+      "gtfs_stop_id": "kFU2AU5A",
+      "name": "Lurdubayi Samudaya Bhavana",
+      "lat": 12.99752,
+      "lng": 77.52334,
+      "zone": "North"
+    },
+    {
+      "id": "KOL14ATA",
+      "gtfs_stop_id": "KOL14ata",
+      "name": "MEI Factory",
+      "lat": 13.02652,
+      "lng": 77.54439,
+      "zone": "North"
+    },
+    {
+      "id": "XQ4LPKQO",
+      "gtfs_stop_id": "xq4LPkQo",
+      "name": "MG Road Metro Station",
+      "lat": 12.9756,
+      "lng": 77.60671,
+      "zone": "Central"
+    },
+    {
+      "id": "BU7NDZCC",
+      "gtfs_stop_id": "Bu7NDzcC",
+      "name": "MG Statue",
+      "lat": 12.97779,
+      "lng": 77.60204,
+      "zone": "Central"
+    },
+    {
+      "id": "1PQWPTVY",
+      "gtfs_stop_id": "1PQwPTvy",
+      "name": "MICO Factory Junction",
+      "lat": 12.94427,
+      "lng": 77.60293,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "JJEHENWN",
+      "gtfs_stop_id": "JJeHEnWn",
+      "name": "MICO Gate Adugodi",
+      "lat": 12.94399,
+      "lng": 77.60532,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "HIKKDO94",
+      "gtfs_stop_id": "HiKKdO94",
+      "name": "MICO Layout",
+      "lat": 12.91682,
+      "lng": 77.60407,
+      "zone": "South"
+    },
+    {
+      "id": "QNAQXTTE",
+      "gtfs_stop_id": "QNAqXtTe",
+      "name": "MICO Layout BTM",
+      "lat": 12.91657,
+      "lng": 77.60427,
+      "zone": "South"
+    },
+    {
+      "id": "MPMLUMBN",
+      "gtfs_stop_id": "mPMLUMbn",
+      "name": "MICO Layout Checkpost Gopalan Mall",
+      "lat": 12.91413,
+      "lng": 77.60001,
+      "zone": "South"
+    },
+    {
+      "id": "PBOCLHZL",
+      "gtfs_stop_id": "pboClhzL",
+      "name": "MICO Layout Checkpost Gopalan mall",
+      "lat": 12.91354,
+      "lng": 77.5998,
+      "zone": "South"
+    },
+    {
+      "id": "YWFIFY9B",
+      "gtfs_stop_id": "ywFIFy9b",
+      "name": "MM Industries",
+      "lat": 12.9295,
+      "lng": 77.57372,
+      "zone": "South"
+    },
+    {
+      "id": "E4TENA88",
+      "gtfs_stop_id": "E4tEna88",
+      "name": "MS Building",
+      "lat": 12.97677,
+      "lng": 77.58922,
+      "zone": "Central"
+    },
+    {
+      "id": "AXDOGQCY",
+      "gtfs_stop_id": "AXdOgQCY",
+      "name": "Madhavan Park",
+      "lat": 12.93644,
+      "lng": 77.58392,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "SXEEL7CJ",
+      "gtfs_stop_id": "sxeel7cJ",
+      "name": "Madivala",
+      "lat": 12.92023,
+      "lng": 77.62066,
+      "zone": "South-East"
+    },
+    {
+      "id": "ZQCQOQIJ",
+      "gtfs_stop_id": "ZqCQoqIj",
+      "name": "Madivala Masidi",
+      "lat": 12.92479,
+      "lng": 77.61852,
+      "zone": "South-East"
+    },
+    {
+      "id": "01AKSIF4",
+      "gtfs_stop_id": "01AKSif4",
+      "name": "Magadi Road Metro Station",
+      "lat": 12.97562,
+      "lng": 77.55479,
+      "zone": "West"
+    },
+    {
+      "id": "9XGN06I0",
+      "gtfs_stop_id": "9XGn06I0",
+      "name": "Magadi Road Tollgate",
+      "lat": 12.97462,
+      "lng": 77.54898,
+      "zone": "West"
+    },
+    {
+      "id": "O1BD4VQY",
+      "gtfs_stop_id": "o1bD4vQy",
+      "name": "Mahadevapura Ring Road",
+      "lat": 12.98823,
+      "lng": 77.6895,
+      "zone": "East"
+    },
+    {
+      "id": "BSYSKM8K",
+      "gtfs_stop_id": "BSySKM8k",
+      "name": "Maharani College",
+      "lat": 12.97703,
+      "lng": 77.5858,
+      "zone": "Central"
+    },
+    {
+      "id": "DZTTTNTN",
+      "gtfs_stop_id": "DZtttNTn",
+      "name": "Mahila Seva Samaja",
+      "lat": 12.95362,
+      "lng": 77.57379,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "SIA7NZOF",
+      "gtfs_stop_id": "SIa7nzOf",
+      "name": "Makkala Koota",
+      "lat": 12.95664,
+      "lng": 77.57383,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "B4IAW8JH",
+      "gtfs_stop_id": "b4iaW8Jh",
+      "name": "Malagala",
+      "lat": 12.97856,
+      "lng": 77.51502,
+      "zone": "West"
+    },
+    {
+      "id": "7YD0M6NS",
+      "gtfs_stop_id": "7yd0M6Ns",
+      "name": "Maniksha Parade Ground",
+      "lat": 12.97746,
+      "lng": 77.60771,
+      "zone": "Central"
+    },
+    {
+      "id": "PTQHVHRZ",
+      "gtfs_stop_id": "ptqhvHrz",
+      "name": "Manipal Centre MG Road",
+      "lat": 12.97493,
+      "lng": 77.61436,
+      "zone": "Central"
+    },
+    {
+      "id": "UMPMSHUF",
+      "gtfs_stop_id": "UmPmSHuf",
+      "name": "Manjunatha Nagara",
+      "lat": 12.99607,
+      "lng": 77.55144,
+      "zone": "North"
+    },
+    {
+      "id": "THYIZZCV",
+      "gtfs_stop_id": "ThyiZZCv",
+      "name": "Manuvana",
+      "lat": 12.97431,
+      "lng": 77.54454,
+      "zone": "West"
+    },
+    {
+      "id": "MGEDIWO1",
+      "gtfs_stop_id": "mGeDiWo1",
+      "name": "Manyatha Tech Park",
+      "lat": 13.0412,
+      "lng": 77.62095,
+      "zone": "North"
+    },
+    {
+      "id": "9JL70WFS",
+      "gtfs_stop_id": "9jL70wFS",
+      "name": "Marathahalli",
+      "lat": 12.95626,
+      "lng": 77.69409,
+      "zone": "East"
+    },
+    {
+      "id": "VPTTRD0V",
+      "gtfs_stop_id": "VptTRd0V",
+      "name": "Marathahalli Bridge",
+      "lat": 12.95488,
+      "lng": 77.70053,
+      "zone": "East"
+    },
+    {
+      "id": "LQ5FPX5B",
+      "gtfs_stop_id": "lQ5fPX5B",
+      "name": "Marathahalli Multiplex",
+      "lat": 12.95227,
+      "lng": 77.70002,
+      "zone": "East"
+    },
+    {
+      "id": "VFJ6SNJ2",
+      "gtfs_stop_id": "VFj6Snj2",
+      "name": "Marenahalli(Marenahalli Metro Station)",
+      "lat": 12.9172,
+      "lng": 77.58948,
+      "zone": "South"
+    },
+    {
+      "id": "D2UUW9EH",
+      "gtfs_stop_id": "d2UuW9Eh",
+      "name": "Maruthi Circle",
+      "lat": 12.94348,
+      "lng": 77.55851,
+      "zone": "West"
+    },
+    {
+      "id": "3UGASKJX",
+      "gtfs_stop_id": "3uGAsKJX",
+      "name": "Maruthi Mandira",
+      "lat": 12.96767,
+      "lng": 77.53613,
+      "zone": "West"
+    },
+    {
+      "id": "ETIWXTMY",
+      "gtfs_stop_id": "EtiWxTmy",
+      "name": "Mayohall",
+      "lat": 12.97336,
+      "lng": 77.6099,
+      "zone": "Central"
+    },
+    {
+      "id": "RY3DJWR5",
+      "gtfs_stop_id": "Ry3dJwr5",
+      "name": "Meenakshi Temple",
+      "lat": 12.87467,
+      "lng": 77.5949,
+      "zone": "South"
+    },
+    {
+      "id": "GZOZ0MXU",
+      "gtfs_stop_id": "gZoZ0mXu",
+      "name": "Mekhri Circle",
+      "lat": 13.0175,
+      "lng": 77.58385,
+      "zone": "North"
+    },
+    {
+      "id": "MREGVRCY",
+      "gtfs_stop_id": "mrEGvRcY",
+      "name": "Military Accounts Office",
+      "lat": 12.96694,
+      "lng": 77.62089,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "YPZKMBN8",
+      "gtfs_stop_id": "YpZkmBN8",
+      "name": "Military Bridge",
+      "lat": 12.9459,
+      "lng": 77.63992,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "HWYDLNGI",
+      "gtfs_stop_id": "HWydlNGI",
+      "name": "Minerva Circle",
+      "lat": 12.95387,
+      "lng": 77.57992,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "0GE31GDS",
+      "gtfs_stop_id": "0ge31GDs",
+      "name": "Minerva Mill",
+      "lat": 12.97945,
+      "lng": 77.56435,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "KUYCJGFQ",
+      "gtfs_stop_id": "kuycjgFQ",
+      "name": "Modern Food Goraguntepalya",
+      "lat": 13.02482,
+      "lng": 77.53395,
+      "zone": "North"
+    },
+    {
+      "id": "0IJZ3BJH",
+      "gtfs_stop_id": "0IJz3Bjh",
+      "name": "Muneshwara Devasthana",
+      "lat": 12.93638,
+      "lng": 77.60651,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "OBE8QUNY",
+      "gtfs_stop_id": "OBe8quNY",
+      "name": "Munnekolalu Cross",
+      "lat": 12.9564,
+      "lng": 77.70927,
+      "zone": "East"
+    },
+    {
+      "id": "UR3OWNQZ",
+      "gtfs_stop_id": "ur3OwNQZ",
+      "name": "Murugeshpalya",
+      "lat": 12.95936,
+      "lng": 77.65618,
+      "zone": "East"
+    },
+    {
+      "id": "CG9GXS2C",
+      "gtfs_stop_id": "cg9gxs2C",
+      "name": "Muthyalanagara Cross",
+      "lat": 13.04374,
+      "lng": 77.55325,
+      "zone": "North"
+    },
+    {
+      "id": "VDRXVGQV",
+      "gtfs_stop_id": "vDrxvgQv",
+      "name": "Mysore Bank",
+      "lat": 12.97372,
+      "lng": 77.58157,
+      "zone": "Central"
+    },
+    {
+      "id": "IGKRWIMD",
+      "gtfs_stop_id": "igkRWimD",
+      "name": "Mysore Road Metro Station",
+      "lat": 12.94633,
+      "lng": 77.52972,
+      "zone": "West"
+    },
+    {
+      "id": "RW0L59SQ",
+      "gtfs_stop_id": "RW0L59SQ",
+      "name": "NAL Manipal Hospital",
+      "lat": 12.95964,
+      "lng": 77.65076,
+      "zone": "East"
+    },
+    {
+      "id": "TH298DEY",
+      "gtfs_stop_id": "TH298DEy",
+      "name": "Nagarabhavi 12th Block",
+      "lat": 12.96018,
+      "lng": 77.51398,
+      "zone": "West"
+    },
+    {
+      "id": "T0PYGBVG",
+      "gtfs_stop_id": "t0PYgbVG",
+      "name": "Nagarabhavi 1st Stage 3rd Block",
+      "lat": 12.95286,
+      "lng": 77.52017,
+      "zone": "West"
+    },
+    {
+      "id": "B4EBHFPF",
+      "gtfs_stop_id": "B4EbHFPf",
+      "name": "Nagarabhavi BDA Complex Cross",
+      "lat": 12.97199,
+      "lng": 77.51278,
+      "zone": "West"
+    },
+    {
+      "id": "7CQXI4YU",
+      "gtfs_stop_id": "7CqXI4yU",
+      "name": "Nagarabhavi Circle",
+      "lat": 12.95894,
+      "lng": 77.51681,
+      "zone": "West"
+    },
+    {
+      "id": "K2GOZNYQ",
+      "gtfs_stop_id": "K2GOzNYQ",
+      "name": "Nagashetty halli",
+      "lat": 13.04171,
+      "lng": 77.57273,
+      "zone": "North"
+    },
+    {
+      "id": "XQLB7YDH",
+      "gtfs_stop_id": "xqlB7YdH",
+      "name": "Nagawara Junction",
+      "lat": 13.0402,
+      "lng": 77.62454,
+      "zone": "North"
+    },
+    {
+      "id": "ZKVQKWBK",
+      "gtfs_stop_id": "ZkvQkWbK",
+      "name": "Nandhini Layout (Outer Ring Road)",
+      "lat": 13.01473,
+      "lng": 77.53052,
+      "zone": "North"
+    },
+    {
+      "id": "YQAPUF84",
+      "gtfs_stop_id": "yQaPUf84",
+      "name": "Nandhini Talkies",
+      "lat": 13.00383,
+      "lng": 77.54339,
+      "zone": "North"
+    },
+    {
+      "id": "AXDYYLRD",
+      "gtfs_stop_id": "aXDyYlrD",
+      "name": "Nandini Layout Ring Road",
+      "lat": 13.0116,
+      "lng": 77.52853,
+      "zone": "North"
+    },
+    {
+      "id": "SIERHHEZ",
+      "gtfs_stop_id": "sIErhHEz",
+      "name": "National College",
+      "lat": 12.94942,
+      "lng": 77.57379,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "SYHCKOZT",
+      "gtfs_stop_id": "sYhCkOZt",
+      "name": "National Games Village Gate",
+      "lat": 12.94868,
+      "lng": 77.61997,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "JQHAZ3FW",
+      "gtfs_stop_id": "jqhAZ3FW",
+      "name": "Navarang Theatre",
+      "lat": 12.99825,
+      "lng": 77.55096,
+      "zone": "North"
+    },
+    {
+      "id": "0ZRA7JL5",
+      "gtfs_stop_id": "0zRa7Jl5",
+      "name": "Nayandahalli Junction",
+      "lat": 12.94509,
+      "lng": 77.52857,
+      "zone": "West"
+    },
+    {
+      "id": "DKMQCKYT",
+      "gtfs_stop_id": "DKmqCKYt",
+      "name": "Neraluru Gate",
+      "lat": 12.79217,
+      "lng": 77.72813,
+      "zone": "South-East"
+    },
+    {
+      "id": "33DBLPWD",
+      "gtfs_stop_id": "33dbLpwd",
+      "name": "New Horizon College",
+      "lat": 12.93544,
+      "lng": 77.69123,
+      "zone": "East"
+    },
+    {
+      "id": "QRQIU4GH",
+      "gtfs_stop_id": "QRqIu4Gh",
+      "name": "New Horizon School",
+      "lat": 12.9689,
+      "lng": 77.64129,
+      "zone": "East"
+    },
+    {
+      "id": "P22LKXTJ",
+      "gtfs_stop_id": "p22lKXtJ",
+      "name": "Nimhans Hospital",
+      "lat": 12.93871,
+      "lng": 77.59824,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "AHV5E6GJ",
+      "gtfs_stop_id": "AHv5E6gj",
+      "name": "Nirmala Store",
+      "lat": 12.94162,
+      "lng": 77.55957,
+      "zone": "West"
+    },
+    {
+      "id": "TWY1J1D0",
+      "gtfs_stop_id": "TWy1J1D0",
+      "name": "North Road",
+      "lat": 12.94828,
+      "lng": 77.57066,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "AKXWQVMV",
+      "gtfs_stop_id": "AkXwqvmv",
+      "name": "Okalipuram",
+      "lat": 12.98267,
+      "lng": 77.56837,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "JCN26NEK",
+      "gtfs_stop_id": "jcn26nEk",
+      "name": "Old Police Station Rajajinagara",
+      "lat": 12.98928,
+      "lng": 77.55438,
+      "zone": "West"
+    },
+    {
+      "id": "IYS3VAFQ",
+      "gtfs_stop_id": "iYS3VaFQ",
+      "name": "PES College",
+      "lat": 12.93489,
+      "lng": 77.53707,
+      "zone": "West"
+    },
+    {
+      "id": "BJUWN5YG",
+      "gtfs_stop_id": "BjUwN5Yg",
+      "name": "PESCE College Electronic City",
+      "lat": 12.85897,
+      "lng": 77.66179,
+      "zone": "South-East"
+    },
+    {
+      "id": "H1IYGDWM",
+      "gtfs_stop_id": "H1IygDwm",
+      "name": "Palace Ground",
+      "lat": 13.01057,
+      "lng": 77.58378,
+      "zone": "North"
+    },
+    {
+      "id": "IY0W7TPO",
+      "gtfs_stop_id": "IY0W7Tpo",
+      "name": "Passport Office Koramangala",
+      "lat": 12.94595,
+      "lng": 77.61863,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "DKRNAYBJ",
+      "gtfs_stop_id": "DkrnAyBj",
+      "name": "Pattandur Agrahara Gate",
+      "lat": 12.98803,
+      "lng": 77.73354,
+      "zone": "East"
+    },
+    {
+      "id": "SYDANNTN",
+      "gtfs_stop_id": "SyDanNtn",
+      "name": "Philomenas Hospital",
+      "lat": 12.96481,
+      "lng": 77.61005,
+      "zone": "Central"
+    },
+    {
+      "id": "QA44KVZT",
+      "gtfs_stop_id": "qA44kvZt",
+      "name": "Pothalappa Garden",
+      "lat": 12.9498,
+      "lng": 77.60597,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "LJZLHJ02",
+      "gtfs_stop_id": "lJZlHj02",
+      "name": "Prabasnagara",
+      "lat": 12.81172,
+      "lng": 77.57851,
+      "zone": "South"
+    },
+    {
+      "id": "5GE5IFVA",
+      "gtfs_stop_id": "5gE5ifVA",
+      "name": "Prasanna Theater",
+      "lat": 12.97542,
+      "lng": 77.55288,
+      "zone": "West"
+    },
+    {
+      "id": "6WIAV6BX",
+      "gtfs_stop_id": "6WIaV6bX",
+      "name": "RM Guttahalli",
+      "lat": 12.99977,
+      "lng": 77.58392,
+      "zone": "North"
+    },
+    {
+      "id": "DKAPZ7UF",
+      "gtfs_stop_id": "dkAPz7uf",
+      "name": "RMC Yard",
+      "lat": 13.02462,
+      "lng": 77.54776,
+      "zone": "North"
+    },
+    {
+      "id": "7IRZAFXW",
+      "gtfs_stop_id": "7iRzAFXw",
+      "name": "RMS Sanjayanagara",
+      "lat": 13.03695,
+      "lng": 77.57454,
+      "zone": "North"
+    },
+    {
+      "id": "ZDEYBCW7",
+      "gtfs_stop_id": "zDEyBCW7",
+      "name": "RV Teachers College",
+      "lat": 12.94446,
+      "lng": 77.5799,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "SMJCLWT2",
+      "gtfs_stop_id": "SmJclwt2",
+      "name": "Ragigudda Temple",
+      "lat": 12.91701,
+      "lng": 77.59303,
+      "zone": "South"
+    },
+    {
+      "id": "VR2V9FA3",
+      "gtfs_stop_id": "VR2V9Fa3",
+      "name": "Rajajinagara 1st Block",
+      "lat": 13.00476,
+      "lng": 77.54923,
+      "zone": "North"
+    },
+    {
+      "id": "ZZDV40RU",
+      "gtfs_stop_id": "ZzDV40RU",
+      "name": "Rajajinagara 1st Block Canara Bank",
+      "lat": 13.00089,
+      "lng": 77.55044,
+      "zone": "North"
+    },
+    {
+      "id": "76AAAAJW",
+      "gtfs_stop_id": "76AaaAJW",
+      "name": "Rajajinagara Entrance",
+      "lat": 12.98428,
+      "lng": 77.55721,
+      "zone": "West"
+    },
+    {
+      "id": "VWR3SURO",
+      "gtfs_stop_id": "vWR3SURO",
+      "name": "Rajkumar Punya Bhoomi",
+      "lat": 13.01818,
+      "lng": 77.53163,
+      "zone": "North"
+    },
+    {
+      "id": "XODEEKDX",
+      "gtfs_stop_id": "XodeeKDX",
+      "name": "Rama Mandira Rajajinagara",
+      "lat": 12.98623,
+      "lng": 77.55636,
+      "zone": "West"
+    },
+    {
+      "id": "Q65SMQS8",
+      "gtfs_stop_id": "q65SMqs8",
+      "name": "Ramakrishna Ashrama",
+      "lat": 12.94715,
+      "lng": 77.56783,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "7AULEP30",
+      "gtfs_stop_id": "7aulEP30",
+      "name": "Rani Saraladevi High School",
+      "lat": 12.93767,
+      "lng": 77.585,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "35XAUD87",
+      "gtfs_stop_id": "35XAuD87",
+      "name": "Ravi Tent",
+      "lat": 12.95166,
+      "lng": 77.62138,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "F8DZYKE7",
+      "gtfs_stop_id": "F8DzyKe7",
+      "name": "Reliance Petrol Bunk Goraguntepalya",
+      "lat": 13.02861,
+      "lng": 77.53612,
+      "zone": "North"
+    },
+    {
+      "id": "8W2OPT70",
+      "gtfs_stop_id": "8w2OPT70",
+      "name": "Richmond Circle",
+      "lat": 12.96738,
+      "lng": 77.59946,
+      "zone": "Central"
+    },
+    {
+      "id": "9XBE7TTI",
+      "gtfs_stop_id": "9XBe7tti",
+      "name": "Roopena Agrahara",
+      "lat": 12.91158,
+      "lng": 77.62579,
+      "zone": "South-East"
+    },
+    {
+      "id": "6WLK3WKB",
+      "gtfs_stop_id": "6WlK3wKb",
+      "name": "Ryan International School",
+      "lat": 12.81956,
+      "lng": 77.58481,
+      "zone": "South"
+    },
+    {
+      "id": "8NHMDLWO",
+      "gtfs_stop_id": "8NHmdlwo",
+      "name": "SAP Labs",
+      "lat": 12.9778,
+      "lng": 77.7144,
+      "zone": "East"
+    },
+    {
+      "id": "TKJBI4GE",
+      "gtfs_stop_id": "TKjBI4ge",
+      "name": "SFS High School Hebbagodi",
+      "lat": 12.83359,
+      "lng": 77.68,
+      "zone": "South-East"
+    },
+    {
+      "id": "C4JVQ68B",
+      "gtfs_stop_id": "c4JvQ68b",
+      "name": "SI Apartment HSR Layout",
+      "lat": 12.91668,
+      "lng": 77.6294,
+      "zone": "South-East"
+    },
+    {
+      "id": "WBTXW6T0",
+      "gtfs_stop_id": "WbtxW6T0",
+      "name": "Sagar Hospital",
+      "lat": 12.92832,
+      "lng": 77.59936,
+      "zone": "South"
+    },
+    {
+      "id": "QOJZF6OW",
+      "gtfs_stop_id": "qoJZf6Ow",
+      "name": "Sampangiram Nagara",
+      "lat": 12.82533,
+      "lng": 77.58621,
+      "zone": "South"
+    },
+    {
+      "id": "S9HFPRUK",
+      "gtfs_stop_id": "s9Hfpruk",
+      "name": "Sampigehalli Bannerughatta",
+      "lat": 12.80536,
+      "lng": 77.57887,
+      "zone": "South"
+    },
+    {
+      "id": "IUAY3NK7",
+      "gtfs_stop_id": "iUAY3Nk7",
+      "name": "Sangam Circle",
+      "lat": 12.91763,
+      "lng": 77.57733,
+      "zone": "South"
+    },
+    {
+      "id": "9IYTIK6K",
+      "gtfs_stop_id": "9iyTik6k",
+      "name": "Sanjay Gandhi Hospital",
+      "lat": 12.927,
+      "lng": 77.59299,
+      "zone": "South"
+    },
+    {
+      "id": "YUKYXS6N",
+      "gtfs_stop_id": "yUkyXs6N",
+      "name": "Sanjayanagara",
+      "lat": 13.0342,
+      "lng": 77.57567,
+      "zone": "North"
+    },
+    {
+      "id": "EJFSLYJH",
+      "gtfs_stop_id": "EjFsLyjH",
+      "name": "Sarjapura Ring Road Junction",
+      "lat": 12.92203,
+      "lng": 77.66825,
+      "zone": "South-East"
+    },
+    {
+      "id": "LGAMYDXH",
+      "gtfs_stop_id": "lgaMYdxH",
+      "name": "Sathya Sai Hospital",
+      "lat": 12.9823,
+      "lng": 77.72773,
+      "zone": "East"
+    },
+    {
+      "id": "BL2TU2JL",
+      "gtfs_stop_id": "Bl2tU2Jl",
+      "name": "Sattva Anugraha Apartment",
+      "lat": 12.98291,
+      "lng": 77.51833,
+      "zone": "West"
+    },
+    {
+      "id": "RHK1C8EV",
+      "gtfs_stop_id": "RhK1C8ev",
+      "name": "Shanthinagara Bus Stand",
+      "lat": 12.95483,
+      "lng": 77.59235,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "FMRMUZWK",
+      "gtfs_stop_id": "fMRMuZWk",
+      "name": "Shastri Bakery",
+      "lat": 12.92369,
+      "lng": 77.57365,
+      "zone": "South"
+    },
+    {
+      "id": "UXX2WOIY",
+      "gtfs_stop_id": "UxX2Woiy",
+      "name": "Shine Bakery",
+      "lat": 12.95063,
+      "lng": 77.62384,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "UGBHYI8G",
+      "gtfs_stop_id": "UGBhYI8G",
+      "name": "Shivajinagara Bus Station",
+      "lat": 12.98328,
+      "lng": 77.60304,
+      "zone": "Central"
+    },
+    {
+      "id": "AMJKWDSV",
+      "gtfs_stop_id": "aMJkwdsV",
+      "name": "Shivananda Store",
+      "lat": 12.98735,
+      "lng": 77.58022,
+      "zone": "Central"
+    },
+    {
+      "id": "UF2RKTKD",
+      "gtfs_stop_id": "UF2rktkD",
+      "name": "Shoolay Circle",
+      "lat": 12.96656,
+      "lng": 77.6066,
+      "zone": "Central"
+    },
+    {
+      "id": "3TFS1UGY",
+      "gtfs_stop_id": "3tFS1uGy",
+      "name": "Shrinivagilu Ejipura",
+      "lat": 12.93859,
+      "lng": 77.63265,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "XSVXBLJI",
+      "gtfs_stop_id": "Xsvxblji",
+      "name": "Shrinivagilu Junction",
+      "lat": 12.93917,
+      "lng": 77.63229,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "HR5ZKYFY",
+      "gtfs_stop_id": "Hr5Zkyfy",
+      "name": "Siemens",
+      "lat": 12.84556,
+      "lng": 77.66215,
+      "zone": "South-East"
+    },
+    {
+      "id": "AKOA46ZL",
+      "gtfs_stop_id": "Akoa46zL",
+      "name": "Singasandra",
+      "lat": 12.87729,
+      "lng": 77.64686,
+      "zone": "South-East"
+    },
+    {
+      "id": "NWFIVNZT",
+      "gtfs_stop_id": "nwFiVnZT",
+      "name": "Singasandra Metro Station",
+      "lat": 12.88064,
+      "lng": 77.64486,
+      "zone": "South-East"
+    },
+    {
+      "id": "9JEYJVSD",
+      "gtfs_stop_id": "9JeyjvSD",
+      "name": "Sony World 80Ft Road koramangala",
+      "lat": 12.93793,
+      "lng": 77.62766,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "3WJEBMAP",
+      "gtfs_stop_id": "3wjeBmaP",
+      "name": "Sony World 80ft Road Koramangala",
+      "lat": 12.93782,
+      "lng": 77.62639,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "9AYFJSYD",
+      "gtfs_stop_id": "9aYfJSyd",
+      "name": "Srinagara Bus Station",
+      "lat": 12.94425,
+      "lng": 77.55479,
+      "zone": "West"
+    },
+    {
+      "id": "4FPJQRNR",
+      "gtfs_stop_id": "4FPjQrnR",
+      "name": "St Johns Hospital",
+      "lat": 12.92933,
+      "lng": 77.61594,
+      "zone": "South-East"
+    },
+    {
+      "id": "FSV6DOCG",
+      "gtfs_stop_id": "FSv6DoCg",
+      "name": "St Joseph College",
+      "lat": 12.97036,
+      "lng": 77.60368,
+      "zone": "Central"
+    },
+    {
+      "id": "NPKXGPCR",
+      "gtfs_stop_id": "npKxGPcR",
+      "name": "St Josephs Indian School/ Malya Hospital",
+      "lat": 12.97052,
+      "lng": 77.5943,
+      "zone": "Central"
+    },
+    {
+      "id": "SNZWLCPQ",
+      "gtfs_stop_id": "SNzwLcpQ",
+      "name": "St Marthas Hospital",
+      "lat": 12.96945,
+      "lng": 77.58716,
+      "zone": "Central"
+    },
+    {
+      "id": "VHTTJD1W",
+      "gtfs_stop_id": "vHttJD1w",
+      "name": "St Patrick Church",
+      "lat": 12.97029,
+      "lng": 77.60512,
+      "zone": "Central"
+    },
+    {
+      "id": "HY3ZXLW7",
+      "gtfs_stop_id": "hy3zXLW7",
+      "name": "St francis College",
+      "lat": 12.92432,
+      "lng": 77.63124,
+      "zone": "South-East"
+    },
+    {
+      "id": "ZW63HBHU",
+      "gtfs_stop_id": "zw63hbhu",
+      "name": "Subbaiah Circle",
+      "lat": 12.96262,
+      "lng": 77.59111,
+      "zone": "Central"
+    },
+    {
+      "id": "KPHNLM6H",
+      "gtfs_stop_id": "kPhnLm6h",
+      "name": "Subramanya Swamy Temple",
+      "lat": 12.94171,
+      "lng": 77.562,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "BH1MMVPO",
+      "gtfs_stop_id": "bh1mmvPO",
+      "name": "Sujatha Talkies",
+      "lat": 12.98246,
+      "lng": 77.56208,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "GFPEODU8",
+      "gtfs_stop_id": "GfPEODU8",
+      "name": "Summanahalli",
+      "lat": 12.98815,
+      "lng": 77.51951,
+      "zone": "West"
+    },
+    {
+      "id": "MLJ738UF",
+      "gtfs_stop_id": "Mlj738uF",
+      "name": "Swastik Sheshadripuram college",
+      "lat": 12.98798,
+      "lng": 77.57422,
+      "zone": "Central"
+    },
+    {
+      "id": "C28VSEBC",
+      "gtfs_stop_id": "C28vsEBC",
+      "name": "Syndicate Bank",
+      "lat": 12.9466,
+      "lng": 77.56423,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "67ETQ9C4",
+      "gtfs_stop_id": "67Etq9c4",
+      "name": "T John College",
+      "lat": 12.84984,
+      "lng": 77.58834,
+      "zone": "South"
+    },
+    {
+      "id": "2AT4ZVQY",
+      "gtfs_stop_id": "2aT4zvqY",
+      "name": "Tata Silk Farm",
+      "lat": 12.93589,
+      "lng": 77.57384,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "CPIV759B",
+      "gtfs_stop_id": "CPIv759B",
+      "name": "Tavarekere Metro Station(Bannerughatta Road)",
+      "lat": 12.9302,
+      "lng": 77.60067,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "JV5ANQS2",
+      "gtfs_stop_id": "Jv5anQS2",
+      "name": "Tin Factory",
+      "lat": 12.99698,
+      "lng": 77.66937,
+      "zone": "North-East"
+    },
+    {
+      "id": "ZUFASYZ8",
+      "gtfs_stop_id": "ZufASYz8",
+      "name": "Tirumagondanahalli",
+      "lat": 12.79438,
+      "lng": 77.72032,
+      "zone": "South-East"
+    },
+    {
+      "id": "D7OIBRNZ",
+      "gtfs_stop_id": "d7oiBRNZ",
+      "name": "Town Hall",
+      "lat": 12.96353,
+      "lng": 77.58507,
+      "zone": "Central"
+    },
+    {
+      "id": "EUB3Z31O",
+      "gtfs_stop_id": "EuB3z31O",
+      "name": "Trinity Circle",
+      "lat": 12.97071,
+      "lng": 77.61959,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "AREL1TIF",
+      "gtfs_stop_id": "aRel1TiF",
+      "name": "Trinity Metro Station",
+      "lat": 12.97315,
+      "lng": 77.61685,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "BMQRWFMY",
+      "gtfs_stop_id": "bmQRWFmy",
+      "name": "Vannarapet",
+      "lat": 12.95625,
+      "lng": 77.62095,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "MWGVG3HN",
+      "gtfs_stop_id": "Mwgvg3Hn",
+      "name": "Veerabhadra Nagara",
+      "lat": 12.93828,
+      "lng": 77.53343,
+      "zone": "West"
+    },
+    {
+      "id": "6W5VARFO",
+      "gtfs_stop_id": "6W5VaRFO",
+      "name": "Veeranapalya",
+      "lat": 13.04231,
+      "lng": 77.61382,
+      "zone": "North"
+    },
+    {
+      "id": "YAZSQL1G",
+      "gtfs_stop_id": "yAzsql1G",
+      "name": "Veerasandra Hosur Road",
+      "lat": 12.84012,
+      "lng": 77.67674,
+      "zone": "South-East"
+    },
+    {
+      "id": "JGHNO28F",
+      "gtfs_stop_id": "jgHno28F",
+      "name": "Velankani Drive",
+      "lat": 12.85116,
+      "lng": 77.65763,
+      "zone": "South-East"
+    },
+    {
+      "id": "YLYFXB8X",
+      "gtfs_stop_id": "yLyfxB8x",
+      "name": "Vidhana Soudha Karnataka High Court",
+      "lat": 12.9802,
+      "lng": 77.59296,
+      "zone": "Central"
+    },
+    {
+      "id": "MDV5UD7A",
+      "gtfs_stop_id": "mDV5UD7A",
+      "name": "Vijaya Bank Bannerughatta",
+      "lat": 12.81559,
+      "lng": 77.58317,
+      "zone": "South"
+    },
+    {
+      "id": "PP4EG3UV",
+      "gtfs_stop_id": "Pp4EG3uV",
+      "name": "Vijaya Bank Colony Ring Road",
+      "lat": 13.01726,
+      "lng": 77.65992,
+      "zone": "North-East"
+    },
+    {
+      "id": "5FMFIGSC",
+      "gtfs_stop_id": "5fmFigsC",
+      "name": "Vijayanagara",
+      "lat": 12.97192,
+      "lng": 77.53766,
+      "zone": "West"
+    },
+    {
+      "id": "SC2UWTM3",
+      "gtfs_stop_id": "SC2uWTm3",
+      "name": "Vijayanagara Bus Station",
+      "lat": 12.96558,
+      "lng": 77.53492,
+      "zone": "West"
+    },
+    {
+      "id": "YDM6W5SA",
+      "gtfs_stop_id": "YDM6W5sa",
+      "name": "Vijayanagara Vijaya Bank",
+      "lat": 12.97359,
+      "lng": 77.54155,
+      "zone": "West"
+    },
+    {
+      "id": "S7107LZ6",
+      "gtfs_stop_id": "S7107LZ6",
+      "name": "Vivek Nagara",
+      "lat": 12.95417,
+      "lng": 77.62303,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "TTFJXFXM",
+      "gtfs_stop_id": "ttFjxFxm",
+      "name": "Vivek Nagara Cross",
+      "lat": 12.95469,
+      "lng": 77.62074,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "6WB49ZHR",
+      "gtfs_stop_id": "6wB49ZHR",
+      "name": "Vivekananda College",
+      "lat": 13.00927,
+      "lng": 77.55449,
+      "zone": "North"
+    },
+    {
+      "id": "DQKK9FNB",
+      "gtfs_stop_id": "DqKk9fnb",
+      "name": "Water Tank Koramangala",
+      "lat": 12.92834,
+      "lng": 77.62122,
+      "zone": "South-East"
+    },
+    {
+      "id": "BV2HA4S7",
+      "gtfs_stop_id": "Bv2Ha4s7",
+      "name": "White field Bus Stand",
+      "lat": 12.9774,
+      "lng": 77.72693,
+      "zone": "East"
+    },
+    {
+      "id": "Z3O8KVDF",
+      "gtfs_stop_id": "z3o8kVDF",
+      "name": "Wilson Garden 10th Cross",
+      "lat": 12.94645,
+      "lng": 77.59596,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "8VT1WJOP",
+      "gtfs_stop_id": "8Vt1WJop",
+      "name": "Wilson Garden 12th Cross",
+      "lat": 12.94725,
+      "lng": 77.59794,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "RVLRUNVV",
+      "gtfs_stop_id": "rVLrunVV",
+      "name": "Wilson Garden Police Station",
+      "lat": 12.95064,
+      "lng": 77.59558,
+      "zone": "Bengaluru"
+    },
+    {
+      "id": "PY9WYMBD",
+      "gtfs_stop_id": "PY9wYmbD",
+      "name": "Wipro Gate Shikaripalya Cross",
+      "lat": 12.83905,
+      "lng": 77.6591,
+      "zone": "South-East"
+    },
+    {
+      "id": "LVLMQFVL",
+      "gtfs_stop_id": "lvLmQfVL",
+      "name": "Yadavanahalli",
+      "lat": 12.78543,
+      "lng": 77.75071,
+      "zone": "South-East"
+    },
+    {
+      "id": "VPIDI4NW",
+      "gtfs_stop_id": "vpidI4NW",
+      "name": "Yamalur Cross",
+      "lat": 12.95525,
+      "lng": 77.68829,
+      "zone": "East"
+    },
+    {
+      "id": "ROJZWITR",
+      "gtfs_stop_id": "RojzwITR",
+      "name": "Yeshwanthapura Bus Station",
+      "lat": 13.01771,
+      "lng": 77.55657,
+      "zone": "North"
+    }
+  ],
+  "connections": [
+    {
+      "source": "01AKSIF4",
+      "destination": "5GE5IFVA",
+      "distance": 0.21,
+      "routes": [
+        "238-US KBS-VJN-DPJN"
+      ]
+    },
+    {
+      "source": "01AKSIF4",
+      "destination": "T1QGJVJR",
+      "distance": 0.082,
+      "routes": [
+        "238-US KBS-VJN-DPJN"
+      ]
+    },
+    {
+      "source": "01X746OU",
+      "destination": "GFPEODU8",
+      "distance": 0.598,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "01X746OU",
+      "destination": "KFU2AU5A",
+      "distance": 0.509,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "0GE31GDS",
+      "destination": "A1LD6D8A",
+      "distance": 0.585,
+      "routes": [
+        "238-US KBS-VJN-DPJN"
+      ]
+    },
+    {
+      "source": "0GE31GDS",
+      "destination": "AKXWQVMV",
+      "distance": 0.647,
+      "routes": [
+        "238-US KBS-VJN-DPJN"
+      ]
+    },
+    {
+      "source": "0IJZ3BJH",
+      "destination": "EXK2DHW5",
+      "distance": 0.524,
+      "routes": [
+        "342-F KBS-CPWDQ",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "0IJZ3BJH",
+      "destination": "OBFAIA5B",
+      "distance": 0.868,
+      "routes": [
+        "342-F KBS-CPWDQ",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "0ZRA7JL5",
+      "destination": "IGKRWIMD",
+      "distance": 0.301,
+      "routes": [
+        "600-FD"
+      ]
+    },
+    {
+      "source": "0ZRA7JL5",
+      "destination": "MWGVG3HN",
+      "distance": 0.737,
+      "routes": [
+        "410-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "0ZRA7JL5",
+      "destination": "STDCP19R",
+      "distance": 1.027,
+      "routes": [
+        "600-FD"
+      ]
+    },
+    {
+      "source": "0ZRA7JL5",
+      "destination": "T0PYGBVG",
+      "distance": 1.313,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "17SOB51C",
+      "destination": "647MSXUZ",
+      "distance": 0.427,
+      "routes": [
+        "342-F KBS-CPWDQ"
+      ]
+    },
+    {
+      "source": "17SOB51C",
+      "destination": "9HBBGHHZ",
+      "distance": 0.212,
+      "routes": [
+        "342-F KBS-CPWDQ"
+      ]
+    },
+    {
+      "source": "1LL7NQMR",
+      "destination": "DQKK9FNB",
+      "distance": 0.492,
+      "routes": [
+        "170",
+        "342-F KBS-CPWDQ",
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "1LL7NQMR",
+      "destination": "ECHNMF1U",
+      "distance": 0.471,
+      "routes": [
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "1LL7NQMR",
+      "destination": "HY3ZXLW7",
+      "distance": 0.629,
+      "routes": [
+        "170",
+        "342-F KBS-CPWDQ"
+      ]
+    },
+    {
+      "source": "1LRAGK0W",
+      "destination": "6H6J7SPT",
+      "distance": 0.764,
+      "routes": [
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "1LRAGK0W",
+      "destination": "POLWMBIE",
+      "distance": 0.527,
+      "routes": [
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "1PQWPTVY",
+      "destination": "EXK2DHW5",
+      "distance": 0.617,
+      "routes": [
+        "G-4 SBS-BNP"
+      ]
+    },
+    {
+      "source": "1PQWPTVY",
+      "destination": "JJEHENWN",
+      "distance": 0.168,
+      "routes": [
+        "170"
+      ]
+    },
+    {
+      "source": "1PQWPTVY",
+      "destination": "TUGC1G9Z",
+      "distance": 0.334,
+      "routes": [
+        "170"
+      ]
+    },
+    {
+      "source": "1PQWPTVY",
+      "destination": "UHGZCSLL",
+      "distance": 1.071,
+      "routes": [
+        "G-4 SBS-BNP"
+      ]
+    },
+    {
+      "source": "2AT4ZVQY",
+      "destination": "6ROBUPYN",
+      "distance": 0.775,
+      "routes": [
+        "15E-KMT-BSK"
+      ]
+    },
+    {
+      "source": "2AT4ZVQY",
+      "destination": "YWFIFY9B",
+      "distance": 0.945,
+      "routes": [
+        "15E-KMT-BSK"
+      ]
+    },
+    {
+      "source": "2CCH2HEE",
+      "destination": "CF9NJY5J",
+      "distance": 0.993,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "2CCH2HEE",
+      "destination": "LUBCJJYT",
+      "distance": 0.554,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "2F8ZX1CR",
+      "destination": "C28VSEBC",
+      "distance": 0.315,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "2F8ZX1CR",
+      "destination": "Q65SMQS8",
+      "distance": 0.299,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "2OADGCEA",
+      "destination": "JV5ANQS2",
+      "distance": 0.802,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "2OADGCEA",
+      "destination": "XANCULH0",
+      "distance": 1.064,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "2QYFWT3Y",
+      "destination": "5WIWIUAR",
+      "distance": 0.234,
+      "routes": [
+        "170"
+      ]
+    },
+    {
+      "source": "2QYFWT3Y",
+      "destination": "KDMLMBM9",
+      "distance": 0.493,
+      "routes": [
+        "170"
+      ]
+    },
+    {
+      "source": "2QYFWT3Y",
+      "destination": "ZG66FSBG",
+      "distance": 0.857,
+      "routes": [
+        "170"
+      ]
+    },
+    {
+      "source": "33DBLPWD",
+      "destination": "DQ0KLKQ8",
+      "distance": 1.033,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "33DBLPWD",
+      "destination": "KWTCEZL4",
+      "distance": 0.491,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "35XAUD87",
+      "destination": "SYHCKOZT",
+      "distance": 0.366,
+      "routes": [
+        "201 D6-BSK"
+      ]
+    },
+    {
+      "source": "35XAUD87",
+      "destination": "TTFJXFXM",
+      "distance": 0.416,
+      "routes": [
+        "201 D6-BSK"
+      ]
+    },
+    {
+      "source": "3Q8KYOWA",
+      "destination": "DNAK3G73",
+      "distance": 0.558,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "3Q8KYOWA",
+      "destination": "ETIWXTMY",
+      "distance": 0.554,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "3TFS1UGY",
+      "destination": "3WJEBMAP",
+      "distance": 0.783,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "3TFS1UGY",
+      "destination": "43MZAT2W",
+      "distance": 0.507,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "3TFS1UGY",
+      "destination": "9JEYJVSD",
+      "distance": 0.556,
+      "routes": [
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "3TFS1UGY",
+      "destination": "YPZKMBN8",
+      "distance": 1.21,
+      "routes": [
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "3UGASKJX",
+      "destination": "5FMFIGSC",
+      "distance": 0.512,
+      "routes": [
+        "238-US KBS-VJN-DPJN"
+      ]
+    },
+    {
+      "source": "3UGASKJX",
+      "destination": "SC2UWTM3",
+      "distance": 0.198,
+      "routes": [
+        "238-US KBS-VJN-DPJN"
+      ]
+    },
+    {
+      "source": "3WJEBMAP",
+      "destination": "AZ7SP5PH",
+      "distance": 0.491,
+      "routes": [
+        "170",
+        "201 D6-BSK"
+      ]
+    },
+    {
+      "source": "3WJEBMAP",
+      "destination": "DHGVKWA7",
+      "distance": 0.347,
+      "routes": [
+        "141-E SBS-KRM",
+        "170",
+        "201 D6-BSK"
+      ]
+    },
+    {
+      "source": "3WWEGCG3",
+      "destination": "JQHAZ3FW",
+      "distance": 0.624,
+      "routes": [
+        "89-B"
+      ]
+    },
+    {
+      "source": "3WWEGCG3",
+      "destination": "U4J8IHEK",
+      "distance": 0.264,
+      "routes": [
+        "89-B"
+      ]
+    },
+    {
+      "source": "3WWEGCG3",
+      "destination": "VR2V9FA3",
+      "distance": 0.308,
+      "routes": [
+        "96 YTTMC-KBS"
+      ]
+    },
+    {
+      "source": "3WWEGCG3",
+      "destination": "ZZDV40RU",
+      "distance": 0.348,
+      "routes": [
+        "89-B",
+        "96 YTTMC-KBS"
+      ]
+    },
+    {
+      "source": "3XASKGX2",
+      "destination": "76AAAAJW",
+      "distance": 0.406,
+      "routes": [
+        "89-B"
+      ]
+    },
+    {
+      "source": "3XASKGX2",
+      "destination": "JCN26NEK",
+      "distance": 0.523,
+      "routes": [
+        "89-B"
+      ]
+    },
+    {
+      "source": "3XRBYTG9",
+      "destination": "4HLUGBMI",
+      "distance": 1.368,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "43MZAT2W",
+      "destination": "LBK3XPI4",
+      "distance": 0.512,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "43MZAT2W",
+      "destination": "XSVXBLJI",
+      "distance": 0.409,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "4FPJQRNR",
+      "destination": "DQKK9FNB",
+      "distance": 0.55,
+      "routes": [
+        "342-F KBS-CPWDQ",
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "4FPJQRNR",
+      "destination": "OBFAIA5B",
+      "distance": 0.392,
+      "routes": [
+        "342-F KBS-CPWDQ",
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "4FPJQRNR",
+      "destination": "SXEEL7CJ",
+      "distance": 1.159,
+      "routes": [
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "4HLUGBMI",
+      "destination": "DJHR2UUO",
+      "distance": 0.367,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "4LWEHPCY",
+      "destination": "FKFFDDAS",
+      "distance": 0.238,
+      "routes": [
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "4LWEHPCY",
+      "destination": "JGHNO28F",
+      "distance": 0.807,
+      "routes": [
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "4LWEHPCY",
+      "destination": "PY9WYMBD",
+      "distance": 0.699,
+      "routes": [
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "4LWEHPCY",
+      "destination": "UUCLKEWR",
+      "distance": 0.762,
+      "routes": [
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "4OGLNTEA",
+      "destination": "IFU8TFYD",
+      "distance": 0.82,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "4OGLNTEA",
+      "destination": "MPMLUMBN",
+      "distance": 0.64,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "4OGLNTEA",
+      "destination": "PBOCLHZL",
+      "distance": 0.624,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "4OGLNTEA",
+      "destination": "PWTCBDYU",
+      "distance": 0.37,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "4YX0PBGQ",
+      "destination": "KUYCJGFQ",
+      "distance": 0.278,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "4YX0PBGQ",
+      "destination": "VWR3SURO",
+      "distance": 0.321,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "50LRXS36",
+      "destination": "ML7LTNAI",
+      "distance": 0.28,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "50LRXS36",
+      "destination": "RKUBBA6R",
+      "distance": 0.521,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "5D0HM3KA",
+      "destination": "C28VSEBC",
+      "distance": 0.277,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "5D0HM3KA",
+      "destination": "KPHNLM6H",
+      "distance": 0.356,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "5EAAFVEE",
+      "destination": "DCYJOGIN",
+      "distance": 0.545,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "5EAAFVEE",
+      "destination": "IQRMLXLM",
+      "distance": 0.447,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "5FMFIGSC",
+      "destination": "THYIZZCV",
+      "distance": 0.82,
+      "routes": [
+        "238-US KBS-VJN-DPJN"
+      ]
+    },
+    {
+      "source": "5FMFIGSC",
+      "destination": "YDM6W5SA",
+      "distance": 0.461,
+      "routes": [
+        "238-US KBS-VJN-DPJN"
+      ]
+    },
+    {
+      "source": "5GE5IFVA",
+      "destination": "9XGN06I0",
+      "distance": 0.307,
+      "routes": [
+        "238-US KBS-VJN-DPJN"
+      ]
+    },
+    {
+      "source": "5O3OL9N0",
+      "destination": "R0PURKGN",
+      "distance": 0.222,
+      "routes": [
+        "314 KBS-KFC-D06G"
+      ]
+    },
+    {
+      "source": "5O3OL9N0",
+      "destination": "RFTUFJZJ",
+      "distance": 0.211,
+      "routes": [
+        "314 KBS-KFC-D06G"
+      ]
+    },
+    {
+      "source": "5WIWIUAR",
+      "destination": "OBFAIA5B",
+      "distance": 0.31,
+      "routes": [
+        "G-3A"
+      ]
+    },
+    {
+      "source": "5WIWIUAR",
+      "destination": "ZG66FSBG",
+      "distance": 0.657,
+      "routes": [
+        "170",
+        "G-3A"
+      ]
+    },
+    {
+      "source": "5Y32N0TO",
+      "destination": "GZOZ0MXU",
+      "distance": 0.567,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "5Y32N0TO",
+      "destination": "KF3K8O2V",
+      "distance": 0.664,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "5Z6DYEI6",
+      "destination": "BDUU6UIG",
+      "distance": 0.674,
+      "routes": [
+        "410-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "5Z6DYEI6",
+      "destination": "OULXXASQ",
+      "distance": 0.492,
+      "routes": [
+        "410-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "647MSXUZ",
+      "destination": "BINFPBQB",
+      "distance": 0.056,
+      "routes": [
+        "342-F KBS-CPWDQ"
+      ]
+    },
+    {
+      "source": "67ETQ9C4",
+      "destination": "G6NFWAN4",
+      "distance": 0.753,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "67ETQ9C4",
+      "destination": "LUBCJJYT",
+      "distance": 0.345,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "6H6J7SPT",
+      "destination": "8U7LTVQ4",
+      "distance": 0.456,
+      "routes": [
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "6JZ0ZYCB",
+      "destination": "7AULEP30",
+      "distance": 0.493,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "6JZ0ZYCB",
+      "destination": "ZDEYBCW7",
+      "distance": 0.634,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "6ROBUPYN",
+      "destination": "SIERHHEZ",
+      "distance": 0.861,
+      "routes": [
+        "15E-KMT-BSK"
+      ]
+    },
+    {
+      "source": "6W5VARFO",
+      "destination": "GQD88UBB",
+      "distance": 1.455,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "6W5VARFO",
+      "destination": "MGEDIWO1",
+      "distance": 0.807,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "6WB49ZHR",
+      "destination": "ELLN72K3",
+      "distance": 0.426,
+      "routes": [
+        "96 YTTMC-KBS"
+      ]
+    },
+    {
+      "source": "6WB49ZHR",
+      "destination": "VR2V9FA3",
+      "distance": 1.209,
+      "routes": [
+        "96 YTTMC-KBS"
+      ]
+    },
+    {
+      "source": "6WIAV6BX",
+      "destination": "AMJKWDSV",
+      "distance": 1.602,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "6WIAV6BX",
+      "destination": "H1IYGDWM",
+      "distance": 1.179,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "6WLK3WKB",
+      "destination": "DLX7OEWE",
+      "distance": 0.198,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "6WLK3WKB",
+      "destination": "QOJZF6OW",
+      "distance": 0.628,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "76AAAAJW",
+      "destination": "BH1MMVPO",
+      "distance": 0.585,
+      "routes": [
+        "89-B",
+        "96 YTTMC-KBS"
+      ]
+    },
+    {
+      "source": "76AAAAJW",
+      "destination": "JCN26NEK",
+      "distance": 0.78,
+      "routes": [
+        "96 YTTMC-KBS"
+      ]
+    },
+    {
+      "source": "76AAAAJW",
+      "destination": "XODEEKDX",
+      "distance": 0.257,
+      "routes": [
+        "89-B"
+      ]
+    },
+    {
+      "source": "7AULEP30",
+      "destination": "AXDOGQCY",
+      "distance": 0.253,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "7AULEP30",
+      "destination": "MSY4IHTA",
+      "distance": 0.728,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "7CQXI4YU",
+      "destination": "T0PYGBVG",
+      "distance": 0.851,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "7CQXI4YU",
+      "destination": "TH298DEY",
+      "distance": 0.421,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "7IRZAFXW",
+      "destination": "K2GOZNYQ",
+      "distance": 0.59,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "7IRZAFXW",
+      "destination": "YUKYXS6N",
+      "distance": 0.335,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "7KSRORHJ",
+      "destination": "CXV2JOGC",
+      "distance": 1.263,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "7KSRORHJ",
+      "destination": "NJDC1NGW",
+      "distance": 0.402,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "7KSRORHJ",
+      "destination": "TKJBI4GE",
+      "distance": 0.731,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "7SEEUARV",
+      "destination": "JSVTZPFX",
+      "distance": 0.55,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "7SEEUARV",
+      "destination": "RY3DJWR5",
+      "distance": 0.797,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "7YD0M6NS",
+      "destination": "ETIWXTMY",
+      "distance": 0.898,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "7YD0M6NS",
+      "destination": "PTQHVHRZ",
+      "distance": 0.852,
+      "routes": [
+        "G-4 SBS-BNP"
+      ]
+    },
+    {
+      "source": "7YD0M6NS",
+      "destination": "RYKV34ZA",
+      "distance": 1.518,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "7YD0M6NS",
+      "destination": "UGBHYI8G",
+      "distance": 1.105,
+      "routes": [
+        "141-E SBS-KRM",
+        "G-4 SBS-BNP"
+      ]
+    },
+    {
+      "source": "8BDUHB78",
+      "destination": "A7OG99J1",
+      "distance": 0.321,
+      "routes": [
+        "314 KBS-KFC-D06G"
+      ]
+    },
+    {
+      "source": "8BDUHB78",
+      "destination": "FLYXT6BB",
+      "distance": 0.66,
+      "routes": [
+        "201 D6-BSK",
+        "KBS-1I D06G-LIDO-KDG"
+      ]
+    },
+    {
+      "source": "8BDUHB78",
+      "destination": "YLKZCCFJ",
+      "distance": 0.959,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG"
+      ]
+    },
+    {
+      "source": "8BDUHB78",
+      "destination": "Z1QSXNIU",
+      "distance": 0.43,
+      "routes": [
+        "201 D6-BSK",
+        "314 KBS-KFC-D06G",
+        "KBS-1I D06G-LIDO-KDG"
+      ]
+    },
+    {
+      "source": "8E4DIYWM",
+      "destination": "LBK3XPI4",
+      "distance": 0.554,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "8E4DIYWM",
+      "destination": "UXX2WOIY",
+      "distance": 0.175,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "8NHMDLWO",
+      "destination": "EEQM7OT2",
+      "distance": 0.342,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "8NHMDLWO",
+      "destination": "QR5V6USF",
+      "distance": 0.209,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "8U7LTVQ4",
+      "destination": "XWQXIHV7",
+      "distance": 1.94,
+      "routes": [
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "8VT1WJOP",
+      "destination": "MXQHPLRT",
+      "distance": 0.518,
+      "routes": [
+        "KBS-3E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "8VT1WJOP",
+      "destination": "RVLRUNVV",
+      "distance": 0.658,
+      "routes": [
+        "KBS-3E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "8W2OPT70",
+      "destination": "DNAK3G73",
+      "distance": 0.646,
+      "routes": [
+        "314 KBS-KFC-D06G",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "8W2OPT70",
+      "destination": "FSV6DOCG",
+      "distance": 0.567,
+      "routes": [
+        "314 KBS-KFC-D06G",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "8W2OPT70",
+      "destination": "NPKXGPCR",
+      "distance": 1.128,
+      "routes": [
+        "314 KBS-KFC-D06G",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "8W2OPT70",
+      "destination": "SCZZHAP8",
+      "distance": 1.62,
+      "routes": [
+        "314 KBS-KFC-D06G",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "8WR57BZE",
+      "destination": "DHCTTYUW",
+      "distance": 0.745,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "8WR57BZE",
+      "destination": "TXIGKZYE",
+      "distance": 0.683,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "93WPRY6R",
+      "destination": "DKRNAYBJ",
+      "distance": 0.172,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "93WPRY6R",
+      "destination": "LGAMYDXH",
+      "distance": 0.593,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "9AYFJSYD",
+      "destination": "HPXLJ7O8",
+      "distance": 0.33,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "9BAZLLVH",
+      "destination": "DKMQCKYT",
+      "distance": 0.932,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "9BAZLLVH",
+      "destination": "JMEFSZIT",
+      "distance": 0.554,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "9DJJVXJ6",
+      "destination": "EJFSLYJH",
+      "distance": 0.481,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "9DJJVXJ6",
+      "destination": "EPRALZDE",
+      "distance": 1.29,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "9DPHDY4D",
+      "destination": "GCHA9XD7",
+      "distance": 0.917,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "9DPHDY4D",
+      "destination": "MNGXV3DR",
+      "distance": 0.873,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "9ILYQWHO",
+      "destination": "FMRMUZWK",
+      "distance": 0.845,
+      "routes": [
+        "15E-KMT-BSK"
+      ]
+    },
+    {
+      "source": "9ILYQWHO",
+      "destination": "L5OBP0F6",
+      "distance": 0.635,
+      "routes": [
+        "15E-KMT-BSK"
+      ]
+    },
+    {
+      "source": "9IYTIK6K",
+      "destination": "Q3CXPCZK",
+      "distance": 0.658,
+      "routes": [
+        "170"
+      ]
+    },
+    {
+      "source": "9IYTIK6K",
+      "destination": "RIPACSTV",
+      "distance": 1.393,
+      "routes": [
+        "170"
+      ]
+    },
+    {
+      "source": "9IYTIK6K",
+      "destination": "UN1AA5LC",
+      "distance": 0.448,
+      "routes": [
+        "170"
+      ]
+    },
+    {
+      "source": "9J7RND4W",
+      "destination": "JJEHENWN",
+      "distance": 0.234,
+      "routes": [
+        "170"
+      ]
+    },
+    {
+      "source": "9J7RND4W",
+      "destination": "QA44KVZT",
+      "distance": 0.679,
+      "routes": [
+        "G-3A"
+      ]
+    },
+    {
+      "source": "9J7RND4W",
+      "destination": "ZG66FSBG",
+      "distance": 0.49,
+      "routes": [
+        "170",
+        "G-3A"
+      ]
+    },
+    {
+      "source": "9JEYJVSD",
+      "destination": "AZ7SP5PH",
+      "distance": 0.441,
+      "routes": [
+        "170",
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "9JEYJVSD",
+      "destination": "DHGVKWA7",
+      "distance": 0.536,
+      "routes": [
+        "141-E SBS-KRM",
+        "170"
+      ]
+    },
+    {
+      "source": "9JEYJVSD",
+      "destination": "XSVXBLJI",
+      "distance": 0.637,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "9JL70WFS",
+      "destination": "VPIDI4NW",
+      "distance": 0.639,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "9JL70WFS",
+      "destination": "VPTTRD0V",
+      "distance": 0.757,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "9T3MA2LZ",
+      "destination": "YPZKMBN8",
+      "distance": 0.893,
+      "routes": [
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "9T3MA2LZ",
+      "destination": "ZHCOJHBU",
+      "distance": 0.577,
+      "routes": [
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "9XBE7TTI",
+      "destination": "NEOERMDF",
+      "distance": 0.826,
+      "routes": [
+        "600-F",
+        "600-FD",
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "9XBE7TTI",
+      "destination": "QIH5MR2N",
+      "distance": 0.504,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "9XBE7TTI",
+      "destination": "SXEEL7CJ",
+      "distance": 1.156,
+      "routes": [
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "9XGN06I0",
+      "destination": "THYIZZCV",
+      "distance": 0.287,
+      "routes": [
+        "238-US KBS-VJN-DPJN"
+      ]
+    },
+    {
+      "source": "A1LD6D8A",
+      "destination": "JXQILGAE",
+      "distance": 0.227,
+      "routes": [
+        "238-US KBS-VJN-DPJN"
+      ]
+    },
+    {
+      "source": "A7OG99J1",
+      "destination": "RFTUFJZJ",
+      "distance": 0.452,
+      "routes": [
+        "314 KBS-KFC-D06G"
+      ]
+    },
+    {
+      "source": "AF4DRXFA",
+      "destination": "DM2JOPBB",
+      "distance": 0.486,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "AF4DRXFA",
+      "destination": "PK1GBGQQ",
+      "distance": 0.858,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "AHV5E6GJ",
+      "destination": "HPXLJ7O8",
+      "distance": 0.386,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "AHV5E6GJ",
+      "destination": "KPHNLM6H",
+      "distance": 0.272,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "AKOA46ZL",
+      "destination": "LADO2CCC",
+      "distance": 1.026,
+      "routes": [
+        "600-F",
+        "600-FD",
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "AKOA46ZL",
+      "destination": "NWFIVNZT",
+      "distance": 0.29,
+      "routes": [
+        "600-F",
+        "600-FD",
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "AKXWQVMV",
+      "destination": "BH1MMVPO",
+      "distance": 0.637,
+      "routes": [
+        "89-B",
+        "96 YTTMC-KBS"
+      ]
+    },
+    {
+      "source": "AKXWQVMV",
+      "destination": "ZL5YEBLN",
+      "distance": 0.843,
+      "routes": [
+        "238-US KBS-VJN-DPJN",
+        "89-B",
+        "96 YTTMC-KBS"
+      ]
+    },
+    {
+      "source": "AMIBMFNV",
+      "destination": "AS12C3AN",
+      "distance": 0.616,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "AMIBMFNV",
+      "destination": "JWSMZBDJ",
+      "distance": 0.139,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "AMIBMFNV",
+      "destination": "MJERC9K1",
+      "distance": 1.04,
+      "routes": [
+        "V-335E"
+      ]
+    },
+    {
+      "source": "AMJKWDSV",
+      "destination": "MLJ738UF",
+      "distance": 0.638,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "AMJKWDSV",
+      "destination": "TIHLD0ZB",
+      "distance": 0.684,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "AMJNJGOV",
+      "destination": "S9HFPRUK",
+      "distance": 0.868,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "AREL1TIF",
+      "destination": "ETIWXTMY",
+      "distance": 0.84,
+      "routes": [
+        "201 D6-BSK",
+        "314 KBS-KFC-D06G"
+      ]
+    },
+    {
+      "source": "AREL1TIF",
+      "destination": "YLKZCCFJ",
+      "distance": 0.431,
+      "routes": [
+        "201 D6-BSK",
+        "314 KBS-KFC-D06G"
+      ]
+    },
+    {
+      "source": "AS12C3AN",
+      "destination": "UR3OWNQZ",
+      "distance": 0.364,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "AXDOGQCY",
+      "destination": "MSY4IHTA",
+      "distance": 0.517,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "AXDYYLRD",
+      "destination": "KTAEBUEM",
+      "distance": 0.415,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "AXDYYLRD",
+      "destination": "ZKVQKWBK",
+      "distance": 0.412,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "AZ7SP5PH",
+      "destination": "HQZ3M3MM",
+      "distance": 0.404,
+      "routes": [
+        "170",
+        "201 D6-BSK",
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "B4EBHFPF",
+      "destination": "B4IAW8JH",
+      "distance": 0.771,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "B4EBHFPF",
+      "destination": "TH298DEY",
+      "distance": 1.322,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "B4IAW8JH",
+      "destination": "BL2TU2JL",
+      "distance": 0.594,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "B4IAW8JH",
+      "destination": "GFPEODU8",
+      "distance": 1.196,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "B76VPF5M",
+      "destination": "JV5ANQS2",
+      "distance": 1.377,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "B76VPF5M",
+      "destination": "XBJM4QG5",
+      "distance": 0.816,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "BAZ1BCQZ",
+      "destination": "S4OSZPV5",
+      "distance": 0.694,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "BAZ1BCQZ",
+      "destination": "USS5MAC5",
+      "distance": 1.138,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "BDUU6UIG",
+      "destination": "VWKL4JT3",
+      "distance": 0.744,
+      "routes": [
+        "410-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "BHIO3UIO",
+      "destination": "DHCTTYUW",
+      "distance": 1.191,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "BHIO3UIO",
+      "destination": "JFNOIHGJ",
+      "distance": 0.787,
+      "routes": [
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "BHIO3UIO",
+      "destination": "USWHDYSJ",
+      "distance": 0.811,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "BINFPBQB",
+      "destination": "EPRALZDE",
+      "distance": 0.734,
+      "routes": [
+        "342-F KBS-CPWDQ"
+      ]
+    },
+    {
+      "source": "BJUWN5YG",
+      "destination": "CARPDDC2",
+      "distance": 0.662,
+      "routes": [
+        "600-F",
+        "600-FD",
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "BJUWN5YG",
+      "destination": "LADO2CCC",
+      "distance": 1.69,
+      "routes": [
+        "G-3A"
+      ]
+    },
+    {
+      "source": "BJUWN5YG",
+      "destination": "ZZOQEW8E",
+      "distance": 0.379,
+      "routes": [
+        "600-F",
+        "600-FD",
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "BL2TU2JL",
+      "destination": "GFPEODU8",
+      "distance": 0.408,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "BMQRWFMY",
+      "destination": "S7107LZ6",
+      "distance": 0.426,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "BMQRWFMY",
+      "destination": "TTFJXFXM",
+      "distance": 0.175,
+      "routes": [
+        "141-E SBS-KRM",
+        "201 D6-BSK"
+      ]
+    },
+    {
+      "source": "BMQRWFMY",
+      "destination": "UVSAQMUW",
+      "distance": 0.732,
+      "routes": [
+        "141-E SBS-KRM",
+        "201 D6-BSK"
+      ]
+    },
+    {
+      "source": "BMXRQRJR",
+      "destination": "JSVTZPFX",
+      "distance": 0.383,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "BMXRQRJR",
+      "destination": "W1NMQ8MH",
+      "distance": 0.217,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "BSYSKM8K",
+      "destination": "E4TENA88",
+      "distance": 0.485,
+      "routes": [
+        "129"
+      ]
+    },
+    {
+      "source": "BSYSKM8K",
+      "destination": "UKPOOHXT",
+      "distance": 0.473,
+      "routes": [
+        "18",
+        "314 KBS-KFC-D06G",
+        "36",
+        "KBS-3E",
+        "V-335E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "BSYSKM8K",
+      "destination": "VDRXVGQV",
+      "distance": 0.706,
+      "routes": [
+        "129"
+      ]
+    },
+    {
+      "source": "BSYSKM8K",
+      "destination": "YLYFXB8X",
+      "distance": 0.987,
+      "routes": [
+        "129"
+      ]
+    },
+    {
+      "source": "BSYSKM8K",
+      "destination": "ZL5YEBLN",
+      "distance": 2.014,
+      "routes": [
+        "129",
+        "18",
+        "314 KBS-KFC-D06G",
+        "36",
+        "KBS-3E",
+        "V-335E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "BU7NDZCC",
+      "destination": "UGBHYI8G",
+      "distance": 0.671,
+      "routes": [
+        "G-3A"
+      ]
+    },
+    {
+      "source": "BU7NDZCC",
+      "destination": "XQ4LPKQO",
+      "distance": 0.67,
+      "routes": [
+        "G-3A"
+      ]
+    },
+    {
+      "source": "BV2HA4S7",
+      "destination": "HTQMNKOV",
+      "distance": 0.481,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "BV2HA4S7",
+      "destination": "LGAMYDXH",
+      "distance": 0.549,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "C4JVQ68B",
+      "destination": "INIZYH1G",
+      "distance": 0.632,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "C4JVQ68B",
+      "destination": "LRQQWTOA",
+      "distance": 0.576,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "C4JVQ68B",
+      "destination": "QIH5MR2N",
+      "distance": 0.954,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "CARPDDC2",
+      "destination": "LADO2CCC",
+      "distance": 0.928,
+      "routes": [
+        "600-F",
+        "600-FD",
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "CF9NJY5J",
+      "destination": "DRQVQSHY",
+      "distance": 0.288,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "CG9GXS2C",
+      "destination": "POLWMBIE",
+      "distance": 0.135,
+      "routes": [
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "CG9GXS2C",
+      "destination": "YHIKLJ5F",
+      "distance": 0.374,
+      "routes": [
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "CPIV759B",
+      "destination": "EXK2DHW5",
+      "distance": 0.575,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "CPIV759B",
+      "destination": "IFU8TFYD",
+      "distance": 0.306,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "CXV2JOGC",
+      "destination": "N49CUKUO",
+      "distance": 0.979,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "D2UUW9EH",
+      "destination": "HPXLJ7O8",
+      "distance": 0.478,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "D2UUW9EH",
+      "destination": "KPHNLM6H",
+      "distance": 0.346,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "D7OIBRNZ",
+      "destination": "HWYDLNGI",
+      "distance": 1.233,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "D7OIBRNZ",
+      "destination": "SCZZHAP8",
+      "distance": 0.65,
+      "routes": [
+        "18",
+        "36"
+      ]
+    },
+    {
+      "source": "D7OIBRNZ",
+      "destination": "STP6SKFY",
+      "distance": 0.729,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "DCBIHKOG",
+      "destination": "FNZGQO6K",
+      "distance": 0.38,
+      "routes": [
+        "89-B",
+        "96 YTTMC-KBS"
+      ]
+    },
+    {
+      "source": "DCBIHKOG",
+      "destination": "JCN26NEK",
+      "distance": 0.324,
+      "routes": [
+        "89-B",
+        "96 YTTMC-KBS"
+      ]
+    },
+    {
+      "source": "DCYJOGIN",
+      "destination": "RY3DJWR5",
+      "distance": 0.431,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "DDAGNPE1",
+      "destination": "MWDXNSWM",
+      "distance": 0.459,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "DDAGNPE1",
+      "destination": "Q3CXPCZK",
+      "distance": 0.42,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "DHCTTYUW",
+      "destination": "JFNOIHGJ",
+      "distance": 0.404,
+      "routes": [
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "DHGVKWA7",
+      "destination": "PN0ZKFVM",
+      "distance": 0.342,
+      "routes": [
+        "170",
+        "201 D6-BSK"
+      ]
+    },
+    {
+      "source": "DJHR2UUO",
+      "destination": "DZEVCWCD",
+      "distance": 0.493,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "DKAPZ7UF",
+      "destination": "FWP9EEM8",
+      "distance": 0.619,
+      "routes": [
+        "410-F",
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "DKAPZ7UF",
+      "destination": "KOL14ATA",
+      "distance": 0.422,
+      "routes": [
+        "410-F",
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "DKMQCKYT",
+      "destination": "ZUFASYZ8",
+      "distance": 0.763,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "DKRNAYBJ",
+      "destination": "MEI4LBGW",
+      "distance": 0.288,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "DLX7OEWE",
+      "destination": "MDV5UD7A",
+      "distance": 0.292,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "DM2JOPBB",
+      "destination": "W1NMQ8MH",
+      "distance": 0.441,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "DNAK3G73",
+      "destination": "ETIWXTMY",
+      "distance": 0.878,
+      "routes": [
+        "G-3A",
+        "G-4 SBS-BNP"
+      ]
+    },
+    {
+      "source": "DNAK3G73",
+      "destination": "KJJMW4KD",
+      "distance": 0.756,
+      "routes": [
+        "314 KBS-KFC-D06G"
+      ]
+    },
+    {
+      "source": "DNAK3G73",
+      "destination": "MREGVRCY",
+      "distance": 1.295,
+      "routes": [
+        "V-335E"
+      ]
+    },
+    {
+      "source": "DNAK3G73",
+      "destination": "SYDANNTN",
+      "distance": 0.402,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "DNAK3G73",
+      "destination": "UF2RKTKD",
+      "distance": 0.415,
+      "routes": [
+        "G-3A",
+        "G-4 SBS-BNP"
+      ]
+    },
+    {
+      "source": "DQ0KLKQ8",
+      "destination": "LQ5FPX5B",
+      "distance": 1.038,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "DQKK9FNB",
+      "destination": "HQZ3M3MM",
+      "distance": 0.286,
+      "routes": [
+        "170",
+        "201 D6-BSK",
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "DQKK9FNB",
+      "destination": "SGVOHOJF",
+      "distance": 0.284,
+      "routes": [
+        "201 D6-BSK",
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "DRQVQSHY",
+      "destination": "QOJZF6OW",
+      "distance": 0.478,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "DZEVCWCD",
+      "destination": "MEI4LBGW",
+      "distance": 0.699,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "DZTTTNTN",
+      "destination": "SIA7NZOF",
+      "distance": 0.336,
+      "routes": [
+        "15E-KMT-BSK",
+        "36"
+      ]
+    },
+    {
+      "source": "DZTTTNTN",
+      "destination": "SIERHHEZ",
+      "distance": 0.454,
+      "routes": [
+        "15E-KMT-BSK",
+        "36"
+      ]
+    },
+    {
+      "source": "E4RTB7CT",
+      "destination": "IUAY3NK7",
+      "distance": 0.583,
+      "routes": [
+        "201 D6-BSK",
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "E4RTB7CT",
+      "destination": "VFJ6SNJ2",
+      "distance": 0.487,
+      "routes": [
+        "201 D6-BSK",
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "E4TENA88",
+      "destination": "YLYFXB8X",
+      "distance": 0.284,
+      "routes": [
+        "129"
+      ]
+    },
+    {
+      "source": "EANLP5JN",
+      "destination": "FB9KTWYO",
+      "distance": 0.421,
+      "routes": [
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "EANLP5JN",
+      "destination": "R0PURKGN",
+      "distance": 0.514,
+      "routes": [
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "ECHNMF1U",
+      "destination": "SXEEL7CJ",
+      "distance": 0.814,
+      "routes": [
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "EEQM7OT2",
+      "destination": "MIMMRYZT",
+      "distance": 0.771,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "EJFSLYJH",
+      "destination": "LJCARVSG",
+      "distance": 0.271,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "ELLN72K3",
+      "destination": "ROJZWITR",
+      "distance": 0.991,
+      "routes": [
+        "96 YTTMC-KBS"
+      ]
+    },
+    {
+      "source": "ELZMEFRF",
+      "destination": "HTQMNKOV",
+      "distance": 0.392,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "ELZMEFRF",
+      "destination": "QR5V6USF",
+      "distance": 0.251,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "EPRALZDE",
+      "destination": "I7EO2SOO",
+      "distance": 1.072,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "EPRALZDE",
+      "destination": "PYBHBNUZ",
+      "distance": 1.249,
+      "routes": [
+        "342-F KBS-CPWDQ"
+      ]
+    },
+    {
+      "source": "EQYENVU3",
+      "destination": "VW3WTEXR",
+      "distance": 1.173,
+      "routes": [
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "EQYENVU3",
+      "destination": "YHIKLJ5F",
+      "distance": 0.308,
+      "routes": [
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "ETIWXTMY",
+      "destination": "FSV6DOCG",
+      "distance": 0.752,
+      "routes": [
+        "314 KBS-KFC-D06G",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "ETIWXTMY",
+      "destination": "KJJMW4KD",
+      "distance": 0.775,
+      "routes": [
+        "V-335E"
+      ]
+    },
+    {
+      "source": "ETIWXTMY",
+      "destination": "PTQHVHRZ",
+      "distance": 0.468,
+      "routes": [
+        "G-4 SBS-BNP"
+      ]
+    },
+    {
+      "source": "ETIWXTMY",
+      "destination": "UGBHYI8G",
+      "distance": 2.558,
+      "routes": [
+        "G-4 SBS-BNP"
+      ]
+    },
+    {
+      "source": "ETIWXTMY",
+      "destination": "VHTTJD1W",
+      "distance": 0.692,
+      "routes": [
+        "141-E SBS-KRM",
+        "201 D6-BSK",
+        "G-3A",
+        "G-4 SBS-BNP"
+      ]
+    },
+    {
+      "source": "ETIWXTMY",
+      "destination": "XQ4LPKQO",
+      "distance": 0.562,
+      "routes": [
+        "G-3A"
+      ]
+    },
+    {
+      "source": "EUB3Z31O",
+      "destination": "MREGVRCY",
+      "distance": 0.414,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG"
+      ]
+    },
+    {
+      "source": "EUB3Z31O",
+      "destination": "YLKZCCFJ",
+      "distance": 0.359,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG"
+      ]
+    },
+    {
+      "source": "EXK2DHW5",
+      "destination": "P22LKXTJ",
+      "distance": 0.372,
+      "routes": [
+        "342-F KBS-CPWDQ",
+        "KBS-3E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "EXK2DHW5",
+      "destination": "TUGC1G9Z",
+      "distance": 0.671,
+      "routes": [
+        "170"
+      ]
+    },
+    {
+      "source": "EXK2DHW5",
+      "destination": "WBTXW6T0",
+      "distance": 0.867,
+      "routes": [
+        "170"
+      ]
+    },
+    {
+      "source": "F8AD3SAA",
+      "destination": "MEBNURZ8",
+      "distance": 0.605,
+      "routes": [
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "F8AD3SAA",
+      "destination": "YAZSQL1G",
+      "distance": 1.084,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "F8AD3SAA",
+      "destination": "ZZOQEW8E",
+      "distance": 1.198,
+      "routes": [
+        "600-F",
+        "600-FD",
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "F8DZYKE7",
+      "destination": "HTXXEQMJ",
+      "distance": 0.502,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "F8DZYKE7",
+      "destination": "KUYCJGFQ",
+      "distance": 0.486,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "FB9KTWYO",
+      "destination": "QRQIU4GH",
+      "distance": 0.156,
+      "routes": [
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "FKFFDDAS",
+      "destination": "PY9WYMBD",
+      "distance": 0.536,
+      "routes": [
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "FLYXT6BB",
+      "destination": "X68MCMW6",
+      "distance": 0.733,
+      "routes": [
+        "201-G CSB-D06G",
+        "314 KBS-KFC-D06G"
+      ]
+    },
+    {
+      "source": "FMRMUZWK",
+      "destination": "YWFIFY9B",
+      "distance": 0.653,
+      "routes": [
+        "15E-KMT-BSK"
+      ]
+    },
+    {
+      "source": "FMYXMKB7",
+      "destination": "OI1N9NJJ",
+      "distance": 0.348,
+      "routes": [
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "FMYXMKB7",
+      "destination": "ZHCOJHBU",
+      "distance": 0.66,
+      "routes": [
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "FNZGQO6K",
+      "destination": "JQHAZ3FW",
+      "distance": 0.515,
+      "routes": [
+        "96 YTTMC-KBS"
+      ]
+    },
+    {
+      "source": "FNZGQO6K",
+      "destination": "UMPMSHUF",
+      "distance": 0.298,
+      "routes": [
+        "89-B"
+      ]
+    },
+    {
+      "source": "FVTN14P1",
+      "destination": "HIKKDO94",
+      "distance": 0.332,
+      "routes": [
+        "201 D6-BSK",
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "FVTN14P1",
+      "destination": "OAKBLS9F",
+      "distance": 0.223,
+      "routes": [
+        "201 D6-BSK",
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "FVTN14P1",
+      "destination": "QNAQXTTE",
+      "distance": 0.308,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "FVYM4DXZ",
+      "destination": "N49CUKUO",
+      "distance": 0.731,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "FVYM4DXZ",
+      "destination": "QKBIEX1D",
+      "distance": 0.7,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "FWP9EEM8",
+      "destination": "ROJZWITR",
+      "distance": 0.783,
+      "routes": [
+        "410-F",
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "G6NFWAN4",
+      "destination": "IQRMLXLM",
+      "distance": 0.681,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "GC566Y4J",
+      "destination": "MWDXNSWM",
+      "distance": 0.421,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "GCHA9XD7",
+      "destination": "Z7LFGBIA",
+      "distance": 0.891,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "GQD88UBB",
+      "destination": "XWQXIHV7",
+      "distance": 0.954,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "GZOZ0MXU",
+      "destination": "H1IYGDWM",
+      "distance": 0.774,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "H8TUT7LD",
+      "destination": "UF2RKTKD",
+      "distance": 0.261,
+      "routes": [
+        "G-3A",
+        "G-4 SBS-BNP"
+      ]
+    },
+    {
+      "source": "H8TUT7LD",
+      "destination": "VV2YDTWD",
+      "distance": 0.528,
+      "routes": [
+        "G-3A",
+        "G-4 SBS-BNP"
+      ]
+    },
+    {
+      "source": "HIKKDO94",
+      "destination": "QJPQI1XL",
+      "distance": 0.656,
+      "routes": [
+        "201 D6-BSK",
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "HJXILKKA",
+      "destination": "TKJBI4GE",
+      "distance": 0.284,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "HJXILKKA",
+      "destination": "YAZSQL1G",
+      "distance": 0.509,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "HR5ZKYFY",
+      "destination": "MEBNURZ8",
+      "distance": 0.347,
+      "routes": [
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "HR5ZKYFY",
+      "destination": "UUCLKEWR",
+      "distance": 0.628,
+      "routes": [
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "HTXXEQMJ",
+      "destination": "KOL14ATA",
+      "distance": 0.399,
+      "routes": [
+        "410-F",
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "HTXXEQMJ",
+      "destination": "VW3WTEXR",
+      "distance": 0.499,
+      "routes": [
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "HWYDLNGI",
+      "destination": "S4OSZPV5",
+      "distance": 0.471,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "HY3ZXLW7",
+      "destination": "YTDBVT70",
+      "distance": 0.368,
+      "routes": [
+        "170",
+        "342-F KBS-CPWDQ"
+      ]
+    },
+    {
+      "source": "I7EO2SOO",
+      "destination": "INIZYH1G",
+      "distance": 1.012,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "I7EO2SOO",
+      "destination": "LRQQWTOA",
+      "distance": 0.999,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "IB231GMP",
+      "destination": "LVLMQFVL",
+      "distance": 2.361,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "IFC0V2CA",
+      "destination": "OKEEC5NH",
+      "distance": 0.456,
+      "routes": [
+        "238-US KBS-VJN-DPJN",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "IFC0V2CA",
+      "destination": "R26XWUIC",
+      "distance": 0.54,
+      "routes": [
+        "238-US KBS-VJN-DPJN"
+      ]
+    },
+    {
+      "source": "IFC0V2CA",
+      "destination": "SC2UWTM3",
+      "distance": 0.917,
+      "routes": [
+        "238-US KBS-VJN-DPJN",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "IFC0V2CA",
+      "destination": "U34CCYPR",
+      "distance": 0.557,
+      "routes": [
+        "238-US KBS-VJN-DPJN",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "IFU8TFYD",
+      "destination": "PWTCBDYU",
+      "distance": 0.492,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "IGKRWIMD",
+      "destination": "STDCP19R",
+      "distance": 0.695,
+      "routes": [
+        "600-FD"
+      ]
+    },
+    {
+      "source": "IIENGQYU",
+      "destination": "JXXRDJBS",
+      "distance": 0.72,
+      "routes": [
+        "600-F",
+        "600-FD",
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "IIENGQYU",
+      "destination": "NEOERMDF",
+      "distance": 0.414,
+      "routes": [
+        "600-F",
+        "600-FD",
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "ILOUMUH4",
+      "destination": "KFU2AU5A",
+      "distance": 0.516,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "ILOUMUH4",
+      "destination": "KTAEBUEM",
+      "distance": 0.672,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "IS09YJGJ",
+      "destination": "JXXRDJBS",
+      "distance": 0.821,
+      "routes": [
+        "600-F",
+        "600-FD",
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "IS09YJGJ",
+      "destination": "NWFIVNZT",
+      "distance": 1.194,
+      "routes": [
+        "600-F",
+        "600-FD",
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "IUAY3NK7",
+      "destination": "L5OBP0F6",
+      "distance": 0.516,
+      "routes": [
+        "201 D6-BSK",
+        "410-F",
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "IUAY3NK7",
+      "destination": "ZSSPT8N2",
+      "distance": 0.531,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "IY0W7TPO",
+      "destination": "PN0ZKFVM",
+      "distance": 0.572,
+      "routes": [
+        "201 D6-BSK"
+      ]
+    },
+    {
+      "source": "IY0W7TPO",
+      "destination": "SYHCKOZT",
+      "distance": 0.347,
+      "routes": [
+        "201 D6-BSK"
+      ]
+    },
+    {
+      "source": "IYS3VAFQ",
+      "destination": "MWGVG3HN",
+      "distance": 0.485,
+      "routes": [
+        "410-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "IYS3VAFQ",
+      "destination": "SR9YFNEQ",
+      "distance": 0.33,
+      "routes": [
+        "410-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "JCN26NEK",
+      "destination": "XODEEKDX",
+      "distance": 0.483,
+      "routes": [
+        "89-B"
+      ]
+    },
+    {
+      "source": "JGHNO28F",
+      "destination": "PNJ4NX8A",
+      "distance": 0.287,
+      "routes": [
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "JMEFSZIT",
+      "destination": "LVLMQFVL",
+      "distance": 0.968,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "JMKNLHFE",
+      "destination": "RFWCBYWA",
+      "distance": 0.344,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "JMKNLHFE",
+      "destination": "SIA7NZOF",
+      "distance": 0.894,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "JQHAZ3FW",
+      "destination": "UMPMSHUF",
+      "distance": 0.176,
+      "routes": [
+        "89-B"
+      ]
+    },
+    {
+      "source": "JQHAZ3FW",
+      "destination": "ZZDV40RU",
+      "distance": 0.371,
+      "routes": [
+        "89-B",
+        "96 YTTMC-KBS"
+      ]
+    },
+    {
+      "source": "JWAO3S8S",
+      "destination": "OAKBLS9F",
+      "distance": 0.777,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "JWAO3S8S",
+      "destination": "QIH5MR2N",
+      "distance": 0.587,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "JWSMZBDJ",
+      "destination": "MJERC9K1",
+      "distance": 0.684,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "JXQILGAE",
+      "destination": "T1QGJVJR",
+      "distance": 0.396,
+      "routes": [
+        "238-US KBS-VJN-DPJN"
+      ]
+    },
+    {
+      "source": "K0ZFGKLE",
+      "destination": "LJZLHJ02",
+      "distance": 0.365,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "K0ZFGKLE",
+      "destination": "MDV5UD7A",
+      "distance": 0.297,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "K2GOZNYQ",
+      "destination": "S4FY8IME",
+      "distance": 0.525,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "KDMLMBM9",
+      "destination": "PN0ZKFVM",
+      "distance": 0.595,
+      "routes": [
+        "170"
+      ]
+    },
+    {
+      "source": "KF3K8O2V",
+      "destination": "WFVSOBE8",
+      "distance": 0.519,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "KF3K8O2V",
+      "destination": "YXT53R8A",
+      "distance": 0.524,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "KJJMW4KD",
+      "destination": "MREGVRCY",
+      "distance": 1.031,
+      "routes": [
+        "V-335E"
+      ]
+    },
+    {
+      "source": "KJJMW4KD",
+      "destination": "YLKZCCFJ",
+      "distance": 0.862,
+      "routes": [
+        "314 KBS-KFC-D06G"
+      ]
+    },
+    {
+      "source": "KPHNLM6H",
+      "destination": "U1G5EYNH",
+      "distance": 0.567,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "KWTCEZL4",
+      "destination": "Y9W7SXPV",
+      "distance": 0.79,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "L1DDRVQT",
+      "destination": "LJCARVSG",
+      "distance": 0.272,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "L1DDRVQT",
+      "destination": "Y9W7SXPV",
+      "distance": 0.894,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "L5OBP0F6",
+      "destination": "OULXXASQ",
+      "distance": 1.033,
+      "routes": [
+        "410-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "LB7CATLX",
+      "destination": "MCFKL6AW",
+      "distance": 0.558,
+      "routes": [
+        "410-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "LB7CATLX",
+      "destination": "XMTJPEFT",
+      "distance": 0.34,
+      "routes": [
+        "410-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "LBK3XPI4",
+      "destination": "UXX2WOIY",
+      "distance": 0.729,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "LF5LFEIR",
+      "destination": "MWDXNSWM",
+      "distance": 0.514,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "LF5LFEIR",
+      "destination": "Q3CXPCZK",
+      "distance": 0.704,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "LJZLHJ02",
+      "destination": "S9HFPRUK",
+      "distance": 0.72,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "LQ5FPX5B",
+      "destination": "VPTTRD0V",
+      "distance": 0.385,
+      "routes": [
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "LQ5FPX5B",
+      "destination": "Z7LFGBIA",
+      "distance": 0.869,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "MCFKL6AW",
+      "destination": "VWKL4JT3",
+      "distance": 0.334,
+      "routes": [
+        "410-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "MGEDIWO1",
+      "destination": "XQLB7YDH",
+      "distance": 0.439,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "MIMMRYZT",
+      "destination": "Z9AGLRZ7",
+      "distance": 0.328,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "MJERC9K1",
+      "destination": "OQK1WUEB",
+      "distance": 0.554,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "ML7LTNAI",
+      "destination": "OHJVZZRC",
+      "distance": 0.19,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "MLJ738UF",
+      "destination": "SPCKXJU0",
+      "distance": 0.366,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "MNGXV3DR",
+      "destination": "O1BD4VQY",
+      "distance": 0.736,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "MPMLUMBN",
+      "destination": "PK1GBGQQ",
+      "distance": 0.676,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "MREGVRCY",
+      "destination": "NH2KDTXY",
+      "distance": 0.803,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "MREGVRCY",
+      "destination": "YLKZCCFJ",
+      "distance": 0.884,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG"
+      ]
+    },
+    {
+      "source": "MSY4IHTA",
+      "destination": "RIPACSTV",
+      "distance": 0.525,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "MXQHPLRT",
+      "destination": "P22LKXTJ",
+      "distance": 0.373,
+      "routes": [
+        "342-F KBS-CPWDQ",
+        "KBS-3E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "MXQHPLRT",
+      "destination": "Z3O8KVDF",
+      "distance": 0.379,
+      "routes": [
+        "342-F KBS-CPWDQ",
+        "KBS-3E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "N5TCWQYK",
+      "destination": "QKBIEX1D",
+      "distance": 0.771,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "N5TCWQYK",
+      "destination": "ZUFASYZ8",
+      "distance": 1.287,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "NH2KDTXY",
+      "destination": "Q0HCNFK4",
+      "distance": 1.029,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "NJDC1NGW",
+      "destination": "TKJBI4GE",
+      "distance": 0.537,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "NPKXGPCR",
+      "destination": "SCZZHAP8",
+      "distance": 0.8,
+      "routes": [
+        "314 KBS-KFC-D06G",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "O1BD4VQY",
+      "destination": "XANCULH0",
+      "distance": 0.983,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "OAKAWK3H",
+      "destination": "YQAPUF84",
+      "distance": 0.406,
+      "routes": [
+        "89-B"
+      ]
+    },
+    {
+      "source": "OAKBLS9F",
+      "destination": "U8E4K9PY",
+      "distance": 0.742,
+      "routes": [
+        "201 D6-BSK",
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "OBE8QUNY",
+      "destination": "OHJVZZRC",
+      "distance": 0.49,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "OBE8QUNY",
+      "destination": "VPTTRD0V",
+      "distance": 0.774,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "OBFAIA5B",
+      "destination": "ZG66FSBG",
+      "distance": 0.791,
+      "routes": [
+        "G-3A"
+      ]
+    },
+    {
+      "source": "OI1N9NJJ",
+      "destination": "QRQIU4GH",
+      "distance": 0.265,
+      "routes": [
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "OKEEC5NH",
+      "destination": "U34CCYPR",
+      "distance": 0.387,
+      "routes": [
+        "238-US KBS-VJN-DPJN",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "OQK1WUEB",
+      "destination": "VPIDI4NW",
+      "distance": 0.578,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "PBOCLHZL",
+      "destination": "PK1GBGQQ",
+      "distance": 0.663,
+      "routes": [
+        "G-4 SBS-BNP",
+        "V-365"
+      ]
+    },
+    {
+      "source": "PNJ4NX8A",
+      "destination": "UUCLKEWR",
+      "distance": 0.328,
+      "routes": [
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "PNJ4NX8A",
+      "destination": "ZZOQEW8E",
+      "distance": 0.795,
+      "routes": [
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "PP4EG3UV",
+      "destination": "USWHDYSJ",
+      "distance": 0.658,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "PP4EG3UV",
+      "destination": "XBJM4QG5",
+      "distance": 0.745,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "PY9WYMBD",
+      "destination": "UPOLFCFT",
+      "distance": 0.388,
+      "routes": [
+        "G-3A",
+        "KBS-3E"
+      ]
+    },
+    {
+      "source": "PYBHBNUZ",
+      "destination": "YTDBVT70",
+      "distance": 0.421,
+      "routes": [
+        "342-F KBS-CPWDQ"
+      ]
+    },
+    {
+      "source": "Q0HCNFK4",
+      "destination": "ZHCOJHBU",
+      "distance": 0.593,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "Q3CXPCZK",
+      "destination": "RIPACSTV",
+      "distance": 0.309,
+      "routes": [
+        "170",
+        "18"
+      ]
+    },
+    {
+      "source": "Q65SMQS8",
+      "destination": "RFWCBYWA",
+      "distance": 0.721,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "Q65SMQS8",
+      "destination": "TWY1J1D0",
+      "distance": 0.262,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "Q65SMQS8",
+      "destination": "U1G5EYNH",
+      "distance": 0.606,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "QA44KVZT",
+      "destination": "UHGZCSLL",
+      "distance": 0.36,
+      "routes": [
+        "G-3A"
+      ]
+    },
+    {
+      "source": "QIH5MR2N",
+      "destination": "SXEEL7CJ",
+      "distance": 0.304,
+      "routes": [
+        "201 D6-BSK",
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "QIH5MR2N",
+      "destination": "U8E4K9PY",
+      "distance": 0.601,
+      "routes": [
+        "201 D6-BSK",
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "QJPQI1XL",
+      "destination": "QNAQXTTE",
+      "distance": 0.62,
+      "routes": [
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "QJPQI1XL",
+      "destination": "SMJCLWT2",
+      "distance": 0.549,
+      "routes": [
+        "201 D6-BSK",
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "QLI7TO2D",
+      "destination": "RW0L59SQ",
+      "distance": 0.332,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "QLI7TO2D",
+      "destination": "ZHCOJHBU",
+      "distance": 0.443,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "QRABPHDD",
+      "destination": "S4FY8IME",
+      "distance": 0.413,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "QRABPHDD",
+      "destination": "XWQXIHV7",
+      "distance": 0.941,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "R0PURKGN",
+      "destination": "X68MCMW6",
+      "distance": 0.569,
+      "routes": [
+        "201-G CSB-D06G",
+        "314 KBS-KFC-D06G"
+      ]
+    },
+    {
+      "source": "R26XWUIC",
+      "destination": "SC2UWTM3",
+      "distance": 0.377,
+      "routes": [
+        "238-US KBS-VJN-DPJN"
+      ]
+    },
+    {
+      "source": "RHK1C8EV",
+      "destination": "RVLRUNVV",
+      "distance": 0.494,
+      "routes": [
+        "342-F KBS-CPWDQ",
+        "KBS-3E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "RHK1C8EV",
+      "destination": "S8HWXKED",
+      "distance": 0.419,
+      "routes": [
+        "342-F KBS-CPWDQ",
+        "KBS-3E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "RIPACSTV",
+      "destination": "XJ1FIDKH",
+      "distance": 0.477,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "RKUBBA6R",
+      "destination": "Z9AGLRZ7",
+      "distance": 0.61,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "RVLRUNVV",
+      "destination": "Z3O8KVDF",
+      "distance": 0.565,
+      "routes": [
+        "342-F KBS-CPWDQ",
+        "KBS-3E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "RW0L59SQ",
+      "destination": "UR3OWNQZ",
+      "distance": 0.588,
+      "routes": [
+        "KBS-1I D06G-LIDO-KDG",
+        "V-335E"
+      ]
+    },
+    {
+      "source": "RYKV34ZA",
+      "destination": "SHR1OZJI",
+      "distance": 0.902,
+      "routes": [
+        "G-3A"
+      ]
+    },
+    {
+      "source": "RYKV34ZA",
+      "destination": "UGBHYI8G",
+      "distance": 0.665,
+      "routes": [
+        "129",
+        "141-E SBS-KRM",
+        "G-3A"
+      ]
+    },
+    {
+      "source": "RYKV34ZA",
+      "destination": "YLYFXB8X",
+      "distance": 0.34,
+      "routes": [
+        "129"
+      ]
+    },
+    {
+      "source": "S4OSZPV5",
+      "destination": "ZDEYBCW7",
+      "distance": 0.326,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "S7107LZ6",
+      "destination": "TTFJXFXM",
+      "distance": 0.275,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "S7107LZ6",
+      "destination": "UXX2WOIY",
+      "distance": 0.519,
+      "routes": [
+        "141-E SBS-KRM"
+      ]
+    },
+    {
+      "source": "S8HWXKED",
+      "destination": "SCZZHAP8",
+      "distance": 1.562,
+      "routes": [
+        "342-F KBS-CPWDQ",
+        "KBS-3E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "S8HWXKED",
+      "destination": "ZW63HBHU",
+      "distance": 0.947,
+      "routes": [
+        "KBS-3E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "SCZZHAP8",
+      "destination": "SNZWLCPQ",
+      "distance": 0.381,
+      "routes": [
+        "18",
+        "314 KBS-KFC-D06G",
+        "36",
+        "KBS-3E",
+        "V-335E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "SCZZHAP8",
+      "destination": "USS5MAC5",
+      "distance": 0.583,
+      "routes": [
+        "18"
+      ]
+    },
+    {
+      "source": "SCZZHAP8",
+      "destination": "VDRXVGQV",
+      "distance": 0.692,
+      "routes": [
+        "18",
+        "314 KBS-KFC-D06G",
+        "342-F KBS-CPWDQ",
+        "36",
+        "KBS-3E",
+        "V-335E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "SCZZHAP8",
+      "destination": "ZW63HBHU",
+      "distance": 0.457,
+      "routes": [
+        "KBS-3E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "SGVOHOJF",
+      "destination": "ZQCQOQIJ",
+      "distance": 0.236,
+      "routes": [
+        "201 D6-BSK",
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "SHR1OZJI",
+      "destination": "XQ4LPKQO",
+      "distance": 0.874,
+      "routes": [
+        "G-3A"
+      ]
+    },
+    {
+      "source": "SIA7NZOF",
+      "destination": "STP6SKFY",
+      "distance": 0.49,
+      "routes": [
+        "15E-KMT-BSK",
+        "36"
+      ]
+    },
+    {
+      "source": "SIERHHEZ",
+      "destination": "TWY1J1D0",
+      "distance": 0.429,
+      "routes": [
+        "36"
+      ]
+    },
+    {
+      "source": "SMJCLWT2",
+      "destination": "VFJ6SNJ2",
+      "distance": 0.39,
+      "routes": [
+        "201 D6-BSK",
+        "600-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "SNZWLCPQ",
+      "destination": "UKPOOHXT",
+      "distance": 0.494,
+      "routes": [
+        "18",
+        "314 KBS-KFC-D06G",
+        "36",
+        "KBS-3E",
+        "V-335E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "SPCKXJU0",
+      "destination": "ZL5YEBLN",
+      "distance": 1.596,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "SR9YFNEQ",
+      "destination": "XMTJPEFT",
+      "distance": 0.459,
+      "routes": [
+        "410-F",
+        "600-FD"
+      ]
+    },
+    {
+      "source": "STDCP19R",
+      "destination": "U34CCYPR",
+      "distance": 0.395,
+      "routes": [
+        "600-FD"
+      ]
+    },
+    {
+      "source": "SXEEL7CJ",
+      "destination": "ZQCQOQIJ",
+      "distance": 0.626,
+      "routes": [
+        "201 D6-BSK",
+        "201-G CSB-D06G"
+      ]
+    },
+    {
+      "source": "SYDANNTN",
+      "destination": "UF2RKTKD",
+      "distance": 0.512,
+      "routes": [
+        "141-E SBS-KRM",
+        "201 D6-BSK"
+      ]
+    },
+    {
+      "source": "SYDANNTN",
+      "destination": "X2UBQOBA",
+      "distance": 0.56,
+      "routes": [
+        "141-E SBS-KRM",
+        "201 D6-BSK"
+      ]
+    },
+    {
+      "source": "THYIZZCV",
+      "destination": "YDM6W5SA",
+      "distance": 0.567,
+      "routes": [
+        "238-US KBS-VJN-DPJN"
+      ]
+    },
+    {
+      "source": "TIHLD0ZB",
+      "destination": "ZL5YEBLN",
+      "distance": 1.002,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "TXIGKZYE",
+      "destination": "XQLB7YDH",
+      "distance": 0.726,
+      "routes": [
+        "500-D YTTMC-GGP-CSB",
+        "V-500D"
+      ]
+    },
+    {
+      "source": "U4J8IHEK",
+      "destination": "YQAPUF84",
+      "distance": 0.735,
+      "routes": [
+        "89-B"
+      ]
+    },
+    {
+      "source": "UF2RKTKD",
+      "destination": "VHTTJD1W",
+      "distance": 0.447,
+      "routes": [
+        "141-E SBS-KRM",
+        "201 D6-BSK",
+        "G-3A",
+        "G-4 SBS-BNP"
+      ]
+    },
+    {
+      "source": "UHGZCSLL",
+      "destination": "VV2YDTWD",
+      "distance": 0.59,
+      "routes": [
+        "G-3A",
+        "G-4 SBS-BNP"
+      ]
+    },
+    {
+      "source": "UN1AA5LC",
+      "destination": "WBTXW6T0",
+      "distance": 0.374,
+      "routes": [
+        "170"
+      ]
+    },
+    {
+      "source": "UPAWEGGK",
+      "destination": "XJ1FIDKH",
+      "distance": 0.254,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "UPAWEGGK",
+      "destination": "ZSSPT8N2",
+      "distance": 0.452,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "UVSAQMUW",
+      "destination": "X2UBQOBA",
+      "distance": 0.492,
+      "routes": [
+        "141-E SBS-KRM",
+        "201 D6-BSK"
+      ]
+    },
+    {
+      "source": "VDRXVGQV",
+      "destination": "ZL5YEBLN",
+      "distance": 1.162,
+      "routes": [
+        "129",
+        "18",
+        "314 KBS-KFC-D06G",
+        "342-F KBS-CPWDQ",
+        "36",
+        "KBS-3E",
+        "V-335E",
+        "V-365"
+      ]
+    },
+    {
+      "source": "VPTTRD0V",
+      "destination": "Z7LFGBIA",
+      "distance": 0.621,
+      "routes": [
+        "500-D YTTMC-GGP-CSB"
+      ]
+    },
+    {
+      "source": "VWR3SURO",
+      "destination": "ZKVQKWBK",
+      "distance": 0.402,
+      "routes": [
+        "410-F"
+      ]
+    },
+    {
+      "source": "WFVSOBE8",
+      "destination": "YUKYXS6N",
+      "distance": 0.423,
+      "routes": [
+        "279-E"
+      ]
+    },
+    {
+      "source": "YLKZCCFJ",
+      "destination": "Z1QSXNIU",
+      "distance": 0.529,
+      "routes": [
+        "201 D6-BSK",
+        "314 KBS-KFC-D06G",
+        "KBS-1I D06G-LIDO-KDG"
+      ]
+    },
+    {
+      "source": "YUKYXS6N",
+      "destination": "YXT53R8A",
+      "distance": 0.433,
+      "routes": [
+        "279-E"
+      ]
+    }
+  ]
+}

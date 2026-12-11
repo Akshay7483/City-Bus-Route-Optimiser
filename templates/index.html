@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>City Bus Route Optimiser | Bengaluru BMTC (DSA II)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <div class="glass-backdrop" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">🚌</div>
+        <div>
+          <h1>City Bus Route Optimiser</h1>
+          <span class="brand-sub">Bengaluru BMTC &bull; DSA II Graph Algorithms</span>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Primary Workspace">
+        <button type="button" class="nav-tab active" data-workspace="optimiser" role="tab" aria-selected="true">
+          Route Optimiser
+        </button>
+        <button type="button" class="nav-tab" data-workspace="network" role="tab" aria-selected="false">
+          Network Manager
+        </button>
+        <button type="button" class="nav-tab" data-workspace="analysis" role="tab" aria-selected="false">
+          Performance &amp; Charts
+        </button>
+        <button type="button" class="nav-tab" data-workspace="guide" role="tab" aria-selected="false">
+          DSA Overview
+        </button>
+      </nav>
+
+      <div class="nav-badges">
+        <span class="pill pill-stats" id="nav-stats-pill">
+          {{ stats.total_stops }} Stops &bull; {{ stats.total_connections }} Edges
+        </span>
+        <span class="pill pill-sample" title="{{ dataset_info.disclaimer }}">
+          BMTC GTFS
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+    <!-- WORKSPACE 1: ROUTE OPTIMISER (Finder + Split Routes/Visualisation + Comparison) -->
+    <div id="ws-optimiser" class="workspace-panel active">
+      <!-- Compact Top Metrics Strip -->
+      <section class="summary-strip" aria-label="Network summary">
+        <div class="strip-item">
+          <span class="strip-label">Bus Stops (|V|)</span>
+          <strong class="strip-value" id="kpi-stops">{{ stats.total_stops }}</strong>
+        </div>
+        <div class="strip-item">
+          <span class="strip-label">Connections (|E|)</span>
+          <strong class="strip-value" id="kpi-edges">{{ stats.total_connections }}</strong>
+        </div>
+        <div class="strip-item">
+          <span class="strip-label">BMTC Trunk Routes</span>
+          <strong class="strip-value">{{ stats.total_routes }}</strong>
+        </div>
+        <div class="strip-item">
+          <span class="strip-label">Graph Structure</span>
+          <strong class="strip-value strip-sm">Adjacency List</strong>
+        </div>
+        <div class="strip-item">
+          <span class="strip-label">Dataset</span>
+          <strong class="strip-value strip-sm">Bengaluru BMTC</strong>
+        </div>
+      </section>
+
+      <!-- Route Finder Bar -->
+      <section id="finder" class="section-block">
+        <form id="route-form" class="card finder-card">
+          <div class="finder-header">
+            <div>
+              <h2>Plan &amp; Compare BMTC Bus Routes</h2>
+              <p>Search any of 390 Bengaluru stops to compare <strong>BFS (fewest stops)</strong> vs <strong>Dijkstra (shortest distance)</strong>.</p>
+            </div>
+            <button type="button" id="btn-demo-diverge" class="btn btn-ghost">
+              Load Majestic &rarr; Electronic City
+            </button>
+          </div>
+
+          <div class="finder-grid">
+            <!-- Searchable Start Stop Combobox -->
+            <div class="field combobox-field">
+              <label for="start-stop-search">Starting Bus Stop</label>
+              <div class="combobox" data-target="start-stop">
+                <input
+                  id="start-stop-search"
+                  type="text"
+                  class="combo-input"
+                  placeholder="Type stop name or ID (e.g. Majestic)..."
+                  autocomplete="off"
+                />
+                <button type="button" class="combo-clear" aria-label="Clear starting stop">&times;</button>
+                <div id="start-stop-menu" class="combo-menu hidden" role="listbox"></div>
+                <select id="start-stop" name="source" class="sr-only-select" aria-hidden="true" tabindex="-1"></select>
+              </div>
+            </div>
+
+            <button type="button" id="btn-swap-stops" class="btn-swap" title="Swap start and destination" aria-label="Swap starting and destination stops">
+              &#8646;
+            </button>
+
+            <!-- Searchable Destination Stop Combobox -->
+            <div class="field combobox-field">
+              <label for="end-stop-search">Destination Bus Stop</label>
+              <div class="combobox" data-target="end-stop">
+                <input
+                  id="end-stop-search"
+                  type="text"
+                  class="combo-input"
+                  placeholder="Type stop name or ID (e.g. Electronic City)..."
+                  autocomplete="off"
+                />
+                <button type="button" class="combo-clear" aria-label="Clear destination stop">&times;</button>
+                <div id="end-stop-menu" class="combo-menu hidden" role="listbox"></div>
+                <select id="end-stop" name="destination" class="sr-only-select" aria-hidden="true" tabindex="-1"></select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="trials-select">Timing Trials</label>
+              <select id="trials-select" name="trials">
+                <option value="50">50 trials</option>
+                <option value="100" selected>100 trials</option>
+                <option value="250">250 trials</option>
+                <option value="500">500 trials</option>
+              </select>
+            </div>
+
+            <div class="field field-submit">
+              <button type="submit" id="btn-find-routes" class="btn btn-primary btn-block">
+                <span class="btn-label">Find Routes</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="preset-bar">
+            <span class="preset-label">Popular Bengaluru Corridors:</span>
+            <button type="button" class="chip-btn" data-src="ZL5YEBLN" data-dst="UGBHYI8G">Majestic &rarr; Shivajinagar</button>
+            <button type="button" class="chip-btn" data-src="ZL5YEBLN" data-dst="F8AD3SAA">Majestic &rarr; Electronic City</button>
+            <button type="button" class="chip-btn" data-src="QIH5MR2N" data-dst="HQZ3M3MM">Silk Board &rarr; Koramangala</button>
+            <button type="button" class="chip-btn" data-src="FLYXT6BB" data-dst="BV2HA4S7">Indiranagar &rarr; Whitefield</button>
+            <button type="button" class="chip-btn" data-src="XWQXIHV7" data-dst="ROJZWITR">Hebbal &rarr; Yeshwanthpur</button>
+            <button type="button" class="chip-btn" data-src="L5OBP0F6" data-dst="RIPACSTV">Banashankari &rarr; Jayanagar</button>
+          </div>
+        </form>
+      </section>
+
+      <div id="route-alert" class="alert hidden" role="alert"></div>
+
+      <!-- Split Workspace: Left = Route Cards, Right = Interactive Visualisation -->
+      <section id="workspace-split" class="split-layout">
+        <div id="route-results" class="routes-column hidden">
+          <article class="card result-card result-bfs">
+            <div class="result-top">
+              <div>
+                <span class="tag tag-bfs">BFS &bull; Fewest Stops</span>
+                <h3 id="bfs-summary-title">Route Found</h3>
+              </div>
+              <div class="metric-badges">
+                <span class="metric-pill metric-bfs" id="bfs-stops-badge">0 Stops</span>
+                <span class="metric-pill" id="bfs-dist-badge">0 km</span>
+                <span class="metric-pill metric-mono" id="bfs-time-badge">- &mu;s</span>
+              </div>
+            </div>
+            <p id="bfs-explanation" class="muted-text"></p>
+            <div id="bfs-path-chips" class="timeline-list"></div>
+            <details class="trace-box">
+              <summary>View BFS level-by-level traversal log</summary>
+              <ol id="bfs-trace-list"></ol>
+            </details>
+          </article>
+
+          <article class="card result-card result-dijk">
+            <div class="result-top">
+              <div>
+                <span class="tag tag-dijk">Dijkstra &bull; Shortest Distance</span>
+                <h3 id="dijk-summary-title">Route Found</h3>
+              </div>
+              <div class="metric-badges">
+                <span class="metric-pill" id="dijk-stops-badge">0 Stops</span>
+                <span class="metric-pill metric-dijk" id="dijk-dist-badge">0 km</span>
+                <span class="metric-pill metric-mono" id="dijk-time-badge">- &mu;s</span>
+              </div>
+            </div>
+            <p id="dijk-explanation" class="muted-text"></p>
+            <div id="dijk-path-chips" class="timeline-list"></div>
+            <details class="trace-box">
+              <summary>View Dijkstra min-heap relaxation log</summary>
+              <ol id="dijk-trace-list"></ol>
+            </details>
+          </article>
+        </div>
+
+        <!-- Visualisation Card -->
+        <section id="visualisation" class="viz-column">
+          <div class="card viz-card">
+            <div class="viz-toolbar">
+              <div>
+                <h3>Network &amp; Route Visualisation</h3>
+                <p class="muted-text-sm">Hover any stop for details or switch between DSA topology and live map.</p>
+              </div>
+              <div class="viz-controls">
+                <div class="view-toggle" role="group" aria-label="Graph zoom mode">
+                  <button type="button" id="btn-zoom-route" class="toggle-btn active">Focus Route</button>
+                  <button type="button" id="btn-zoom-city" class="toggle-btn">Full City</button>
+                </div>
+                <div class="view-toggle" role="group" aria-label="Visualisation mode">
+                  <button type="button" id="btn-view-svg" class="toggle-btn active">Graph View</button>
+                  <button type="button" id="btn-view-map" class="toggle-btn">Map View</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="legend-bar">
+              <span class="legend-item"><span class="swatch swatch-start"></span> Start</span>
+              <span class="legend-item"><span class="swatch swatch-end"></span> Destination</span>
+              <span class="legend-item"><span class="swatch swatch-bfs"></span> BFS (Fewest Stops)</span>
+              <span class="legend-item"><span class="swatch swatch-dijk"></span> Dijkstra (Shortest km)</span>
+              <span class="legend-item"><span class="swatch swatch-edge"></span> Other BMTC Edges</span>
+            </div>
+
+            <div id="svg-viz-container" class="viz-panel">
+              <svg id="network-svg" viewBox="0 0 960 560" role="img" aria-label="Bengaluru BMTC bus network graph visualisation"></svg>
+              <div id="svg-tooltip" class="svg-tooltip hidden"></div>
+            </div>
+
+            <div id="map-viz-container" class="viz-panel hidden">
+              <div id="leaflet-map"></div>
+              <p id="map-fallback-note" class="muted-text hidden">
+                Map tiles could not load (offline environment). Switch to Graph View for full visualisation.
+              </p>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- Algorithm Comparison Table -->
+      <section id="comparison" class="section-block">
+        <div class="card table-card">
+          <div class="card-top-row">
+            <div>
+              <h3>Algorithm Comparison</h3>
+              <p class="muted-text-sm">Live metrics measured during actual BFS and Dijkstra execution.</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>Parameter</th>
+                  <th><span class="dot dot-bfs"></span> BFS</th>
+                  <th><span class="dot dot-dijk"></span> Dijkstra</th>
+                </tr>
+              </thead>
+              <tbody id="comparison-tbody">
+                <tr><td>Algorithm objective</td><td>Fewest stops</td><td>Shortest distance</td></tr>
+                <tr><td>Route</td><td class="muted-text">Calculating...</td><td class="muted-text">Calculating...</td></tr>
+                <tr><td>Number of stops</td><td>-</td><td>-</td></tr>
+                <tr><td>Total distance</td><td>-</td><td>-</td></tr>
+                <tr><td>Execution time</td><td>-</td><td>-</td></tr>
+                <tr><td>Time complexity</td><td><code>O(V + E)</code></td><td><code>O((V + E) log V) with a binary heap</code></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div id="difference-callout" class="callout hidden"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- WORKSPACE 2: BUS NETWORK MANAGEMENT -->
+    <div id="ws-network" class="workspace-panel hidden">
+      <section id="network" class="section-block">
+        <div class="section-head head-row">
+          <div>
+            <h2>Bus Network Management</h2>
+            <p>Search BMTC stops, inspect preserved route connections, add custom vertices/edges, or view the Adjacency List.</p>
+          </div>
+          <button type="button" id="btn-reset-network" class="btn btn-secondary">
+            Reset to BMTC Dataset
+          </button>
+        </div>
+
+        <div id="network-feedback" class="alert hidden"></div>
+
+        <div class="two-col">
+          <form id="add-stop-form" class="card form-card">
+            <h3>Add New Bus Stop (Vertex)</h3>
+            <div class="grid-2">
+              <div class="field">
+                <label for="new-stop-id">Stop ID</label>
+                <input id="new-stop-id" type="text" placeholder="e.g. BLR_NEW" maxlength="16" required />
+              </div>
+              <div class="field">
+                <label for="new-stop-zone">Zone</label>
+                <input id="new-stop-zone" type="text" placeholder="e.g. East" value="Custom" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="new-stop-name">Bus Stop Name</label>
+              <input id="new-stop-name" type="text" placeholder="e.g. Bellandur Gate" required />
+            </div>
+            <div class="grid-2">
+              <div class="field">
+                <label for="new-stop-lat">Latitude</label>
+                <input id="new-stop-lat" type="number" step="0.0001" value="12.9716" />
+              </div>
+              <div class="field">
+                <label for="new-stop-lng">Longitude</label>
+                <input id="new-stop-lng" type="number" step="0.0001" value="77.5946" />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary">Add Bus Stop</button>
+          </form>
+
+          <form id="add-edge-form" class="card form-card">
+            <h3>Add Connection (Weighted Edge)</h3>
+            <div class="field">
+              <label for="edge-source">From Stop</label>
+              <select id="edge-source" required></select>
+            </div>
+            <div class="field">
+              <label for="edge-dest">To Stop</label>
+              <select id="edge-dest" required></select>
+            </div>
+            <div class="field">
+              <label for="edge-distance">Distance (km)</label>
+              <input id="edge-distance" type="number" step="0.1" min="0.1" placeholder="e.g. 2.5" required />
+            </div>
+            <button type="submit" class="btn btn-primary">Add Connection</button>
+          </form>
+        </div>
+
+        <div class="card network-browser">
+          <div class="browser-toolbar">
+            <div class="subtabs" role="tablist">
+              <button type="button" class="subtab active" data-tab="stops-tab">Bus Stops</button>
+              <button type="button" class="subtab" data-tab="edges-tab">Connections</button>
+              <button type="button" class="subtab" data-tab="adj-tab">Adjacency List</button>
+            </div>
+            <input id="stop-search" type="search" placeholder="Filter stops, connections, or adjacency list..." />
+          </div>
+
+          <div id="stops-tab" class="tab-panel">
+            <div class="table-wrap table-scroll">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Bus Stop Name</th>
+                    <th>Zone</th>
+                    <th>Coordinates</th>
+                  </tr>
+                </thead>
+                <tbody id="stops-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div id="edges-tab" class="tab-panel hidden">
+            <div class="table-wrap table-scroll">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>From</th>
+                    <th>To</th>
+                    <th>Distance &amp; BMTC Routes</th>
+                  </tr>
+                </thead>
+                <tbody id="edges-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div id="adj-tab" class="tab-panel hidden">
+            <div id="adjacency-list-view" class="adj-grid"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- WORKSPACE 3: PERFORMANCE ANALYSIS -->
+    <div id="ws-analysis" class="workspace-panel hidden">
+      <section id="analysis" class="section-block">
+        <div class="section-head">
+          <h2>Algorithm Performance Analysis</h2>
+          <p>Multi-trial execution benchmarks measured via Python's <code>time.perf_counter()</code>.</p>
+        </div>
+
+        <div class="kpi-grid perf-kpis">
+          <div class="kpi-card">
+            <span class="kpi-label">BFS Avg Time</span>
+            <strong class="kpi-value" id="perf-bfs-us">-</strong>
+            <span class="kpi-hint" id="perf-bfs-ms">Run Route Finder</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Dijkstra Avg Time</span>
+            <strong class="kpi-value" id="perf-dijk-us">-</strong>
+            <span class="kpi-hint" id="perf-dijk-ms">Run Route Finder</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Trials Executed</span>
+            <strong class="kpi-value" id="perf-trials">-</strong>
+            <span class="kpi-hint">Measured on active pair</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Relative Speed</span>
+            <strong class="kpi-value" id="perf-ratio">-</strong>
+            <span class="kpi-hint">Dijkstra / BFS avg ratio</span>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="card chart-card">
+            <h3>Average Execution Time Comparison (&mu;s)</h3>
+            <canvas id="time-chart" height="220"></canvas>
+          </div>
+          <div class="card chart-card">
+            <h3>Stops Count vs Total Distance (km)</h3>
+            <canvas id="route-metrics-chart" height="220"></canvas>
+          </div>
+        </div>
+
+        <div class="card chart-card" style="margin-bottom: 1.15rem;">
+          <h3>Per-Trial Execution Time Stability (First 20 Trials, &mu;s)</h3>
+          <canvas id="trials-chart" height="115"></canvas>
+        </div>
+
+        <div class="two-col">
+          <article class="card">
+            <h3>Theoretical Time &amp; Space Complexity</h3>
+            <p><strong>BFS:</strong> Time <code>O(V + E)</code>, Space <code>O(V)</code>.</p>
+            <p class="muted-text">
+              Each bus stop is enqueued and dequeued at most once, and each road connection is
+              inspected at most twice in an undirected graph.
+            </p>
+            <p><strong>Dijkstra (Binary Heap):</strong> Time <code>O((V + E) log V)</code>, Space <code>O(V + E)</code>.</p>
+            <p class="muted-text">
+              Extracting the minimum-distance node from the heap takes <code>O(log V)</code>, and each
+              distance relaxation pushes an entry onto the binary heap.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Why BFS and Dijkstra Produce Different Routes</h3>
+            <p class="muted-text" id="perf-diff-explanation">
+              BFS treats every road segment as having equal cost (1 hop), so it picks express
+              corridors with fewer stops even when those links cover more kilometres.
+              Dijkstra accumulates exact BMTC road distances, so it takes extra intermediate stops
+              whenever their combined distance is shorter.
+            </p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <!-- WORKSPACE 4: DSA OVERVIEW & DATASET GUIDE -->
+    <div id="ws-guide" class="workspace-panel hidden">
+      <section id="dashboard" class="section-block">
+        <div class="hero-card">
+          <div class="hero-text">
+            <span class="eyebrow">Weighted Graph &bull; Adjacency List &bull; Bengaluru BMTC GTFS</span>
+            <h2>City Bus Route Optimiser: Fewest Stops vs Shortest Distance</h2>
+            <p>
+              This BTech DSA II project models Bengaluru's BMTC bus network as an undirected weighted graph
+              and compares two from-scratch graph algorithms: <strong>Breadth-First Search (BFS)</strong> for
+              minimum stops and <strong>Dijkstra's Algorithm</strong> for minimum total road distance (km).
+            </p>
+          </div>
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <span class="kpi-label">Total Bus Stops (|V|)</span>
+              <strong class="kpi-value">{{ stats.total_stops }}</strong>
+              <span class="kpi-hint">BMTC GTFS stops</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Total Connections (|E|)</span>
+              <strong class="kpi-value">{{ stats.total_connections }}</strong>
+              <span class="kpi-hint">Consecutive GTFS edges</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">BMTC Trunk Routes</span>
+              <strong class="kpi-value">{{ stats.total_routes }}</strong>
+              <span class="kpi-hint">Preserved route numbers</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Graph Storage</span>
+              <strong class="kpi-value kpi-sm">Adjacency List</strong>
+              <span class="kpi-hint">O(V + E) memory</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="disclaimer-banner">
+          <strong>BMTC Dataset Source &amp; Limitations:</strong> {{ dataset_info.disclaimer }}
+        </div>
+
+        <div class="two-col">
+          <article class="card algo-card algo-bfs">
+            <div class="card-header">
+              <span class="tag tag-bfs">Algorithm 1</span>
+              <h3>Breadth-First Search (BFS)</h3>
+            </div>
+            <p>
+              Explores the bus network <strong>level by level</strong> using a FIFO Queue
+              (<code>collections.deque</code>). It evaluates all stops 1 hop away, then 2 hops away,
+              stopping the instant the destination is reached.
+            </p>
+            <ul class="bullet-list">
+              <li><strong>Optimises:</strong> Minimum number of edges / bus stops.</li>
+              <li><strong>Edge weights:</strong> Ignored during traversal; summed afterward.</li>
+              <li><strong>Time Complexity:</strong> <code>O(V + E)</code></li>
+            </ul>
+          </article>
+
+          <article class="card algo-card algo-dijk">
+            <div class="card-header">
+              <span class="tag tag-dijk">Algorithm 2</span>
+              <h3>Dijkstra's Algorithm</h3>
+            </div>
+            <p>
+              Uses a <strong>Binary Min-Heap</strong> (<code>heapq</code>) to always expand the
+              unsettled stop with the smallest known cumulative distance, relaxing road distances at every step.
+            </p>
+            <ul class="bullet-list">
+              <li><strong>Optimises:</strong> Minimum total travel distance (km).</li>
+              <li><strong>Edge weights:</strong> Directly guides priority-queue selection.</li>
+              <li><strong>Time Complexity:</strong> <code>O((V + E) log V)</code></li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="card instructions-card">
+          <h3>How to Use This Application</h3>
+          <div class="steps-grid">
+            <div class="step-box">
+              <span class="step-num">1</span>
+              <div>
+                <strong>Search Any Stop</strong>
+                <p>Type a Bengaluru area or stop ID in the searchable Route Finder pickers.</p>
+              </div>
+            </div>
+            <div class="step-box">
+              <span class="step-num">2</span>
+              <div>
+                <strong>Inspect Timelines</strong>
+                <p>Review stop-by-stop distances, BMTC route tags, and traversal logs.</p>
+              </div>
+            </div>
+            <div class="step-box">
+              <span class="step-num">3</span>
+              <div>
+                <strong>Visualise &amp; Zoom</strong>
+                <p>Toggle between Focus Route / Full City on Graph View and Leaflet Map.</p>
+              </div>
+            </div>
+            <div class="step-box">
+              <span class="step-num">4</span>
+              <div>
+                <strong>Manage &amp; Benchmark</strong>
+                <p>Add custom stops/edges or inspect multi-trial Chart.js performance.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>City Bus Route Optimiser &bull; Bengaluru BMTC (DSA II)</span>
+      <span>Manual Python Graph, BFS &amp; Dijkstra + Flask + Chart.js + Leaflet</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="{{ url_for('static', filename='js/static_adapter.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
