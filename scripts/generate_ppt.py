@@ -233,23 +233,30 @@ def build_presentation(output_path: Path) -> None:
     prs.slide_height = Inches(7.5)
     blank = prs.slide_layouts[6]
 
-    backdrop_path = output_path.parent / "_title_backdrop.png"
-    _create_title_backdrop(backdrop_path)
+    assets_dir = Path(__file__).resolve().parent / "assets"
+    slide1_bg = assets_dir / "slide1_template.png"
+    logo_img = assets_dir / "alliance_logo.png"
 
     # ------------------------------------------------------------------
-    # SLIDE 1: TITLE SLIDE
+    # SLIDE 1: EXACT ALLIANCE UNIVERSITY FRONT PAGE TEMPLATE
     # ------------------------------------------------------------------
     s1 = prs.slides.add_slide(blank)
-    s1.shapes.add_picture(str(backdrop_path), Inches(0), Inches(0), width=Inches(13.333), height=Inches(7.5))
-    _add_alliance_brand(s1, left=1.45, top=0.55, centered=False)
+    if slide1_bg.exists():
+        s1.shapes.add_picture(str(slide1_bg), Inches(0), Inches(0), width=Inches(13.333), height=Inches(7.5))
+    else:
+        backdrop_path = output_path.parent / "_title_backdrop.png"
+        _create_title_backdrop(backdrop_path)
+        s1.shapes.add_picture(str(backdrop_path), Inches(0), Inches(0), width=Inches(13.333), height=Inches(7.5))
+        _add_alliance_brand(s1, left=1.45, top=0.55, centered=False)
 
-    tb1 = s1.shapes.add_textbox(Inches(1.45), Inches(1.85), Inches(8.8), Inches(1.85))
+    # Micro Project / Title / Batch (matched to template coordinates)
+    tb1 = s1.shapes.add_textbox(Inches(1.56), Inches(1.94), Inches(7.4), Inches(1.65))
     tf1 = tb1.text_frame
     tf1.word_wrap = True
     for idx, (text, sz) in enumerate([
-        ("Micro Project (DSA II)", 24),
-        ("Project Title: City Bus Route Optimiser", 26),
-        ("Batch : 2023 - 2027", 20),
+        ("Micro Project", 21),
+        ("Project Title: City Bus Route Optimiser", 20),
+        ("Batch : 2023 - 2027", 16.5),
     ]):
         p = tf1.paragraphs[0] if idx == 0 else tf1.add_paragraph()
         p.text = text
@@ -257,67 +264,83 @@ def build_presentation(output_path: Path) -> None:
         p.font.size = Pt(sz)
         p.font.bold = True
         p.font.color.rgb = DARK_TEXT
-        p.space_after = Pt(8)
+        p.space_after = Pt(11 if idx < 2 else 2)
 
-    meta_tb = s1.shapes.add_textbox(Inches(0.72), Inches(3.52), Inches(7.2), Inches(0.75))
-    mtf = meta_tb.text_frame
-    for idx, line in enumerate(["Review No\t\t\t: I", "Batch No\t\t\t: [Batch No]"]):
-        p = mtf.paragraphs[0] if idx == 0 else mtf.add_paragraph()
-        p.text = line
+    # Review No / Batch No (exact two-column label + colon alignment)
+    rev_lbl = s1.shapes.add_textbox(Inches(0.75), Inches(3.64), Inches(2.5), Inches(0.66))
+    rltf = rev_lbl.text_frame
+    for idx, t in enumerate(["Review No", "Batch No"]):
+        p = rltf.paragraphs[0] if idx == 0 else rltf.add_paragraph()
+        p.text = t
         p.font.name = FONT_NAME
-        p.font.size = Pt(15)
+        p.font.size = Pt(14)
         p.font.bold = True
         p.font.color.rgb = NAVY
 
-    line_bar = s1.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(1.75), Inches(4.2), Inches(2.2), Inches(0.04))
+    rev_val = s1.shapes.add_textbox(Inches(3.52), Inches(3.64), Inches(2.6), Inches(0.66))
+    rvtf = rev_val.text_frame
+    for idx, t in enumerate([": I", ": [Batch No]"]):
+        p = rvtf.paragraphs[0] if idx == 0 else rvtf.add_paragraph()
+        p.text = t
+        p.font.name = FONT_NAME
+        p.font.size = Pt(14)
+        p.font.bold = True
+        p.font.color.rgb = NAVY
+
+    # Divider line under Batch No
+    line_bar = s1.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(1.80), Inches(4.36), Inches(2.15), Inches(0.035))
     line_bar.fill.solid()
     line_bar.fill.fore_color.rgb = DARK_TEXT
     line_bar.line.fill.background()
 
-    pres_tb = s1.shapes.add_textbox(Inches(0.72), Inches(4.35), Inches(8.6), Inches(2.5))
-    ptf = pres_tb.text_frame
-    p_hd = ptf.paragraphs[0]
-    p_hd.text = "Presented by"
-    p_hd.font.name = FONT_NAME
-    p_hd.font.size = Pt(16)
-    p_hd.font.bold = True
-    p_hd.font.color.rgb = NAVY
+    # Presented by + aligned 3-column table (kept safely left of campus trees)
+    pres_hd = s1.shapes.add_textbox(Inches(0.75), Inches(4.46), Inches(3.0), Inches(0.32))
+    ph_p = pres_hd.text_frame.paragraphs[0]
+    ph_p.text = "Presented by"
+    ph_p.font.name = FONT_NAME
+    ph_p.font.size = Pt(14.5)
+    ph_p.font.bold = True
+    ph_p.font.color.rgb = NAVY
 
-    p_col = ptf.add_paragraph()
-    p_col.text = "Student Name\t\t\tBranch\t\tReg No"
-    p_col.font.name = FONT_NAME
-    p_col.font.size = Pt(15)
-    p_col.font.bold = True
-    p_col.font.color.rgb = NAVY
-    p_col.space_after = Pt(2)
+    col1_tb = s1.shapes.add_textbox(Inches(0.75), Inches(4.78), Inches(2.7), Inches(1.52))
+    col2_tb = s1.shapes.add_textbox(Inches(3.52), Inches(4.78), Inches(0.85), Inches(1.52))
+    col3_tb = s1.shapes.add_textbox(Inches(4.45), Inches(4.78), Inches(1.85), Inches(1.52))
 
-    members = [
-        ("Akshay Penumarthi", "CSE", "[Reg No]"),
-        ("Abhishek (Abhishek5426)", "CSE", "[Reg No]"),
-        ("Kumar Bidari (kumarbidari)", "CSE", "[Reg No]"),
-        ("U Krushnamoorthy (krishnamurthyu)", "CSE", "[Reg No]"),
-    ]
-    for name, br, reg in members:
-        p = ptf.add_paragraph()
-        p.text = f"{name}\t\t{br}\t\t{reg}"
+    rows_1 = ["Student Name", "Akshay Penumarthi", "Abhishek (Abhishek5426)", "Kumar Bidari", "U Krushnamoorthy"]
+    rows_2 = ["Branch", "CSE", "CSE", "CSE", "CSE"]
+    rows_3 = ["Reg No", "[Reg No]", "[Reg No]", "[Reg No]", "[Reg No]"]
+
+    for tb, vals in ((col1_tb, rows_1), (col2_tb, rows_2), (col3_tb, rows_3)):
+        tf = tb.text_frame
+        for idx, val in enumerate(vals):
+            p = tf.paragraphs[0] if idx == 0 else tf.add_paragraph()
+            p.text = val
+            p.font.name = FONT_NAME
+            p.font.size = Pt(13.5)
+            p.font.bold = (idx == 0)
+            p.font.color.rgb = NAVY
+            p.space_after = Pt(1)
+
+    # Mentor + Date of Review at bottom-left
+    foot_lbl = s1.shapes.add_textbox(Inches(0.75), Inches(6.38), Inches(2.7), Inches(0.65))
+    fltf = foot_lbl.text_frame
+    for idx, t in enumerate(["Name of the Mentor", "Date of Review"]):
+        p = fltf.paragraphs[0] if idx == 0 else fltf.add_paragraph()
+        p.text = t
         p.font.name = FONT_NAME
         p.font.size = Pt(14)
+        p.font.bold = True
         p.font.color.rgb = NAVY
 
-    p_m = ptf.add_paragraph()
-    p_m.space_before = Pt(10)
-    p_m.text = "Name of the Mentor\t\t: [Mentor Name]"
-    p_m.font.name = FONT_NAME
-    p_m.font.size = Pt(15)
-    p_m.font.bold = True
-    p_m.font.color.rgb = NAVY
-
-    p_d = ptf.add_paragraph()
-    p_d.text = "Date of Review\t\t\t: 14-12-2026"
-    p_d.font.name = FONT_NAME
-    p_d.font.size = Pt(15)
-    p_d.font.bold = True
-    p_d.font.color.rgb = NAVY
+    foot_val = s1.shapes.add_textbox(Inches(3.52), Inches(6.38), Inches(2.9), Inches(0.65))
+    fvtf = foot_val.text_frame
+    for idx, t in enumerate([": [Mentor Name]", ": 14-12-2026"]):
+        p = fvtf.paragraphs[0] if idx == 0 else fvtf.add_paragraph()
+        p.text = t
+        p.font.name = FONT_NAME
+        p.font.size = Pt(14)
+        p.font.bold = True
+        p.font.color.rgb = NAVY
 
     # ------------------------------------------------------------------
     # SLIDE 2: OUTLINE
@@ -627,17 +650,35 @@ def build_presentation(output_path: Path) -> None:
     # SLIDE 9: THANK YOU
     # ------------------------------------------------------------------
     s9 = prs.slides.add_slide(blank)
-    _add_alliance_brand(s9, left=2.35, top=0.72, centered=True)
-
-    dept_tb = s9.shapes.add_textbox(Inches(2.35), Inches(1.88), Inches(8.6), Inches(0.65))
-    dtf = dept_tb.text_frame
-    dp1 = dtf.paragraphs[0]
-    dp1.alignment = PP_ALIGN.CENTER
-    dp1.text = "Department of Computer Science and Engineering"
-    dp1.font.name = FONT_NAME
-    dp1.font.size = Pt(17)
-    dp1.font.bold = True
-    dp1.font.color.rgb = DARK_TEXT
+    if logo_img.exists():
+        s9.shapes.add_picture(str(logo_img), Inches(3.85), Inches(0.72), width=Inches(5.6))
+        sub9 = s9.shapes.add_textbox(Inches(2.35), Inches(1.75), Inches(8.6), Inches(0.8))
+        stf9 = sub9.text_frame
+        sp1 = stf9.paragraphs[0]
+        sp1.alignment = PP_ALIGN.CENTER
+        sp1.text = "Department of Computer Science and Engineering"
+        sp1.font.name = FONT_NAME
+        sp1.font.size = Pt(17)
+        sp1.font.bold = True
+        sp1.font.color.rgb = DARK_TEXT
+        sp2 = stf9.add_paragraph()
+        sp2.alignment = PP_ALIGN.CENTER
+        sp2.text = "Alliance School of Advanced Computing"
+        sp2.font.name = FONT_NAME
+        sp2.font.size = Pt(16)
+        sp2.font.bold = True
+        sp2.font.color.rgb = DARK_TEXT
+    else:
+        _add_alliance_brand(s9, left=2.35, top=0.72, centered=True)
+        dept_tb = s9.shapes.add_textbox(Inches(2.35), Inches(1.88), Inches(8.6), Inches(0.65))
+        dtf = dept_tb.text_frame
+        dp1 = dtf.paragraphs[0]
+        dp1.alignment = PP_ALIGN.CENTER
+        dp1.text = "Department of Computer Science and Engineering"
+        dp1.font.name = FONT_NAME
+        dp1.font.size = Pt(17)
+        dp1.font.bold = True
+        dp1.font.color.rgb = DARK_TEXT
 
     # Left navy bar & Right red bar flanking THANK YOU
     lbar = s9.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(0), Inches(3.68), Inches(2.25), Inches(0.16))
@@ -703,8 +744,9 @@ def build_presentation(output_path: Path) -> None:
     f9p.font.color.rgb = MUTED_TEXT
 
     prs.save(output_path)
-    if backdrop_path.exists():
-        backdrop_path.unlink()
+    tmp_backdrop = output_path.parent / "_title_backdrop.png"
+    if tmp_backdrop.exists():
+        tmp_backdrop.unlink()
     print(f"Generated {len(prs.slides)} slides -> {output_path}")
 
 
