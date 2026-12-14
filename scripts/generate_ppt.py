@@ -267,27 +267,25 @@ def build_presentation(output_path: Path) -> None:
         p.space_after = Pt(11 if idx < 2 else 2)
 
     # Review No / Batch No (exact two-column label + colon alignment)
-    rev_lbl = s1.shapes.add_textbox(Inches(0.75), Inches(3.64), Inches(2.5), Inches(0.66))
+    rev_lbl = s1.shapes.add_textbox(Inches(0.75), Inches(3.64), Inches(2.5), Inches(0.36))
     rltf = rev_lbl.text_frame
-    for idx, t in enumerate(["Review No", "Batch No"]):
-        p = rltf.paragraphs[0] if idx == 0 else rltf.add_paragraph()
-        p.text = t
-        p.font.name = FONT_NAME
-        p.font.size = Pt(14)
-        p.font.bold = True
-        p.font.color.rgb = NAVY
+    p = rltf.paragraphs[0]
+    p.text = "Review No"
+    p.font.name = FONT_NAME
+    p.font.size = Pt(14)
+    p.font.bold = True
+    p.font.color.rgb = NAVY
 
-    rev_val = s1.shapes.add_textbox(Inches(3.52), Inches(3.64), Inches(2.6), Inches(0.66))
+    rev_val = s1.shapes.add_textbox(Inches(3.52), Inches(3.64), Inches(2.6), Inches(0.36))
     rvtf = rev_val.text_frame
-    for idx, t in enumerate([": I", ": [Batch No]"]):
-        p = rvtf.paragraphs[0] if idx == 0 else rvtf.add_paragraph()
-        p.text = t
-        p.font.name = FONT_NAME
-        p.font.size = Pt(14)
-        p.font.bold = True
-        p.font.color.rgb = NAVY
+    p = rvtf.paragraphs[0]
+    p.text = ": I"
+    p.font.name = FONT_NAME
+    p.font.size = Pt(14)
+    p.font.bold = True
+    p.font.color.rgb = NAVY
 
-    # Divider line under Batch No
+    # Divider line under Review No
     line_bar = s1.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(1.80), Inches(4.36), Inches(2.15), Inches(0.035))
     line_bar.fill.solid()
     line_bar.fill.fore_color.rgb = DARK_TEXT
@@ -306,9 +304,9 @@ def build_presentation(output_path: Path) -> None:
     col2_tb = s1.shapes.add_textbox(Inches(3.52), Inches(4.78), Inches(0.85), Inches(1.52))
     col3_tb = s1.shapes.add_textbox(Inches(4.45), Inches(4.78), Inches(1.85), Inches(1.52))
 
-    rows_1 = ["Student Name", "Akshay Penumarthi", "Abhishek (Abhishek5426)", "Kumar Bidari", "U Krushnamoorthy"]
+    rows_1 = ["Student Name", "Akshay Penumarthi", "Abhishek N Benni", "Kumar R Bidari", "U Krushnamoorthy"]
     rows_2 = ["Branch", "CSE", "CSE", "CSE", "CSE"]
-    rows_3 = ["Reg No", "[Reg No]", "[Reg No]", "[Reg No]", "[Reg No]"]
+    rows_3 = ["Reg No", "2023BCSE07AED579", "2023BCSE07AED602", "2023BCSE07AED576", "2023BCSE07AED603"]
 
     for tb, vals in ((col1_tb, rows_1), (col2_tb, rows_2), (col3_tb, rows_3)):
         tf = tb.text_frame
@@ -321,26 +319,24 @@ def build_presentation(output_path: Path) -> None:
             p.font.color.rgb = NAVY
             p.space_after = Pt(1)
 
-    # Mentor + Date of Review at bottom-left
-    foot_lbl = s1.shapes.add_textbox(Inches(0.75), Inches(6.38), Inches(2.7), Inches(0.65))
+    # Mentor at bottom-left
+    foot_lbl = s1.shapes.add_textbox(Inches(0.75), Inches(6.38), Inches(2.7), Inches(0.38))
     fltf = foot_lbl.text_frame
-    for idx, t in enumerate(["Name of the Mentor", "Date of Review"]):
-        p = fltf.paragraphs[0] if idx == 0 else fltf.add_paragraph()
-        p.text = t
-        p.font.name = FONT_NAME
-        p.font.size = Pt(14)
-        p.font.bold = True
-        p.font.color.rgb = NAVY
+    p = fltf.paragraphs[0]
+    p.text = "Name of the Mentor"
+    p.font.name = FONT_NAME
+    p.font.size = Pt(14)
+    p.font.bold = True
+    p.font.color.rgb = NAVY
 
-    foot_val = s1.shapes.add_textbox(Inches(3.52), Inches(6.38), Inches(2.9), Inches(0.65))
+    foot_val = s1.shapes.add_textbox(Inches(3.52), Inches(6.38), Inches(2.9), Inches(0.38))
     fvtf = foot_val.text_frame
-    for idx, t in enumerate([": [Mentor Name]", ": 14-12-2026"]):
-        p = fvtf.paragraphs[0] if idx == 0 else fvtf.add_paragraph()
-        p.text = t
-        p.font.name = FONT_NAME
-        p.font.size = Pt(14)
-        p.font.bold = True
-        p.font.color.rgb = NAVY
+    p = fvtf.paragraphs[0]
+    p.text = ": Ashok Sarabu"
+    p.font.name = FONT_NAME
+    p.font.size = Pt(14)
+    p.font.bold = True
+    p.font.color.rgb = NAVY
 
     # ------------------------------------------------------------------
     # SLIDE 2: OUTLINE
@@ -721,7 +717,7 @@ def build_presentation(output_path: Path) -> None:
 
     p9m = p9tf.add_paragraph()
     p9m.alignment = PP_ALIGN.CENTER
-    p9m.text = "Akshay Penumarthi   \u2022   Abhishek (Abhishek5426)"
+    p9m.text = "Akshay Penumarthi   \u2022   Abhishek N Benni"
     p9m.font.name = FONT_NAME
     p9m.font.size = Pt(17)
     p9m.font.bold = True
@@ -729,7 +725,7 @@ def build_presentation(output_path: Path) -> None:
 
     p9m2 = p9tf.add_paragraph()
     p9m2.alignment = PP_ALIGN.CENTER
-    p9m2.text = "Kumar Bidari (kumarbidari)   \u2022   U Krushnamoorthy (krishnamurthyu)"
+    p9m2.text = "Kumar R Bidari   \u2022   U Krushnamoorthy"
     p9m2.font.name = FONT_NAME
     p9m2.font.size = Pt(17)
     p9m2.font.bold = True
